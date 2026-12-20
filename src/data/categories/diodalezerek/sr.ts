@@ -53,15 +53,15 @@ export const sr: ShowcaseCopy = {
   seo: {
     name: 'Profesionalni diodni laseri',
     nameShort: 'Diodni laseri',
-    description: 'Profesionalni diodni laseri sa 4 talasne dužine za trajno uklanjanje dlačica.',
+    description: 'Profesionalni diodni laseri sa 4 talasne dužine za dugotrajno uklanjanje dlačica.',
   },
   hero: {
     titleLines: ['Diodni laser koji', 'vraća klijentkinje.'],
-    lead: 'Trajno uklanjanje dlačica tehnologijom sa 4 talasne dužine, za sve tipove kože i dlake. Pomoći ćemo ti da izabereš uređaj koji odgovara tvom salonu, obučićemo te i, ako treba, popraviti ga.',
+    lead: 'Dugotrajno uklanjanje dlačica tehnologijom sa 4 talasne dužine, za sve tipove kože i dlake. Pomoći ćemo ti da izabereš uređaj koji odgovara tvom salonu, obučićemo te i, ako treba, popraviti ga.',
     imageAlt: 'Uklanjanje dlačica diodnim laserom OLYMPIA u salonu',
   },
   usp: [
-    { title: '2 godine pune garancije', sub: 'na svaki novi uređaj' },
+    { title: '2 godine garancije', sub: 'na svaki novi uređaj' },
     { title: 'Obuka od 8 sati na licu mesta', sub: '+ 6 meseci podrške' },
     { title: 'Sopstveni servis u Mađarskoj', sub: 'brza popravka u Érdu' },
     { title: 'Plaćanje na rate uz 0% EKS', sub: '50% avans + mesečne rate' },
@@ -84,7 +84,7 @@ export const sr: ShowcaseCopy = {
     imageAlt: 'Glava diodnog lasera OLYMPIA tokom tretmana',
     items: [
       {
-        title: 'Brz povraćaj investicije',
+        title: 'Povraćaj investicije – ilustrativni proračun',
         text: 'Uz otprilike 3-4 klijentkinje po radnom danu, cenu tretmana od 12 000 Ft i trošak od 2 000 Ft po tretmanu, mesečno ti ostaje 600 000-800 000 Ft. Tako se uređaj može isplatiti za otprilike 3,3-3,7 meseca. Ilustrativna računica, ne finansijsko obećanje.',
       },
       {

@@ -53,15 +53,15 @@ export const sk: ShowcaseCopy = {
   seo: {
     name: 'Profesionálne diódové lasery',
     nameShort: 'Diódové lasery',
-    description: 'Profesionálne diódové lasery so 4 vlnovými dĺžkami na trvalé odstránenie chĺpkov.',
+    description: 'Profesionálne diódové lasery so 4 vlnovými dĺžkami na dlhodobé odstránenie chĺpkov.',
   },
   hero: {
     titleLines: ['Diódový laser, ktorý', 'privádza klientky späť.'],
-    lead: 'Trvalá epilácia technológiou so 4 vlnovými dĺžkami, pre všetky typy pleti a chĺpkov. Pomôžeme ti vybrať zariadenie, ktoré sa hodí do tvojho salónu, zaškolíme ťa, a keď treba, opravíme ho.',
+    lead: 'Dlhodobá epilácia technológiou so 4 vlnovými dĺžkami, pre všetky typy pleti a chĺpkov. Pomôžeme ti vybrať zariadenie, ktoré sa hodí do tvojho salónu, zaškolíme ťa, a keď treba, opravíme ho.',
     imageAlt: 'Epilácia diódovým laserom OLYMPIA v salóne',
   },
   usp: [
-    { title: 'Plná záruka 2 roky', sub: 'na každé nové zariadenie' },
+    { title: 'Záruka 2 roky', sub: 'na každé nové zariadenie' },
     { title: '8-hodinové zaškolenie na mieste', sub: '+ 6 mesiacov podpory' },
     { title: 'Vlastný servis v Maďarsku', sub: 'rýchla oprava v Érde' },
     { title: 'Splátky s 0 % RPMN', sub: '50 % záloha + mesačné splátky' },
@@ -84,7 +84,7 @@ export const sk: ShowcaseCopy = {
     imageAlt: 'Hlavica diódového laseru OLYMPIA počas ošetrenia',
     items: [
       {
-        title: 'Rýchla návratnosť',
+        title: 'Návratnosť – ilustratívny výpočet',
         text: 'Pri zhruba 3-4 klientkách za pracovný deň, cene ošetrenia 12 000 Ft a nákladoch 2 000 Ft na ošetrenie ti mesačne zostane 600 000-800 000 Ft. Zariadenie sa tak môže vrátiť zhruba za 3,3-3,7 mesiaca. Ilustratívny výpočet, nie finančný sľub.',
       },
       {

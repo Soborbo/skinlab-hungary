@@ -63,16 +63,16 @@ const models: Record<string, ShowcaseModelCopy> = {
 export const ro: ShowcaseCopy = {
   seo: {
     name: 'Hidrodermabraziune și aparate multifuncționale',
-    nameShort: 'Aparate hydrafacial',
+    nameShort: 'Aparate de hidrodermabraziune',
     description: 'Aparate de hidrodermabraziune și aparate cosmetice combinate.',
   },
   hero: {
-    titleLines: ['Hydrafacial pentru', 'o piele care strălucește.'],
+    titleLines: ['Hidrodermabraziune pentru', 'o piele care strălucește.'],
     lead: 'Curățare profundă, hidratare și întinerirea pielii într-un singur aparat, cu rezultat vizibil încă de la primul tratament. Te ajutăm să alegi aparatul potrivit salonului tău, te instruim și, dacă e nevoie, îl reparăm.',
     imageAlt: 'Instruire de operare HydraScan PRO+ în showroomul Skinlab',
   },
   usp: [
-    { title: 'Garanție completă 2 ani', sub: 'pentru fiecare aparat nou' },
+    { title: 'Garanție 2 ani', sub: 'pentru fiecare aparat nou' },
     { title: 'Instruire individuală de operare', sub: 'în showroomul nostru' },
     { title: 'Service propriu în Ungaria', sub: 'reparații rapide la Érd' },
     { title: 'Rate cu DAE 0%', sub: 'avans 50% + rate lunare' },
@@ -90,7 +90,7 @@ export const ro: ShowcaseCopy = {
     help: compareHelp,
   },
   whyBuy: {
-    title: 'De ce merită să cumperi un aparat hydrafacial?',
+    title: 'De ce merită să cumperi un aparat de hidrodermabraziune?',
     lead: 'Ce merită să gândești înainte de cumpărare.',
     imageAlt: 'Tratament facial de hidrodermabraziune cu un aparat Skinlab în salon',
     items: [
@@ -104,7 +104,7 @@ export const ro: ShowcaseCopy = {
       },
       {
         title: 'Tratament ușor de valorificat',
-        text: 'Saloanele pot cere 15 000-30 000 Ft pentru un tratament hydrafacial, astfel aparatul se poate amortiza repede.',
+        text: 'Pentru un tratament facial de hidrodermabraziune, saloanele cer de obicei 15 000-30 000 Ft.',
       },
       {
         title: 'Analiza pielii în fața clientei',
@@ -124,19 +124,19 @@ export const ro: ShowcaseCopy = {
   consult,
   faq: {
     title: 'Întrebări frecvente',
-    lead: 'Cele mai frecvente întrebări despre tratamentul hydrafacial. Dacă nu găsești răspunsul, întreabă-ne direct.',
+    lead: 'Cele mai frecvente întrebări despre tratamentul de hidrodermabraziune. Dacă nu găsești răspunsul, întreabă-ne direct.',
     items: [
       {
-        question: 'Care este diferența dintre curățarea facială clasică și hydrafacial?',
-        answer: 'Hydrafacial lucrează cu tehnologie cu vacuum, care pe lângă curățarea profundă asigură și o infuzie de ser. Este nedureros, nu provoacă roșeață, iar clienta își poate continua imediat ziua. După o curățare clasică fața rămâne adesea roșie zile întregi.',
+        question: 'Care este diferența dintre curățarea facială clasică și hidrodermabraziune?',
+        answer: 'Hidrodermabraziunea lucrează cu tehnologie cu vacuum, care pe lângă curățarea profundă asigură și o infuzie de ser. Este o procedură delicată, de obicei nu provoacă roșeață, astfel clienta își poate continua ziua după tratament.',
       },
       {
-        question: 'Cât de des se poate face tratamentul hydrafacial?',
+        question: 'Cât de des se poate face tratamentul de hidrodermabraziune?',
         answer: 'De obicei se recomandă un tratament de întreținere la 4-6 săptămâni. Sub formă de cură se poate face și săptămânal, pentru îmbunătățirea stării pielii. Este o procedură foarte blândă.',
       },
       {
         question: 'Este potrivit pentru orice tip de piele?',
-        answer: 'Da. Hydrafacial este unul dintre cele mai blânde tratamente faciale, se poate folosi și pe pielea sensibilă și cu rozacee. Singura excepție este acneea inflamatorie activă.',
+        answer: 'Hidrodermabraziunea este un tratament facial delicat, se poate folosi pe majoritatea tipurilor de piele, inclusiv pe pielea sensibilă. Nu este recomandată în caz de inflamație activă.',
       },
     ],
   },

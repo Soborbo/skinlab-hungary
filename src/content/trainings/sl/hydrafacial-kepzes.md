@@ -1,7 +1,7 @@
 ---
-name: "Usposabljanje Hydro-Facial / AquaPeeling"
-description: "Profesionalno usposabljanje Hydro-Facial / AquaPeeling – diagnostika kože, poznavanje učinkovin in protokoli obravnav, s katerimi nudite vidne, neboleče obravnave obraza."
-shortDescription: "V globini obravnave Hydro-Facial / AquaPeeling ne odloča naprava, temveč znanje: diagnostika kože, poznavanje učinkovin in protokoli, s katerimi nudite vidne, priljubljene obravnave obraza – s teoretičnim in praktičnim usposabljanjem na modelih."
+name: "Usposabljanje za hidrodermabrazijo (aqua peeling)"
+description: "Profesionalno usposabljanje za hidrodermabrazijo (aqua peeling) – diagnostika kože, poznavanje učinkovin in protokoli obravnav, s katerimi nudite vidne, nežne obravnave obraza."
+shortDescription: "V globini hidrodermabrazijske obravnave (aqua peeling) ne odloča naprava, temveč znanje: diagnostika kože, poznavanje učinkovin in protokoli, s katerimi nudite vidne, priljubljene obravnave obraza – s teoretičnim in praktičnim usposabljanjem na modelih."
 price: 79990
 priceFormatted: "79 990 Ft"
 duration: "Pribl. 3 ure"
@@ -9,7 +9,7 @@ maxParticipants: 4
 certificate: "Certifikat FAR z evidenčno številko B"
 topics:
   - "Pravna podlaga in higienski predpisi"
-  - "Delovanje tehnologije Hydro-Facial / vakuumske tehnologije"
+  - "Delovanje hidrodermabrazije in vakuumske tehnologije"
   - "Prepoznavanje tipov kože in kožnih težav"
   - "Poznavanje učinkovin (hialuronska kislina, niacinamid, antioksidanti)"
   - "Indikacije in kontraindikacije"
@@ -24,7 +24,7 @@ image: "@assets/hydrofacial-aquapeeling-kepzes.png"
 featured: true
 ---
 
-Obravnava Hydro-Facial (AquaPeeling) je danes eden najbolj priljubljenih, nebolečih postopkov za obnovo kože. Obravnava hkrati čisti, vlaži in revitalizira kožo, zato jo je mogoče ponuditi širokemu krogu strank vse leto.
+Hidrodermabrazijska obravnava (aqua peeling) je danes eden priljubljenih, nežnih postopkov za obnovo kože. Obravnava hkrati čisti, vlaži in revitalizira kožo, zato jo je mogoče ponuditi širokemu krogu strank vse leto.
 
 Cilj našega usposabljanja je, da ne usvojite le upravljanja naprave, temveč razumete delovanje kože, vlogo učinkovin in tiste protokole, s katerimi lahko dosežete vidne rezultate.
 
@@ -48,7 +48,7 @@ Verjamemo, da uspeh obravnave ni odvisen od naprave, temveč od ustreznega znanj
 
 ### 2. Teoretično usposabljanje
 
-#### Delovanje tehnologije Hydro-Facial
+#### Delovanje hidrodermabrazije
 
 - Načelo delovanja vakuumske tehnologije
 - Čiščenje kože in tekočinsko luščenje
@@ -117,9 +117,9 @@ Med usposabljanjem predamo podroben vodnik o negi kože po obravnavi:
 
 Priporočeni profesionalni izdelki in učinkovine so pri nas na voljo na enem mestu.
 
-## Zakaj imajo stranke rade obravnavo Hydro-Facial?
+## Zakaj imajo stranke rade hidrodermabrazijsko obravnavo?
 
-Hydro-Facial je ena najbolj priljubljenih obravnav obraza, saj lahko že po prvem obisku nudi viden rezultat:
+Hidrodermabrazija je priljubljena obravnava obraza, saj lahko že po prvem obisku nudi viden rezultat:
 
 - Svežejša, bolj spočita koža obraza
 - Intenzivna hidratacija
@@ -128,11 +128,11 @@ Hydro-Facial je ena najbolj priljubljenih obravnav obraza, saj lahko že po prve
 - Bolj zdrav sijaj
 - Naraven videz brez ličil
 
-S pomočjo ustrezne tehnike, dobro izbranih učinkovin in individualno prilagojenih protokolov lahko obravnava Hydro-Facial postane izjemno vidna in najljubša storitev strank.
+S pomočjo ustrezne tehnike, dobro izbranih učinkovin in individualno prilagojenih protokolov lahko hidrodermabrazijska obravnava postane izjemno vidna in najljubša storitev strank.
 
 ## Uporabljate svojo „hidra" napravo, pa stranke vseeno niso zadovoljne z rezultati?
 
-Mnogi menijo, da uspeh obravnave Hydro-Facial ali AquaPeeling določa izključno kakovost naprave, moč vakuuma ali sesalna energija. Resnica pa je, da za vidnimi rezultati v prvi vrsti stoji znanje strokovnjaka.
+Mnogi menijo, da uspeh hidrodermabrazijske obravnave ali obravnave aqua peeling določa izključno kakovost naprave, moč vakuuma ali sesalna energija. Resnica pa je, da za vidnimi rezultati v prvi vrsti stoji znanje strokovnjaka.
 
 Ustrezen pritisk in sesalna moč sta seveda pomembna, a sama po sebi ne zadostujeta. Resnično razliko prinaša naslednje:
 
@@ -144,7 +144,7 @@ Ustrezen pritisk in sesalna moč sta seveda pomembna, a sama po sebi ne zadostuj
 - Uporabljeni protokol obravnave
 - Priporočila za domačo nego
 
-Profesionalna obravnava Hydro-Facial ne pomeni le, da z aplikatorjem „gremo čez kožo". Za uspešnimi obravnavami stojijo premišljeni protokoli, diagnostika in praktične izkušnje. Na našem usposabljanju vam pokažemo tiste tehnike in strokovne prijeme, s katerimi lahko resnično dosežete vidne rezultate in zaradi katerih se vaše stranke vračajo.
+Profesionalna hidrodermabrazijska obravnava ne pomeni le, da z aplikatorjem „gremo čez kožo". Za uspešnimi obravnavami stojijo premišljeni protokoli, diagnostika in praktične izkušnje. Na našem usposabljanju vam pokažemo tiste tehnike in strokovne prijeme, s katerimi lahko resnično dosežete vidne rezultate in zaradi katerih se vaše stranke vračajo.
 
 ## Lokacija
 

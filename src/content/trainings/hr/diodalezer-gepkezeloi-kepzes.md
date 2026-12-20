@@ -1,6 +1,6 @@
 ---
 name: "Edukacija za uklanjanje dlačica diodnim laserom"
-description: "Profesionalna edukacija za trajno uklanjanje dlačica diodnim laserom – od načela selektivne fototermolize, preko parametriranja prilagođenog tipu kože i dlačica, do međunarodnih protokola i praktične nastave s modelima."
+description: "Profesionalna edukacija za dugotrajno uklanjanje dlačica diodnim laserom – od načela selektivne fototermolize, preko parametriranja prilagođenog tipu kože i dlačica, do međunarodnih protokola i praktične nastave s modelima."
 shortDescription: "Sigurno i učinkovito izvođenje trajnog uklanjanja dlačica diodnim laserom – od načela selektivne fototermolize do parametriranja prilagođenog tipu kože i dlačica, utemeljeno na međunarodnim (poljskim) protokolima, uz praktičnu nastavu s modelima."
 price: 99990
 priceFormatted: "99 990 Ft"

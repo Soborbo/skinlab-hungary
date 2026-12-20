@@ -56,7 +56,7 @@ export const sk: ShowcaseCopy = {
     imageAlt: 'Mikroihličkové ošetrenie tváre zariadením Bio Pen Q2 v salóne',
   },
   usp: [
-    { title: 'Plná záruka 2 roky', sub: 'na každé nové zariadenie' },
+    { title: 'Záruka 2 roky', sub: 'na každé nové zariadenie' },
     { title: 'Vlastný servis v Maďarsku', sub: 'rýchla oprava v Érde' },
     { title: 'Splátky s 0 % RPMN', sub: 'na zariadenia nad 100 000 Ft' },
     { title: 'Osobné poradenstvo', sub: 'od zakladateľov' },

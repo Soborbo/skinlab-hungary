@@ -1,7 +1,7 @@
 ---
-name: "Hydro-Facial / AquaPeeling Training"
-description: "Professional Hydro-Facial / AquaPeeling training – skin diagnostics, active-ingredient knowledge and treatment protocols with which you deliver striking, pain-free facial treatments."
-shortDescription: "Deep down, a Hydro-Facial / AquaPeeling treatment is decided not by the device but by knowledge: skin diagnostics, active-ingredient knowledge and protocols with which you deliver striking, client-favorite facial treatments – with theoretical and practical, model-based instruction."
+name: "Hydrodermabrasion (Aqua Peeling) Training"
+description: "Professional hydrodermabrasion (aqua peeling) training – skin diagnostics, active-ingredient knowledge and treatment protocols with which you deliver striking, gentle facial treatments."
+shortDescription: "Deep down, a hydrodermabrasion (aqua peeling) treatment is decided not by the device but by knowledge: skin diagnostics, active-ingredient knowledge and protocols with which you deliver striking, client-favorite facial treatments – with theoretical and practical, model-based instruction."
 price: 79990
 priceFormatted: "79 990 Ft"
 duration: "Approx. 3 hours"
@@ -9,7 +9,7 @@ maxParticipants: 4
 certificate: "FAR-registered, B-numbered certificate"
 topics:
   - "Legal background and hygiene regulations"
-  - "How Hydro-Facial / vacuum technology works"
+  - "How hydrodermabrasion and vacuum technology work"
   - "Recognizing skin types and skin problems"
   - "Active-ingredient knowledge (hyaluronic acid, niacinamide, antioxidants)"
   - "Indications and contraindications"
@@ -24,7 +24,7 @@ image: "@assets/hydrofacial-aquapeeling-kepzes.png"
 featured: true
 ---
 
-The Hydro-Facial (AquaPeeling) treatment is one of today's most popular, pain-free skin renewal procedures. The treatment cleanses, hydrates and revitalizes the skin all at once, which is why it can be offered to a wide range of clients all year round.
+Hydrodermabrasion (aqua peeling) is one of today's popular, gentle skin renewal procedures. The treatment cleanses, hydrates and revitalizes the skin all at once, which is why it can be offered to a wide range of clients all year round.
 
 The aim of our training is for you not only to master operating the device, but to understand how the skin works, the role of active ingredients and the protocols with which you can achieve striking results.
 
@@ -48,7 +48,7 @@ We believe that the success of a treatment does not depend on the device, but on
 
 ### 2. Theoretical instruction
 
-#### How the Hydro-Facial technology works
+#### How hydrodermabrasion works
 
 - The operating principle of vacuum technology
 - Skin cleansing and fluid-based exfoliation
@@ -117,9 +117,9 @@ During the training, we provide a detailed guide on post-treatment skincare:
 
 The recommended professional products and active ingredients are available from us in one place.
 
-## Why do clients love the Hydro-Facial treatment?
+## Why do clients love hydrodermabrasion treatments?
 
-The Hydro-Facial is one of the most popular facial treatments because it can deliver striking results even after the very first session:
+Hydrodermabrasion is a popular facial treatment because it can deliver striking results even after the very first session:
 
 - Fresher, more radiant facial skin
 - Intensive hydration
@@ -128,11 +128,11 @@ The Hydro-Facial is one of the most popular facial treatments because it can del
 - A healthier glow
 - A natural appearance without makeup
 
-With the right technique, well-chosen active ingredients and personalized protocols, the Hydro-Facial treatment can become an exceptionally striking, client-favorite service.
+With the right technique, well-chosen active ingredients and personalized protocols, hydrodermabrasion treatment can become an exceptionally striking, client-favorite service.
 
 ## Using your "hydra" machine, yet clients still aren't satisfied with the results?
 
-Many people think that the success of a Hydro-Facial or AquaPeeling treatment is determined solely by the quality of the device, the power of the vacuum or the suction energy. The reality, however, is that the striking results stem primarily from the professional's knowledge.
+Many people think that the success of a hydrodermabrasion or aqua peeling treatment is determined solely by the quality of the device, the power of the vacuum or the suction energy. The reality, however, is that the striking results stem primarily from the professional's knowledge.
 
 The right pressure and suction force are of course important, but on their own they are not enough. The real difference comes down to the following:
 
@@ -144,7 +144,7 @@ The right pressure and suction force are of course important, but on their own t
 - The treatment protocol applied
 - The at-home care recommendations
 
-A professional Hydro-Facial treatment does not consist of "running the handpiece across the skin." Behind successful treatments lie deliberate protocols, diagnostics and practical experience. In our training, we show you the techniques and professional tricks with which you can achieve truly striking results, and which keep your clients coming back.
+A professional hydrodermabrasion treatment does not consist of "running the handpiece across the skin." Behind successful treatments lie deliberate protocols, diagnostics and practical experience. In our training, we show you the techniques and professional tricks with which you can achieve truly striking results, and which keep your clients coming back.
 
 ## Location
 

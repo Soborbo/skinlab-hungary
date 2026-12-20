@@ -63,16 +63,16 @@ const models: Record<string, ShowcaseModelCopy> = {
 export const cs: ShowcaseCopy = {
   seo: {
     name: 'Hydrodermabraze a multifunkční přístroje',
-    nameShort: 'Hydrafacial přístroje',
+    nameShort: 'Hydrodermabrazní přístroje',
     description: 'Hydrodermabrazní a kombinované kosmetické přístroje.',
   },
   hero: {
-    titleLines: ['Hydrafacial přístroj,', 'po kterém pleť září.'],
+    titleLines: ['Hydrodermabrazní přístroj,', 'po kterém pleť září.'],
     lead: 'Hloubkové čištění, hydratace a omlazení pleti v jednom přístroji, s viditelným výsledkem hned po prvním ošetření. Pomůžeme ti vybrat přístroj, který se hodí do tvého salonu, zaškolíme tě, a když je potřeba, opravíme ho.',
     imageAlt: 'Školení obsluhy HydraScan PRO+ v showroomu Skinlab',
   },
   usp: [
-    { title: 'Plná záruka 2 roky', sub: 'na každý nový přístroj' },
+    { title: 'Záruka 2 roky', sub: 'na každý nový přístroj' },
     { title: 'Individuální školení obsluhy', sub: 'v našem showroomu' },
     { title: 'Vlastní servis v Maďarsku', sub: 'rychlá oprava v Érdu' },
     { title: 'Splátky s 0% RPSN', sub: '50% záloha + měsíční splátky' },
@@ -90,7 +90,7 @@ export const cs: ShowcaseCopy = {
     help: compareHelp,
   },
   whyBuy: {
-    title: 'Proč se vyplatí koupit hydrafacial přístroj?',
+    title: 'Proč se vyplatí koupit hydrodermabrazní přístroj?',
     lead: 'Co je dobré si před nákupem promyslet.',
     imageAlt: 'Hydrodermabrazní ošetření pleti přístrojem Skinlab v salonu',
     items: [
@@ -104,7 +104,7 @@ export const cs: ShowcaseCopy = {
       },
       {
         title: 'Dobře nacenitelné ošetření',
-        text: 'Za hydrafacial ošetření si salony mohou účtovat 15 000-30 000 Ft, takže se přístroj může rychle vrátit.',
+        text: 'Za hydrodermabrazní ošetření pleti si salony obvykle účtují 15 000-30 000 Ft.',
       },
       {
         title: 'Analýza pleti před klientkou',
@@ -124,19 +124,19 @@ export const cs: ShowcaseCopy = {
   consult,
   faq: {
     title: 'Časté dotazy',
-    lead: 'Nejčastější otázky o ošetření hydrafacial. Pokud nenajdeš odpověď, zeptej se nás přímo.',
+    lead: 'Nejčastější otázky o hydrodermabrazním ošetření. Pokud nenajdeš odpověď, zeptej se nás přímo.',
     items: [
       {
-        question: 'Jaký je rozdíl mezi klasickým čištěním pleti a hydrafacial?',
-        answer: 'Hydrafacial pracuje s vakuovou technologií, která kromě hloubkového čištění zajišťuje i infuzi séra. Je bezbolestný, nezpůsobuje zarudnutí a klientka může hned pokračovat ve dni. Po klasickém čištění bývá obličej často několik dní červený.',
+        question: 'Jaký je rozdíl mezi klasickým čištěním pleti a hydrodermabrazí?',
+        answer: 'Hydrodermabraze pracuje s vakuovou technologií, která kromě hloubkového čištění zajišťuje i infuzi séra. Je to šetrný postup, který obvykle nezpůsobuje zarudnutí, takže klientka může po ošetření pokračovat ve svém dni.',
       },
       {
-        question: 'Jak často lze hydrafacial ošetření provádět?',
+        question: 'Jak často lze hydrodermabrazní ošetření provádět?',
         answer: 'Udržovací ošetření se obvykle doporučuje každé 4-6 týdnů. Jako kúru ho lze ke zlepšení stavu pleti dělat i každý týden. Je to velmi šetrný postup.',
       },
       {
         question: 'Hodí se pro všechny typy pleti?',
-        answer: 'Ano. Hydrafacial je jedno z nejšetrnějších ošetření pleti, lze ho použít i na citlivou pleť a rosaceu. Nedoporučuje se pouze u aktivního zánětlivého akné.',
+        answer: 'Hydrodermabraze je šetrné ošetření pleti, lze ji použít na většinu typů pleti, i na citlivou pleť. Nedoporučuje se při aktivním zánětu.',
       },
     ],
   },

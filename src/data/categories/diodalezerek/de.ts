@@ -53,15 +53,15 @@ export const de: ShowcaseCopy = {
   seo: {
     name: 'Professionelle Diodenlaser',
     nameShort: 'Diodenlaser',
-    description: 'Professionelle Diodenlaser mit 4 Wellenlängen zur dauerhaften Haarentfernung.',
+    description: 'Professionelle Diodenlaser mit 4 Wellenlängen zur langanhaltenden Haarentfernung.',
   },
   hero: {
     titleLines: ['Ein Diodenlaser, der', 'Kundinnen zurückbringt.'],
-    lead: 'Dauerhafte Haarentfernung mit 4-Wellenlängen-Technologie, für alle Haut- und Haartypen. Wir helfen dir, das passende Gerät für deinen Salon zu finden, schulen dich ein und reparieren es, wenn nötig.',
+    lead: 'Langanhaltende Haarentfernung mit 4-Wellenlängen-Technologie, für alle Haut- und Haartypen. Wir helfen dir, das passende Gerät für deinen Salon zu finden, schulen dich ein und reparieren es, wenn nötig.',
     imageAlt: 'Haarentfernung mit dem OLYMPIA Diodenlaser im Salon',
   },
   usp: [
-    { title: '2 Jahre Vollgarantie', sub: 'auf jedes neue Gerät' },
+    { title: '2 Jahre Garantie', sub: 'auf jedes neue Gerät' },
     { title: '8 Stunden Einschulung vor Ort', sub: '+ 6 Monate Nachbetreuung' },
     { title: 'Eigener Service in Ungarn', sub: 'schnelle Reparatur in Érd' },
     { title: 'Ratenzahlung zu 0 % Zinsen', sub: '50 % Anzahlung + Monatsraten' },
@@ -84,7 +84,7 @@ export const de: ShowcaseCopy = {
     imageAlt: 'Handstück des OLYMPIA Diodenlasers während der Behandlung',
     items: [
       {
-        title: 'Schnelle Amortisation',
+        title: 'Amortisation – Beispielrechnung',
         text: 'Mit ca. 3-4 Kundinnen pro Arbeitstag, 12 000 Ft Behandlungspreis und 2 000 Ft Kosten pro Behandlung bleiben monatlich 600 000-800 000 Ft Deckungsbeitrag. So kann sich das Gerät in ca. 3,3-3,7 Monaten amortisieren. Beispielrechnung, kein finanzielles Versprechen.',
       },
       {

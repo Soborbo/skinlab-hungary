@@ -56,7 +56,7 @@ export const sl: ShowcaseCopy = {
     imageAlt: 'Tretma obraza z mikroiglicami z napravo Bio Pen Q2 v salonu',
   },
   usp: [
-    { title: '2 leti polne garancije', sub: 'za vsako novo napravo' },
+    { title: '2 leti garancije', sub: 'za vsako novo napravo' },
     { title: 'Lasten servis na Madžarskem', sub: 'hitro popravilo v Érdu' },
     { title: 'Obroki z 0 % EOM', sub: 'za naprave nad 100 000 Ft' },
     { title: 'Osebno svetovanje', sub: 'od ustanoviteljev' },

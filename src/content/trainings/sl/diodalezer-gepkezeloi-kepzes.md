@@ -1,7 +1,7 @@
 ---
 name: "Usposabljanje za odstranjevanje dlak z diodnim laserjem"
-description: "Profesionalno usposabljanje za trajno odstranjevanje dlak z diodnim laserjem – selektivna fototermoliza, parametriranje, prilagojeno tipu kože in dlak, mednarodni protokoli ter praktično usposabljanje na modelih."
-shortDescription: "Varna in učinkovita izvedba trajnega odstranjevanja dlak z diodnim laserjem – od načela selektivne fototermolize do parametriranja, prilagojenega tipu kože in dlak, zgrajeno na mednarodnih (poljskih) protokolih, s praktičnim usposabljanjem na modelih."
+description: "Profesionalno usposabljanje za dolgotrajno odstranjevanje dlak z diodnim laserjem – selektivna fototermoliza, parametriranje, prilagojeno tipu kože in dlak, mednarodni protokoli ter praktično usposabljanje na modelih."
+shortDescription: "Varna in učinkovita izvedba dolgotrajnega odstranjevanja dlak z diodnim laserjem – od načela selektivne fototermolize do parametriranja, prilagojenega tipu kože in dlak, zgrajeno na mednarodnih (poljskih) protokolih, s praktičnim usposabljanjem na modelih."
 price: 99990
 priceFormatted: "99 990 Ft"
 duration: "Pribl. 4 ure"

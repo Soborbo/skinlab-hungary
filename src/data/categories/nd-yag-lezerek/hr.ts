@@ -54,7 +54,7 @@ export const hr: ShowcaseCopy = {
     imageAlt: 'Carbon peeling tretman laserom PIXEL ND:YAG, sa zaštitnim naočalama',
   },
   usp: [
-    { title: '2 godine potpunog jamstva', sub: 'na svaki novi uređaj' },
+    { title: '2 godine jamstva', sub: 'na svaki novi uređaj' },
     { title: 'Edukacija s FAR certifikatom', sub: 'u maloj grupi, s modelom' },
     { title: 'Vlastiti servis u Mađarskoj', sub: 'brz popravak u Érdu' },
     { title: 'Obročna otplata uz 0% EKS', sub: '50% predujam + mjesečne rate' },

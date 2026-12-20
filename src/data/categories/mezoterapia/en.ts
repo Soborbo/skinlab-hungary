@@ -32,7 +32,7 @@ export const en: ShowcaseCopy = {
     imageAlt: 'DermaTECH+ needle-free mesotherapy handpiece in hand',
   },
   usp: [
-    { title: '2-year full warranty', sub: 'on every new machine' },
+    { title: '2-year warranty', sub: 'on every new machine' },
     { title: 'Our own service in Hungary', sub: 'fast repair in Érd' },
     { title: 'Full training included', sub: 'we train you on the machine' },
     { title: 'Personal advice', sub: 'from the founders' },

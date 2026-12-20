@@ -32,7 +32,7 @@ export const ro: ShowcaseCopy = {
     imageAlt: 'Piesa de mână DermaTECH+ pentru mezoterapie fără ace, ținută în mână',
   },
   usp: [
-    { title: 'Garanție completă 2 ani', sub: 'pentru fiecare aparat nou' },
+    { title: 'Garanție 2 ani', sub: 'pentru fiecare aparat nou' },
     { title: 'Service propriu în Ungaria', sub: 'reparații rapide la Érd' },
     { title: 'Instruire completă inclusă', sub: 'te instruim pe aparat' },
     { title: 'Consultanță personală', sub: 'de la fondatori' },

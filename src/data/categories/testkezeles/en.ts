@@ -52,7 +52,7 @@ export const en: ShowcaseCopy = {
     imageAlt: 'THE SHAPER body treatment machine',
   },
   usp: [
-    { title: '2-year full warranty', sub: 'on every new machine' },
+    { title: '2-year warranty', sub: 'on every new machine' },
     { title: 'Training package', sub: 'course material and protocols' },
     { title: 'Our own service in Hungary', sub: 'fast repair in Érd' },
     { title: '0% APR instalments', sub: '50% deposit + monthly payments' },

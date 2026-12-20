@@ -53,15 +53,15 @@ export const en: ShowcaseCopy = {
   seo: {
     name: 'Professional Diode Lasers',
     nameShort: 'Diode Lasers',
-    description: 'Professional 4-wavelength diode lasers for permanent hair removal.',
+    description: 'Professional 4-wavelength diode lasers for long-lasting hair removal.',
   },
   hero: {
     titleLines: ['A diode laser that', 'brings clients back.'],
-    lead: "Permanent hair removal with 4-wavelength technology, for every skin and hair type. We help you choose the right machine for your salon, train you, and repair it if needed.",
+    lead: "Long-lasting hair removal with 4-wavelength technology, for every skin and hair type. We help you choose the right machine for your salon, train you, and repair it if needed.",
     imageAlt: 'Diode laser hair removal with an OLYMPIA machine in the salon',
   },
   usp: [
-    { title: '2-year full warranty', sub: 'on every new machine' },
+    { title: '2-year warranty', sub: 'on every new machine' },
     { title: '8-hour on-site training', sub: '+ 6 months of follow-up' },
     { title: 'Our own service in Hungary', sub: 'fast repair in Érd' },
     { title: '0% APR instalments', sub: '50% deposit + monthly payments' },
@@ -84,7 +84,7 @@ export const en: ShowcaseCopy = {
     imageAlt: 'OLYMPIA diode laser handpiece during treatment',
     items: [
       {
-        title: 'Fast payback',
+        title: 'Payback – illustrative calculation',
         text: 'With about 3-4 clients per working day, a treatment fee of 12 000 Ft and a cost of 2 000 Ft per treatment, you keep a margin of 600 000-800 000 Ft a month. That way the machine can pay for itself in about 3.3-3.7 months. Illustrative calculation, not a financial promise.',
       },
       {

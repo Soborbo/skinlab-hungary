@@ -56,7 +56,7 @@ export const ro: ShowcaseCopy = {
     imageAlt: 'Tratament facial cu microace cu Bio Pen Q2 în salon',
   },
   usp: [
-    { title: 'Garanție completă 2 ani', sub: 'pentru fiecare aparat nou' },
+    { title: 'Garanție 2 ani', sub: 'pentru fiecare aparat nou' },
     { title: 'Service propriu în Ungaria', sub: 'reparații rapide la Érd' },
     { title: 'Rate cu DAE 0%', sub: 'pentru aparate peste 100 000 Ft' },
     { title: 'Consultanță personală', sub: 'de la fondatori' },

@@ -54,7 +54,7 @@ export const de: ShowcaseCopy = {
     imageAlt: 'Carbon-Peeling-Behandlung mit dem PIXEL ND:YAG-Laser, mit Schutzbrille',
   },
   usp: [
-    { title: '2 Jahre Vollgarantie', sub: 'auf jedes neue Gerät' },
+    { title: '2 Jahre Garantie', sub: 'auf jedes neue Gerät' },
     { title: 'FAR-zertifizierte Schulung', sub: 'in kleiner Gruppe, mit Modell' },
     { title: 'Eigener Service in Ungarn', sub: 'schnelle Reparatur in Érd' },
     { title: 'Ratenzahlung zu 0 % Zinsen', sub: '50 % Anzahlung + Monatsraten' },

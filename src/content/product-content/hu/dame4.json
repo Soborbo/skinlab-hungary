@@ -95,9 +95,9 @@
         "image": "@assets/products/DAME4_01.webp"
       },
       {
-        "title": "Gazdasági megtérülés – 1-3 hónap alatt",
-        "description": "A DAME4 kimagaslóan gyors megtérülést biztosít, mivel a kezelésekhez nincs szükség fogyóanyagra, a gép energiafogyasztása alacsony, a kezelési idő pedig akár fele a hagyományos gépekének.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Napi 5–6 vendéggel akár 1 hónap alatt megtérül</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M lövés = akár 5–7 év folyamatos működés</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Nincs fogyóanyag, minimális karbantartás</div>\n</div>",
-        "highlight": "Átlagos forgalmú szalon esetében 2–3 hónapon belül visszahozható a gép ára.",
+        "title": "Üzemeltetési költség és megtérülés",
+        "description": "A DAME4 üzemeltetési költsége alacsony, mivel a kezelésekhez nincs szükség fogyóanyagra, a gép energiafogyasztása alacsony, a kezelési idő pedig akár fele a hagyományos gépekének.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>A megtérülés a vendégszámodtól és az áraidtól függ – számold ki a ROI-kalkulátorral</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M lövés = akár 5–7 év folyamatos működés</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Nincs fogyóanyag, minimális karbantartás</div>\n</div>",
+        "highlight": "Hogy mennyi idő alatt térül meg, az a vendégszámodtól, az áraidtól és a költségeidtől függ.",
         "image": "@assets/products/DAME4_04.webp"
       }
     ]
@@ -169,7 +169,7 @@
     },
     {
       "question": "Mennyi idő alatt térül meg a DAME4?",
-      "answer": "Átlagos forgalmú szalon esetében 2–3 hónap alatt. Intenzív kihasználtság mellett (napi 5–6 vendég) a befektetés akár 1 hónap alatt is megtérülhet. A géphez nem kell fogyóanyag, és az energiafogyasztása alacsony."
+      "answer": "Hogy mennyi idő alatt térül meg, az a vendégszámodtól, az áraidtól és a költségeidtől függ. A géphez nem kell fogyóanyag, és az energiafogyasztása alacsony."
     },
     {
       "question": "Milyen garanciát kapok?",

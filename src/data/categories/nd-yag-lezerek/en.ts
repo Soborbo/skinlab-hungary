@@ -54,7 +54,7 @@ export const en: ShowcaseCopy = {
     imageAlt: 'Carbon peeling treatment with the PIXEL ND:YAG laser, with protective goggles',
   },
   usp: [
-    { title: '2-year full warranty', sub: 'on every new machine' },
+    { title: '2-year warranty', sub: 'on every new machine' },
     { title: 'FAR-certified training', sub: 'in a small group, with a model' },
     { title: 'Our own service in Hungary', sub: 'fast repair in Érd' },
     { title: '0% APR instalments', sub: '50% deposit + monthly payments' },

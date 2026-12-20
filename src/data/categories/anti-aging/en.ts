@@ -56,7 +56,7 @@ export const en: ShowcaseCopy = {
     imageAlt: 'Microneedling facial with the Bio Pen Q2 in the salon',
   },
   usp: [
-    { title: '2-year full warranty', sub: 'on every new machine' },
+    { title: '2-year warranty', sub: 'on every new machine' },
     { title: 'Our own service in Hungary', sub: 'fast repair in Érd' },
     { title: '0% APR instalments', sub: 'on machines over 100 000 Ft' },
     { title: 'Personal advice', sub: 'from the founders' },

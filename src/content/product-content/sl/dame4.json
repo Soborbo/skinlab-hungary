@@ -95,9 +95,9 @@
         "image": "@assets/products/DAME4_01.webp"
       },
       {
-        "title": "Gospodarsko povračilo – v 1–3 mesecih",
-        "description": "DAME4 zagotavlja izjemno hitro povračilo, saj za tretmaje ni potreben potrošni material, poraba energije naprave je nizka, čas tretmaja pa je do polovico krajši od običajnih naprav.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Ob 5–6 strankah dnevno se lahko povrne že v 1 mesecu</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M bliskov = do 5–7 let neprekinjenega delovanja</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Brez potrošnega materiala, minimalno vzdrževanje</div>\n</div>",
-        "highlight": "Pri salonu s povprečnim prometom se cena naprave povrne v 2–3 mesecih.",
+        "title": "Stroški delovanja in povrnitev naložbe",
+        "description": "DAME4 ima nizke stroške delovanja, saj za tretmaje ni potreben potrošni material, poraba energije naprave je nizka, čas tretmaja pa je do polovico krajši od običajnih naprav.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Povrnitev je odvisna od števila strank in vaših cen – izračunajte jo s kalkulatorjem ROI</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M bliskov = do 5–7 let neprekinjenega delovanja</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Brez potrošnega materiala, minimalno vzdrževanje</div>\n</div>",
+        "highlight": "Kako hitro se naprava povrne, je odvisno od števila strank, vaših cen in stroškov.",
         "image": "@assets/products/DAME4_04.webp"
       }
     ]
@@ -168,11 +168,11 @@
     },
     {
       "question": "V kolikšnem času se naložba DAME4 povrne?",
-      "answer": "Pri salonu s povprečnim prometom v 2–3 mesecih. Ob intenzivni zasedenosti (5–6 strank dnevno) se lahko naložba povrne že v 1 mesecu. Naprava ne potrebuje potrošnega materiala, poraba energije pa je nizka."
+      "answer": "Kako hitro se naprava povrne, je odvisno od števila strank, vaših cen in stroškov. Naprava ne potrebuje potrošnega materiala, poraba energije pa je nizka."
     },
     {
       "question": "Kakšno garancijo dobim?",
-      "answer": "Zagotavljamo 3-letno polno garancijo s tovarniško podporo za dele in servis. Če bo popravilo predvidoma trajalo več kot 10 delovnih dni, za čas popravila zagotovimo nadomestno napravo, glede na zalogo, da delovanje vašega salona ne bo prekinjeno."
+      "answer": "Zagotavljamo 3-letno garancijo s tovarniško podporo za dele in servis. Če bo popravilo predvidoma trajalo več kot 10 delovnih dni, za čas popravila zagotovimo nadomestno napravo, glede na zalogo, da delovanje vašega salona ne bo prekinjeno."
     },
     {
       "question": "Ali je tretma res neboleč?",
@@ -198,7 +198,7 @@
     "Zaščitna očala (za izvajalca + stranko)",
     "Navodila za uporabo (v slovenščini)",
     "Usposabljanje za upravljanje naprave (certifikat FAR)",
-    "3-letna polna garancija",
+    "3-letna garancija",
     "Nadomestna naprava pri popravilih, daljših od 10 delovnih dni (glede na zalogo)"
   ]
 }

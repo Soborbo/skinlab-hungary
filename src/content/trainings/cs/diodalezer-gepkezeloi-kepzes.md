@@ -1,7 +1,7 @@
 ---
 name: "Školení epilace diodovým laserem"
-description: "Profesionální školení trvalé epilace diodovým laserem – selektivní fototermolýza, parametrizace na míru typu pokožky a chlupů, mezinárodní protokoly a praktická výuka na modelech."
-shortDescription: "Bezpečné a účinné provádění trvalé epilace diodovým laserem – od principu selektivní fototermolýzy až po parametrizaci na míru typu pokožky a chlupů, postavené na mezinárodních (polských) protokolech, s praktickou výukou na modelech."
+description: "Profesionální školení dlouhodobé epilace diodovým laserem – selektivní fototermolýza, parametrizace na míru typu pokožky a chlupů, mezinárodní protokoly a praktická výuka na modelech."
+shortDescription: "Bezpečné a účinné provádění dlouhodobé epilace diodovým laserem – od principu selektivní fototermolýzy až po parametrizaci na míru typu pokožky a chlupů, postavené na mezinárodních (polských) protokolech, s praktickou výukou na modelech."
 price: 99990
 priceFormatted: "99 990 Ft"
 duration: "Cca 4 hodiny"

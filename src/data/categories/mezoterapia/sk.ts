@@ -32,7 +32,7 @@ export const sk: ShowcaseCopy = {
     imageAlt: 'Bezihlová mezoterapeutická hlavica DermaTECH+ v ruke',
   },
   usp: [
-    { title: 'Plná záruka 2 roky', sub: 'na každé nové zariadenie' },
+    { title: 'Záruka 2 roky', sub: 'na každé nové zariadenie' },
     { title: 'Vlastný servis v Maďarsku', sub: 'rýchla oprava v Érde' },
     { title: 'Kompletné školenie v cene', sub: 'zaškolíme ťa na zariadenie' },
     { title: 'Osobné poradenstvo', sub: 'od zakladateľov' },

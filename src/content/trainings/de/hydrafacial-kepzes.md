@@ -1,7 +1,7 @@
 ---
-name: "Hydro-Facial / AquaPeeling Schulung"
-description: "Professionelle Hydro-Facial / AquaPeeling Schulung – Hautdiagnostik, Wirkstoffkunde und Behandlungsprotokolle, mit denen Sie eindrucksvolle, schmerzfreie Gesichtsbehandlungen anbieten."
-shortDescription: "Im Kern einer Hydro-Facial / AquaPeeling Behandlung entscheidet nicht das Gerät, sondern das Wissen: Hautdiagnostik, Wirkstoffkunde und Protokolle, mit denen Sie eindrucksvolle Gesichtsbehandlungen anbieten, die zum Kundenliebling werden – mit theoretischer und praktischer Ausbildung am Modell."
+name: "Hydrodermabrasion (Aqua Peeling) Schulung"
+description: "Professionelle Hydrodermabrasion (Aqua Peeling) Schulung – Hautdiagnostik, Wirkstoffkunde und Behandlungsprotokolle, mit denen Sie eindrucksvolle, schonende Gesichtsbehandlungen anbieten."
+shortDescription: "Im Kern einer Hydrodermabrasions- (Aqua-Peeling-)Behandlung entscheidet nicht das Gerät, sondern das Wissen: Hautdiagnostik, Wirkstoffkunde und Protokolle, mit denen Sie eindrucksvolle Gesichtsbehandlungen anbieten, die zum Kundenliebling werden – mit theoretischer und praktischer Ausbildung am Modell."
 price: 79990
 priceFormatted: "79 990 Ft"
 duration: "Ca. 3 Stunden"
@@ -9,7 +9,7 @@ maxParticipants: 4
 certificate: "FAR-registriertes Zertifikat mit B-Nummer"
 topics:
   - "Rechtlicher Hintergrund und Hygienevorschriften"
-  - "Funktionsweise der Hydro-Facial / Vakuumtechnologie"
+  - "Funktionsweise der Hydrodermabrasion und der Vakuumtechnologie"
   - "Erkennen von Hauttypen und Hautproblemen"
   - "Wirkstoffkunde (Hyaluronsäure, Niacinamid, Antioxidantien)"
   - "Indikationen und Kontraindikationen"
@@ -24,7 +24,7 @@ image: "@assets/hydrofacial-aquapeeling-kepzes.png"
 featured: true
 ---
 
-Die Hydro-Facial (AquaPeeling) Behandlung ist eines der beliebtesten, schmerzfreien Verfahren zur Hauterneuerung unserer Zeit. Die Behandlung reinigt, hydratisiert und revitalisiert die Haut gleichzeitig und kann daher das ganze Jahr über einem breiten Kundenkreis angeboten werden.
+Die Hydrodermabrasion (Aqua Peeling) ist eines der beliebten, schonenden Verfahren zur Hauterneuerung unserer Zeit. Die Behandlung reinigt, hydratisiert und revitalisiert die Haut gleichzeitig und kann daher das ganze Jahr über einem breiten Kundenkreis angeboten werden.
 
 Ziel unserer Schulung ist es, dass Sie nicht nur die Bedienung des Geräts erlernen, sondern die Funktionsweise der Haut, die Rolle der Wirkstoffe sowie jene Protokolle verstehen, mit denen Sie eindrucksvolle Ergebnisse erzielen können.
 
@@ -48,7 +48,7 @@ Wir sind überzeugt, dass eine erfolgreiche Behandlung nicht vom Gerät abhängt
 
 ### 2. Theoretische Ausbildung
 
-#### Funktionsweise der Hydro-Facial Technologie
+#### Funktionsweise der Hydrodermabrasion
 
 - Das Funktionsprinzip der Vakuumtechnologie
 - Hautreinigung und flüssigkeitsbasiertes Peeling
@@ -117,9 +117,9 @@ Im Rahmen der Schulung übergeben wir Ihnen einen ausführlichen Leitfaden zur H
 
 Die empfohlenen professionellen Produkte und Wirkstoffe sind bei uns an einem Ort erhältlich.
 
-## Warum lieben die Kundinnen und Kunden die Hydro-Facial Behandlung?
+## Warum lieben die Kundinnen und Kunden die Hydrodermabrasion?
 
-Hydro-Facial ist eine der beliebtesten Gesichtsbehandlungen, weil sie bereits nach der ersten Anwendung ein eindrucksvolles Ergebnis bieten kann:
+Die Hydrodermabrasion ist eine beliebte Gesichtsbehandlung, weil sie bereits nach der ersten Anwendung ein eindrucksvolles Ergebnis bieten kann:
 
 - Frischere, strahlendere Gesichtshaut
 - Intensive Hydratation
@@ -128,11 +128,11 @@ Hydro-Facial ist eine der beliebtesten Gesichtsbehandlungen, weil sie bereits na
 - Ein gesünderes Strahlen
 - Ein natürliches Erscheinungsbild ganz ohne Make-up
 
-Mit der richtigen Technik, gut gewählten Wirkstoffen und personalisierten Protokollen kann die Hydro-Facial Behandlung zu einer überaus eindrucksvollen und beliebten Dienstleistung werden.
+Mit der richtigen Technik, gut gewählten Wirkstoffen und personalisierten Protokollen kann die Hydrodermabrasion zu einer überaus eindrucksvollen und beliebten Dienstleistung werden.
 
 ## Sie verwenden Ihr „Hydra"-Gerät, doch Ihre Kundinnen und Kunden sind mit den Ergebnissen trotzdem nicht zufrieden?
 
-Viele glauben, dass der Erfolg einer Hydro-Facial- oder AquaPeeling-Behandlung ausschließlich von der Qualität des Geräts, der Stärke des Vakuums oder der Saugleistung abhängt. Die Realität ist jedoch, dass hinter eindrucksvollen Ergebnissen in erster Linie das Wissen der Fachkraft steht.
+Viele glauben, dass der Erfolg einer Hydrodermabrasions- oder Aqua-Peeling-Behandlung ausschließlich von der Qualität des Geräts, der Stärke des Vakuums oder der Saugleistung abhängt. Die Realität ist jedoch, dass hinter eindrucksvollen Ergebnissen in erster Linie das Wissen der Fachkraft steht.
 
 Der richtige Druck und die richtige Saugkraft sind natürlich wichtig, allein reichen sie jedoch nicht aus. Den wahren Unterschied machen die folgenden Punkte:
 
@@ -144,7 +144,7 @@ Der richtige Druck und die richtige Saugkraft sind natürlich wichtig, allein re
 - Das angewandte Behandlungsprotokoll
 - Die Empfehlungen für die häusliche Pflege
 
-Eine professionelle Hydro-Facial Behandlung besteht nicht darin, mit dem Behandlungskopf „über die Haut zu fahren". Hinter erfolgreichen Behandlungen stehen bewusste Protokolle, Diagnostik und praktische Erfahrung. In unserer Schulung zeigen wir Ihnen jene Techniken und fachlichen Kniffe, mit denen Sie tatsächlich eindrucksvolle Ergebnisse erzielen und derentwegen Ihre Kundinnen und Kunden wiederkommen.
+Eine professionelle Hydrodermabrasionsbehandlung besteht nicht darin, mit dem Behandlungskopf „über die Haut zu fahren". Hinter erfolgreichen Behandlungen stehen bewusste Protokolle, Diagnostik und praktische Erfahrung. In unserer Schulung zeigen wir Ihnen jene Techniken und fachlichen Kniffe, mit denen Sie tatsächlich eindrucksvolle Ergebnisse erzielen und derentwegen Ihre Kundinnen und Kunden wiederkommen.
 
 ## Standort
 

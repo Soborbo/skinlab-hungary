@@ -95,9 +95,9 @@
         "image": "@assets/products/DAME4_01.webp"
       },
       {
-        "title": "Return on investment – within 1-3 months",
-        "description": "The DAME4 delivers exceptionally fast ROI, since no consumables are needed for treatments, the device's energy consumption is low, and treatment time is up to half that of conventional devices.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>With 5–6 clients per day, ROI in as little as 1 month</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M shots = up to 5–7 years of continuous operation</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>No consumables, minimal maintenance</div>\n</div>",
-        "highlight": "For an average-traffic salon, the device pays for itself within 2–3 months.",
+        "title": "Running costs and payback",
+        "description": "The DAME4 keeps running costs low: no consumables are needed for treatments, the device's energy consumption is low, and treatment time is up to half that of conventional devices.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Payback depends on your client numbers and prices – run your own numbers in the ROI calculator</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M shots = up to 5–7 years of continuous operation</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>No consumables, minimal maintenance</div>\n</div>",
+        "highlight": "How quickly the device pays for itself depends on your client numbers, your prices and your costs. The calculation is illustrative, not an income promise.",
         "image": "@assets/products/DAME4_04.webp"
       }
     ]
@@ -169,11 +169,11 @@
     },
     {
       "question": "How quickly does the DAME4 pay for itself?",
-      "answer": "For an average-traffic salon, within 2–3 months. With intensive utilization (5–6 clients per day), the investment can pay for itself in as little as 1 month. No consumables are needed, and energy consumption is low."
+      "answer": "No consumables are needed, and energy consumption is low. How quickly the device pays for itself depends on your client numbers, your prices and your costs; use the ROI calculator to run your own numbers. The calculation is illustrative, not an income promise."
     },
     {
       "question": "What warranty do I get?",
-      "answer": "We provide a 3-year comprehensive warranty with factory parts and service support. If a repair takes more than 10 working days, we provide a replacement device, subject to availability."
+      "answer": "We provide a 3-year warranty with factory parts and service support. If a repair takes more than 10 working days, we provide a replacement device, subject to availability."
     },
     {
       "question": "Is the treatment really painless?",
@@ -199,7 +199,7 @@
     "Safety glasses (operator + client)",
     "User manual (Hungarian)",
     "Operator training (FAR certificate)",
-    "3-year comprehensive warranty",
+    "3-year warranty",
     "Replacement device programme for longer repairs"
   ]
 }
