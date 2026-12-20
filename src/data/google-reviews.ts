@@ -16,6 +16,16 @@ export interface GoogleReview {
   avatar?: string;
   text: string;
   translations: Record<Exclude<Locale, 'hu'>, string>;
+  /**
+   * Mely termékoldalakon jelenhet meg. CSAK olyan gép/termék, amelyet az
+   * értékelő a véleményében maga megnevez (pl. „yag-lézert” → Nd:YAG kategória).
+   * Cégről szóló vélemény: termékoldalon sem adhat Product-schema csillagot.
+   */
+  productMatch?: {
+    categories?: string[];
+    slugs?: string[];
+    slugPrefixes?: string[];
+  };
 }
 
 /** A vélemény szövege az oldal nyelvén (magyarul az eredeti). */
@@ -23,10 +33,22 @@ export function reviewText(review: GoogleReview, locale: Locale): string {
   return locale === 'hu' ? review.text : review.translations[locale];
 }
 
+/** Az adott termékoldalhoz illő Google-vélemények (lásd `productMatch`). */
+export function googleReviewsForProduct(slug: string, categorySlug: string): GoogleReview[] {
+  return GOOGLE_REVIEWS.filter(({ productMatch: m }) =>
+    !!m && (
+      (m.categories?.includes(categorySlug) ?? false) ||
+      (m.slugs?.includes(slug) ?? false) ||
+      (m.slugPrefixes?.some((prefix) => slug.startsWith(prefix)) ?? false)
+    ));
+}
+
 export const GOOGLE_REVIEWS: GoogleReview[] = [
   {
     name: 'Hajnalka Török',
     avatar: '/images/reviews/torok-hajnalka.webp',
+    // „egy yag-lézert és egy Frost Cold plazma gépet vásároltam”
+    productMatch: { categories: ['nd-yag-lezerek', 'hidegplazma'] },
     text: 'Szívből ajánlom a Skinlab csapatát! Számomra egyértelműen az egyik legmegbízhatóbb választás a professzionális gépek terén. Én is tőlük választottam a gépeimet, és maximálisan elégedett vagyok velük. A gépeik magas minőségűek, megbízhatóak, professzionálisak, és a mindennapi munkában is abszolút hozzák azt a színvonalat, amit egy szakember elvár.\nÉn szemelyszerint egy yag-lézert és egy Frost Cold plazma gépet vásároltam tőlük, de tervben vannak további gépek beszerzése is… Ha egyszer valaki itt jár “megfertőződik” 👌🏻\nAmi számomra különösen fontos, hogy náluk nem ér véget a történet a gép megvásárlásával. Az oktatásuk nagyon átfogó és alapos, minden szükséges tudást átadnak ahhoz, hogy az ember magabiztosan és biztonságosan tudjon dolgozni. Ha pedig később merül fel kérdés, akkor is segítőkészek és elérhetőek.\nNekem fontos, hogy ne csak egy jó minőségű gépet vásároljak, hanem valódi szakmai hátteret és támogatást is kapjak mellé. A Skinlabnál ezt mind megtaláltam, ezért nem véletlen, hogy nálam is minden gép tőlük van. Jó szívvel ajánlom őket! 🤍',
     translations: {
       en: "I wholeheartedly recommend the Skinlab team! For me, they are clearly one of the most reliable choices when it comes to professional machines. I chose my machines from them too, and I am completely satisfied. Their machines are high quality, reliable and professional, and in everyday work they deliver exactly the standard a professional expects.\nPersonally, I bought a YAG laser and a Frost Cold Plasma machine from them, and I am planning to buy more… Once you've been here, you get \"hooked\" 👌🏻\nWhat matters most to me is that with them the story doesn't end when you buy the machine. Their training is very comprehensive and thorough; they pass on all the knowledge you need to work confidently and safely. And if questions come up later, they are still helpful and available.\nIt's important to me not just to buy a high-quality machine, but also to get real professional background and support with it. I found all of this at Skinlab, so it's no coincidence that all my machines come from them. I recommend them with all my heart! 🤍",
@@ -41,6 +63,13 @@ export const GOOGLE_REVIEWS: GoogleReview[] = [
   },
   {
     name: 'Dora Racz',
+    // „Diódalézer, Yag Lèzer, …, Elite Pod system arckezelő, Mezo, …, Tetovalógépek
+    // illetve pigmentek, tetovàlótűk ès … Monduniq termékeket is tőlük szereztem be”
+    productMatch: {
+      categories: ['diodalezerek', 'nd-yag-lezerek', 'mezoterapia', 'sminktetovalas'],
+      slugs: ['elitepod', 'faviamo-tumodul', 'mast-oceanheart-tumodul-030mm-1rl'],
+      slugPrefixes: ['monduniq-'],
+    },
     text: '❤️❤️❤️❤️ Legjobb\nDiódalézer,Yag Lèzer, Fusion Plasma,Elite Pod system arckezelő,Mezo,Motoros kezelőàgy,Tetovalógépek illetve pigmentek , tetovàlótűk ès még a professzionális Monduniq termékeket is tőlük szereztem be!! Szerintem ez mindent elàrul :)) Èvek óta visszatérő vàsàrlójuk vagyok :) Bàtran ajànlom őket :)',
     translations: {
       en: "❤️❤️❤️❤️ The best\nDiode laser, YAG laser, Fusion Plasma, Elite Pod system facial device, mesotherapy, motorized treatment bed, tattoo machines and pigments, tattoo needles and even the professional M'onduniq products – I got them all from them!! I think that says it all :)) I've been a returning customer for years :) I can recommend them without hesitation :)",

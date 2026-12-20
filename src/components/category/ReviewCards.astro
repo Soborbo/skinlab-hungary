@@ -12,7 +12,7 @@
  */
 import GoogleMark from './GoogleMark.astro';
 import { GOOGLE_RATING } from '@/lib/constants';
-import { GOOGLE_REVIEWS, reviewText } from '@/data/google-reviews';
+import { GOOGLE_REVIEWS, reviewText, type GoogleReview } from '@/data/google-reviews';
 import { getLocaleFromUrl, t, type Locale } from '@/i18n/ui';
 import { showcaseUi } from '@/i18n/showcase';
 
@@ -20,14 +20,20 @@ interface Props {
   title: string;
   /** Mobilon a szekció végén megjelenő CTA célja. */
   ctaHref?: string;
+  /** Alapból az első 3 vélemény; termékoldalon a termékhez illők. */
+  reviews?: GoogleReview[];
+  /** A cégszintű Google-átlag jelvénye. Termékoldalon kikapcsolva, hogy ne
+   *  tűnjön a termék értékelésének. */
+  showRating?: boolean;
 }
 
-const { title, ctaHref } = Astro.props;
+const { title, ctaHref, reviews: reviewsProp, showRating = true } = Astro.props;
 const locale = getLocaleFromUrl(Astro.url) as Locale;
 const ui = showcaseUi(locale);
-const rating = GOOGLE_RATING ? GOOGLE_RATING.value.toFixed(1).replace('.', ',') : null;
+const rating = showRating && GOOGLE_RATING ? GOOGLE_RATING.value.toFixed(1).replace('.', ',') : null;
 const initials = (name: string): string => name.split(/\s+/).map((p) => p[0]).slice(0, 2).join('').toUpperCase();
-const reviews = GOOGLE_REVIEWS.slice(0, 3);
+const reviews = (reviewsProp ?? GOOGLE_REVIEWS).slice(0, 3);
+const gridCols = reviews.length === 1 ? 'max-w-xl' : reviews.length === 2 ? 'max-w-[720px] dt:grid-cols-2' : 'max-w-[1080px] dt:grid-cols-3';
 ---
 
 <section id="velemenyek" class="scroll-mt-24 bg-blush py-20 dt:py-[88px]">
@@ -48,7 +54,7 @@ const reviews = GOOGLE_REVIEWS.slice(0, 3);
       {/*
       <button type="button" class="rv-nav max-dt:hidden" data-rv-step="-1" aria-label="Előző vélemény">‹</button>
       */}
-      <div class="grid max-w-[1080px] flex-1 grid-cols-1 items-stretch gap-6 dt:grid-cols-3 dt:gap-5" aria-live="polite" data-rv-grid>
+      <div class:list={['grid flex-1 grid-cols-1 items-stretch gap-6 dt:gap-5', gridCols]} aria-live="polite" data-rv-grid>
         {reviews.map((review, i) => (
           <article class="rv-card sl-lift flex flex-col gap-4 rounded-[14px] bg-white p-7 dt:gap-3.5 dt:rounded-[18px] dt:p-6">
             <div class="relative h-8 dt:hidden" aria-hidden="true"><span class="absolute -top-10 left-0 font-heading text-[80px] leading-none text-primary-300">„</span></div>
