@@ -1,7 +1,7 @@
 ---
-name: "Curs Hydro-Facial / AquaPeeling"
-description: "Curs profesional Hydro-Facial / AquaPeeling – diagnostic al pielii, cunoașterea substanțelor active și protocoale de tratament cu care oferi tratamente faciale spectaculoase și fără durere."
-shortDescription: "În profunzimea tratamentului Hydro-Facial / AquaPeeling nu aparatul, ci cunoștințele fac diferența: diagnostic al pielii, cunoașterea substanțelor active și protocoale cu care oferi tratamente faciale spectaculoase, preferate de clienți – cu instruire teoretică și practică, pe model."
+name: "Curs de hidrodermabraziune (aqua peeling)"
+description: "Curs profesional de hidrodermabraziune (aqua peeling) – diagnostic al pielii, cunoașterea substanțelor active și protocoale de tratament cu care oferi tratamente faciale spectaculoase și delicate."
+shortDescription: "În profunzimea tratamentului de hidrodermabraziune (aqua peeling) nu aparatul, ci cunoștințele fac diferența: diagnostic al pielii, cunoașterea substanțelor active și protocoale cu care oferi tratamente faciale spectaculoase, preferate de clienți – cu instruire teoretică și practică, pe model."
 price: 79990
 priceFormatted: "79 990 Ft"
 duration: "Aprox. 3 ore"
@@ -9,7 +9,7 @@ maxParticipants: 4
 certificate: "Certificat înregistrat FAR, cu număr B"
 topics:
   - "Cadrul legal și cerințele de igienă"
-  - "Funcționarea tehnologiei Hydro-Facial / cu vacuum"
+  - "Funcționarea hidrodermabraziunii și a tehnologiei cu vacuum"
   - "Recunoașterea tipurilor de piele și a problemelor cutanate"
   - "Cunoașterea substanțelor active (acid hialuronic, niacinamidă, antioxidanți)"
   - "Indicații și contraindicații"
@@ -24,7 +24,7 @@ image: "@assets/hydrofacial-aquapeeling-kepzes.png"
 featured: true
 ---
 
-Tratamentul Hydro-Facial (AquaPeeling) este una dintre cele mai populare proceduri de reînnoire a pielii, fără durere, din zilele noastre. Tratamentul curăță, hidratează și revitalizează pielea în același timp, motiv pentru care poate fi oferit unei game largi de clienți pe tot parcursul anului.
+Tratamentul de hidrodermabraziune (aqua peeling) este una dintre procedurile populare și delicate de reînnoire a pielii din zilele noastre. Tratamentul curăță, hidratează și revitalizează pielea în același timp, motiv pentru care poate fi oferit unei game largi de clienți pe tot parcursul anului.
 
 Scopul cursului nostru este ca tu să nu îți însușești doar operarea aparatului, ci să înțelegi funcționarea pielii, rolul substanțelor active și acele protocoale cu care poți obține rezultate spectaculoase.
 
@@ -48,7 +48,7 @@ Credem că succesul unui tratament nu depinde de aparat, ci de cunoștințele po
 
 ### 2. Instruire teoretică
 
-#### Funcționarea tehnologiei Hydro-Facial
+#### Funcționarea hidrodermabraziunii
 
 - Principiul de funcționare al tehnologiei cu vacuum
 - Curățarea pielii și exfolierea cu lichid
@@ -117,9 +117,9 @@ Prezența modelului este necesară exclusiv în ultima oră a cursului. **Modelu
 
 Produsele profesionale și substanțele active recomandate pot fi achiziționate la noi într-un singur loc.
 
-## De ce le place clienților tratamentul Hydro-Facial?
+## De ce le place clienților tratamentul de hidrodermabraziune?
 
-Hydro-Facial este unul dintre cele mai populare tratamente faciale, deoarece poate oferi un rezultat spectaculos încă de la prima ședință:
+Hidrodermabraziunea este un tratament facial popular, deoarece poate oferi un rezultat spectaculos încă de la prima ședință:
 
 - Ten mai proaspăt, mai luminos
 - Hidratare intensă
@@ -128,11 +128,11 @@ Hydro-Facial este unul dintre cele mai populare tratamente faciale, deoarece poa
 - Strălucire mai sănătoasă
 - Aspect natural, fără machiaj
 
-Cu ajutorul tehnicii corecte, al substanțelor active bine alese și al protocoalelor personalizate, tratamentul Hydro-Facial poate deveni un serviciu extrem de spectaculos și preferat de clienți.
+Cu ajutorul tehnicii corecte, al substanțelor active bine alese și al protocoalelor personalizate, tratamentul de hidrodermabraziune poate deveni un serviciu extrem de spectaculos și preferat de clienți.
 
 ## Îți folosești aparatul „hydra", dar clienții tot nu sunt mulțumiți de rezultate?
 
-Mulți cred că succesul unui tratament Hydro-Facial sau AquaPeeling este determinat exclusiv de calitatea aparatului, de puterea vacuumului sau de energia de aspirație. Realitatea este însă că, în spatele rezultatelor spectaculoase, se află în primul rând cunoștințele specialistului.
+Mulți cred că succesul unui tratament de hidrodermabraziune sau aqua peeling este determinat exclusiv de calitatea aparatului, de puterea vacuumului sau de energia de aspirație. Realitatea este însă că, în spatele rezultatelor spectaculoase, se află în primul rând cunoștințele specialistului.
 
 Presiunea și forța de aspirație potrivite sunt, desigur, importante, dar nu sunt suficiente în sine. Diferența reală o fac următoarele:
 
@@ -144,7 +144,7 @@ Presiunea și forța de aspirație potrivite sunt, desigur, importante, dar nu s
 - Protocolul de tratament aplicat
 - Recomandările de îngrijire la domiciliu
 
-Un tratament Hydro-Facial profesional nu constă în a „trece" cu piesa de tratament peste piele. În spatele tratamentelor de succes se află protocoale bine gândite, diagnostic și experiență practică. În cadrul cursului nostru îți arătăm acele tehnici și trucuri profesionale cu care poți obține cu adevărat rezultate spectaculoase și datorită cărora clienții tăi revin.
+Un tratament profesional de hidrodermabraziune nu constă în a „trece" cu piesa de tratament peste piele. În spatele tratamentelor de succes se află protocoale bine gândite, diagnostic și experiență practică. În cadrul cursului nostru îți arătăm acele tehnici și trucuri profesionale cu care poți obține cu adevărat rezultate spectaculoase și datorită cărora clienții tăi revin.
 
 ## Locație
 

@@ -52,7 +52,7 @@ export const sl: ShowcaseCopy = {
     imageAlt: 'Naprava za tretmaje telesa THE SHAPER',
   },
   usp: [
-    { title: '2 leti polne garancije', sub: 'za vsako novo napravo' },
+    { title: '2 leti garancije', sub: 'za vsako novo napravo' },
     { title: 'Paket usposabljanja', sub: 'gradivo in protokoli' },
     { title: 'Lasten servis na Madžarskem', sub: 'hitro popravilo v Érdu' },
     { title: 'Obroki z 0 % EOM', sub: '50 % predplačilo + mesečni obroki' },

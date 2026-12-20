@@ -1,7 +1,7 @@
 ---
-name: "Obuka za Hydro-Facial / AquaPeeling"
-description: "Profesionalna obuka za Hydro-Facial / AquaPeeling – dijagnostika kože, poznavanje aktivnih sastojaka i protokoli tretmana sa kojima pružate spektakularne, bezbolne tretmane lica."
-shortDescription: "U srži Hydro-Facial / AquaPeeling tretmana ne odlučuje uređaj, već znanje: dijagnostika kože, poznavanje aktivnih sastojaka i protokoli sa kojima pružate spektakularne tretmane lica koje klijenti obožavaju – uz teorijsku i praktičnu obuku na modelima."
+name: "Obuka za hidrodermabraziju (aqua peeling)"
+description: "Profesionalna obuka za hidrodermabraziju (aqua peeling) – dijagnostika kože, poznavanje aktivnih sastojaka i protokoli tretmana sa kojima pružate spektakularne, nežne tretmane lica."
+shortDescription: "U srži tretmana hidrodermabrazijom (aqua peeling) ne odlučuje uređaj, već znanje: dijagnostika kože, poznavanje aktivnih sastojaka i protokoli sa kojima pružate spektakularne tretmane lica koje klijenti obožavaju – uz teorijsku i praktičnu obuku na modelima."
 price: 79990
 priceFormatted: "79 990 Ft"
 duration: "Oko 3 sata"
@@ -9,7 +9,7 @@ maxParticipants: 4
 certificate: "FAR-registrovani sertifikat sa B-brojem"
 topics:
   - "Pravna pozadina i higijenski propisi"
-  - "Rad Hydro-Facial / vakuumske tehnologije"
+  - "Rad hidrodermabrazije i vakuumske tehnologije"
   - "Prepoznavanje tipova kože i problema kože"
   - "Poznavanje aktivnih sastojaka (hijaluronska kiselina, niacinamid, antioksidansi)"
   - "Indikacije i kontraindikacije"
@@ -24,7 +24,7 @@ image: "@assets/hydrofacial-aquapeeling-kepzes.png"
 featured: true
 ---
 
-Hydro-Facial (AquaPeeling) tretman jedan je od najpopularnijih, bezbolnih postupaka obnove kože današnjice. Tretman istovremeno čisti, hidrira i revitalizuje kožu, te se zato može ponuditi širokom krugu klijenata tokom cele godine.
+Tretman hidrodermabrazijom (aqua peeling) jedan je od popularnih, nežnih postupaka obnove kože današnjice. Tretman istovremeno čisti, hidrira i revitalizuje kožu, te se zato može ponuditi širokom krugu klijenata tokom cele godine.
 
 Cilj naše obuke je da ne savladate samo rukovanje uređajem, već da razumete funkcionisanje kože, ulogu aktivnih sastojaka i one protokole sa kojima možete postići spektakularne rezultate.
 
@@ -48,7 +48,7 @@ Verujemo da uspeh tretmana ne zavisi od uređaja, već od odgovarajućeg znanja,
 
 ### 2. Teorijska obuka
 
-#### Rad Hydro-Facial tehnologije
+#### Kako radi hidrodermabrazija
 
 - Princip rada vakuumske tehnologije
 - Čišćenje kože i tečno piling
@@ -117,9 +117,9 @@ Tokom obuke prenosimo detaljan vodič o nezi kože nakon tretmana:
 
 Preporučeni profesionalni proizvodi i aktivni sastojci mogu se nabaviti kod nas na jednom mestu.
 
-## Zašto klijenti vole Hydro-Facial tretman?
+## Zašto klijenti vole tretman hidrodermabrazijom?
 
-Hydro-Facial je jedan od najpopularnijih tretmana lica, jer već nakon prvog termina može pružiti spektakularan rezultat:
+Hidrodermabrazija je popularan tretman lica, jer već nakon prvog termina može pružiti spektakularan rezultat:
 
 - Svežija, mladolikija koža lica
 - Intenzivna hidratacija
@@ -128,11 +128,11 @@ Hydro-Facial je jedan od najpopularnijih tretmana lica, jer već nakon prvog ter
 - Zdraviji sjaj
 - Prirodan izgled bez šminke
 
-Uz odgovarajuću tehniku, dobro odabrane aktivne sastojke i personalizovane protokole, Hydro-Facial tretman može postati izuzetno spektakularna usluga koju klijenti obožavaju.
+Uz odgovarajuću tehniku, dobro odabrane aktivne sastojke i personalizovane protokole, tretman hidrodermabrazijom može postati izuzetno spektakularna usluga koju klijenti obožavaju.
 
 ## Koristite svoj „hydra" uređaj, a klijenti ipak nisu zadovoljni rezultatima?
 
-Mnogi misle da uspeh Hydro-Facial ili AquaPeeling tretmana zavisi isključivo od kvaliteta uređaja, snage vakuuma ili energije usisavanja. Realnost je, međutim, da iza spektakularnih rezultata prvenstveno stoji znanje stručnjaka.
+Mnogi misle da uspeh tretmana hidrodermabrazijom ili aqua peelinga zavisi isključivo od kvaliteta uređaja, snage vakuuma ili energije usisavanja. Realnost je, međutim, da iza spektakularnih rezultata prvenstveno stoji znanje stručnjaka.
 
 Odgovarajući pritisak i usisna snaga su naravno važni, ali sami po sebi nisu dovoljni. Stvarnu razliku čine sledeće stvari:
 
@@ -144,7 +144,7 @@ Odgovarajući pritisak i usisna snaga su naravno važni, ali sami po sebi nisu d
 - Primenjeni protokol tretmana
 - Preporuke za negu kod kuće
 
-Profesionalan Hydro-Facial tretman ne sastoji se od toga da se glavom za tretman „prođe preko kože". Iza uspešnih tretmana stoje svesni protokoli, dijagnostika i praktično iskustvo. Na našoj obuci pokazujemo vam one tehnike i stručne veštine sa kojima možete zaista postići spektakularne rezultate i zbog kojih vam se klijenti vraćaju.
+Profesionalan tretman hidrodermabrazijom ne sastoji se od toga da se glavom za tretman „prođe preko kože". Iza uspešnih tretmana stoje svesni protokoli, dijagnostika i praktično iskustvo. Na našoj obuci pokazujemo vam one tehnike i stručne veštine sa kojima možete zaista postići spektakularne rezultate i zbog kojih vam se klijenti vraćaju.
 
 ## Lokacija
 

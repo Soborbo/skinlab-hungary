@@ -53,15 +53,15 @@ export const sl: ShowcaseCopy = {
   seo: {
     name: 'Profesionalni diodni laserji',
     nameShort: 'Diodni laserji',
-    description: 'Profesionalni diodni laserji s 4 valovnimi dolžinami za trajno odstranjevanje dlak.',
+    description: 'Profesionalni diodni laserji s 4 valovnimi dolžinami za dolgotrajno odstranjevanje dlak.',
   },
   hero: {
     titleLines: ['Diodni laser, ki', 'pripelje stranke nazaj.'],
-    lead: 'Trajno odstranjevanje dlak s tehnologijo 4 valovnih dolžin, za vse tipe kože in dlak. Pomagamo ti izbrati napravo, ki ustreza tvojemu salonu, te usposobimo in jo po potrebi popravimo.',
+    lead: 'Dolgotrajno odstranjevanje dlak s tehnologijo 4 valovnih dolžin, za vse tipe kože in dlak. Pomagamo ti izbrati napravo, ki ustreza tvojemu salonu, te usposobimo in jo po potrebi popravimo.',
     imageAlt: 'Odstranjevanje dlak z diodnim laserjem OLYMPIA v salonu',
   },
   usp: [
-    { title: '2 leti polne garancije', sub: 'za vsako novo napravo' },
+    { title: '2 leti garancije', sub: 'za vsako novo napravo' },
     { title: '8-urno usposabljanje na kraju samem', sub: '+ 6 mesecev podpore' },
     { title: 'Lasten servis na Madžarskem', sub: 'hitro popravilo v Érdu' },
     { title: 'Obroki z 0 % EOM', sub: '50 % predplačilo + mesečni obroki' },
@@ -84,7 +84,7 @@ export const sl: ShowcaseCopy = {
     imageAlt: 'Glava diodnega laserja OLYMPIA med tretmajem',
     items: [
       {
-        title: 'Hitro povračilo naložbe',
+        title: 'Povrnitev naložbe – ponazoritveni izračun',
         text: 'Pri približno 3-4 strankah na delovni dan, ceni tretmaja 12 000 Ft in strošku 2 000 Ft na tretma ti mesečno ostane 600 000-800 000 Ft. Tako se naprava lahko povrne v približno 3,3-3,7 meseca. Ponazoritveni izračun, ne finančna obljuba.',
       },
       {

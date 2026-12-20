@@ -20,12 +20,33 @@
     "Certification": "CE-certified device"
   },
   "stats": [
-    { "value": "9", "unit": "in 1", "label": "Functions", "icon": "layers" },
-    { "value": "3", "label": "Plasma technologies", "icon": "zap" },
-    { "value": "2", "unit": "years", "label": "Warranty", "icon": "shield" },
-    { "value": "0", "unit": "min", "label": "Recovery time", "icon": "clock" }
+    {
+      "value": "9",
+      "unit": "in 1",
+      "label": "Functions",
+      "icon": "layers"
+    },
+    {
+      "value": "3",
+      "label": "Plasma technologies",
+      "icon": "zap"
+    },
+    {
+      "value": "2",
+      "unit": "years",
+      "label": "Warranty",
+      "icon": "shield"
+    },
+    {
+      "value": "0",
+      "unit": "min",
+      "label": "Recovery time",
+      "icon": "clock"
+    }
   ],
-  "roi": { "defaultTreatmentPrice": 20000 },
+  "roi": {
+    "defaultTreatmentPrice": 20000
+  },
   "videoDescription": {
     "headline": "Why now is the right time to think about cold plasma",
     "paragraphs": [
@@ -117,20 +138,6 @@
     "duration": "One-day intensive training",
     "ctaText": "Interested in training"
   },
-  "testimonials": [
-    {
-      "name": "Vivien Szabó",
-      "date": "2026. 01. 15.",
-      "text": "I had been looking for a device that would allow me to <mark>truly offer premium facial treatments to my clients</mark>. THE FROST delivers exactly that! Clients love that there's no pain, no recovery time, yet the results are impressive. The ozone plasma is particularly effective for acne-prone skin.",
-      "rating": 5
-    },
-    {
-      "name": "Petra Molnár",
-      "date": "2026. 02. 03.",
-      "text": "Cold plasma technology was what helped my salon <mark>stand out from the competition</mark>. It's still available in very few places, and clients specifically seek it out. The 9 functions fully cover facial treatment needs, and the training was very thorough.",
-      "rating": 5
-    }
-  ],
   "expertQuote": {
     "quote": "Cold plasma is one of the most dynamically developing areas in the cosmetics industry. Those who introduce it now gain a real competitive advantage – both the technology's effectiveness and market demand support this.",
     "author": "Horváth László",
@@ -138,15 +145,51 @@
     "image": "/images/misc/horvath-laszlo-beuszo.jpg"
   },
   "functionCards": [
-    { "icon": "snowflake", "name": "Derma Plasma", "description": "Skin rejuvenation, pore cleansing with cold plasma" },
-    { "icon": "zap", "name": "Stamp Plasma", "description": "Microstimulation, skin texture improvement" },
-    { "icon": "bolt", "name": "Hyper Plasma", "description": "Intensive antibacterial effect" },
-    { "icon": "sparkles", "name": "Scalp Plasma", "description": "Scalp activation, hair follicle stimulation" },
-    { "icon": "spray", "name": "Jet Plasma", "description": "Active ingredient delivery, refreshing treatment" },
-    { "icon": "sun", "name": "Warm Plasma", "description": "Skin firming, collagen stimulation with thermoplasma" },
-    { "icon": "bolt", "name": "Flash Plasma", "description": "Intensive skin activation, rejuvenation" },
-    { "icon": "eye", "name": "Diamond Plasma", "description": "Skin surface refinement, lifting effect" },
-    { "icon": "bubbles", "name": "Ozone Plasma", "description": "Natural antibacterial disinfection with ozone" }
+    {
+      "icon": "snowflake",
+      "name": "Derma Plasma",
+      "description": "Skin rejuvenation, pore cleansing with cold plasma"
+    },
+    {
+      "icon": "zap",
+      "name": "Stamp Plasma",
+      "description": "Microstimulation, skin texture improvement"
+    },
+    {
+      "icon": "bolt",
+      "name": "Hyper Plasma",
+      "description": "Intensive antibacterial effect"
+    },
+    {
+      "icon": "sparkles",
+      "name": "Scalp Plasma",
+      "description": "Scalp activation, hair follicle stimulation"
+    },
+    {
+      "icon": "spray",
+      "name": "Jet Plasma",
+      "description": "Active ingredient delivery, refreshing treatment"
+    },
+    {
+      "icon": "sun",
+      "name": "Warm Plasma",
+      "description": "Skin firming, collagen stimulation with thermoplasma"
+    },
+    {
+      "icon": "bolt",
+      "name": "Flash Plasma",
+      "description": "Intensive skin activation, rejuvenation"
+    },
+    {
+      "icon": "eye",
+      "name": "Diamond Plasma",
+      "description": "Skin surface refinement, lifting effect"
+    },
+    {
+      "icon": "bubbles",
+      "name": "Ozone Plasma",
+      "description": "Natural antibacterial disinfection with ozone"
+    }
   ],
   "faq": [
     {
@@ -167,7 +210,7 @@
     },
     {
       "question": "How quickly does THE FROST pay for itself?",
-      "answer": "Cold plasma treatment prices typically range from 15,000 to 35,000 Ft. With 3-5 clients per day, the device generally pays for itself within 2-4 months. Use our ROI calculator on the page for precise calculations!"
+      "answer": "Cold plasma treatment prices typically range from 15,000 to 35,000 Ft. How quickly the device pays for itself depends on your client numbers, your prices and your costs; use the ROI calculator to run your own numbers. The calculation is illustrative, not an income promise."
     },
     {
       "question": "What training comes with the device?",
@@ -196,7 +239,7 @@
     "Foot pedal",
     "User manual",
     "Legal documentation",
-    "2-year full warranty",
+    "2-year warranty",
     "Replacement device programme for longer repairs"
   ]
 }

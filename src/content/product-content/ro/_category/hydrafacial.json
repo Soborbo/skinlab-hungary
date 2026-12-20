@@ -1,45 +1,40 @@
 {
   "stats": [
-    { "value": "2", "unit": "ani", "label": "Garanție", "icon": "shield" },
-    { "value": "6+", "label": "Funcții într-unul singur", "icon": "layers" },
-    { "value": "30", "unit": "min", "label": "Durată tratament", "icon": "clock" },
-    { "value": "100%", "label": "Nedureros", "icon": "heart" }
-  ],
-  "testimonials": [
     {
-      "name": "Elena Marinescu",
-      "role": "Cosmeticiană",
-      "location": "Cluj-Napoca",
-      "text": "Aparatul HydraFacial a devenit vedeta salonului meu! Clienții observă rezultate vizibile încă de la primul tratament.",
-      "rating": 5
+      "value": "2",
+      "unit": "ani",
+      "label": "Garanție",
+      "icon": "shield"
     },
     {
-      "name": "Maria Ionescu",
-      "role": "Proprietar salon de frumusețe",
-      "location": "Timișoara",
-      "text": "Aparat profesional, ușor de utilizat, iar clienții îl adoră. Instruirea oferită de Skinlab a fost foarte detaliată.",
-      "rating": 5
+      "value": "6+",
+      "label": "Funcții într-unul singur",
+      "icon": "layers"
     },
     {
-      "name": "Ioana Dumitrescu",
-      "role": "Cosmeticiană",
-      "location": "București",
-      "text": "Aparatul meu multifuncțional face tot ce am nevoie. Curățare facială, hidratare, lifting - totul într-un singur dispozitiv.",
-      "rating": 5
+      "value": "30",
+      "unit": "min",
+      "label": "Durată tratament",
+      "icon": "clock"
+    },
+    {
+      "value": "100%",
+      "label": "Nedureros",
+      "icon": "heart"
     }
   ],
   "expertQuote": {
-    "quote": "HydraFacial este una dintre cele mai profitabile investiții pentru un salon. Clienții văd imediat rezultatele și revin regulat - ceea ce înseamnă venituri garantate.",
+    "quote": "Tratamentul facial de hidrodermabraziune este unul dintre cele mai solicitate servicii de salon: clienta vede diferența încă de la prima ședință, de aceea mulți revin.",
     "author": "Horváth László",
     "role": "Cofondator Skinlab, director general"
   },
   "featureRows": {
-    "headline": "De ce să alegi un aparat multifuncțional hydrofacial?",
+    "headline": "De ce să alegi un aparat multifuncțional de hidrodermabraziune?",
     "subtitle": "Curățare facială complexă și tratament cu un singur dispozitiv",
     "features": [
       {
         "title": "Toate tratamentele într-un singur aparat",
-        "description": "Nu este necesar să achiziționați separat un aparat de hidrodermabraziune, ultrasunete și RF. Dispozitivele multifuncționale hydrofacial oferă 6-12 funcții într-o singură unitate compactă.",
+        "description": "Nu este necesar să achiziționați separat un aparat de hidrodermabraziune, ultrasunete și RF. Aparatele multifuncționale de hidrodermabraziune oferă 6-12 funcții într-o singură unitate compactă.",
         "highlight": "Un aparat, o singură învățare, posibilități infinite."
       },
       {
@@ -49,15 +44,15 @@
       },
       {
         "title": "Tehnologie profesională accesibilă",
-        "description": "Aparatele hydrofacial Skinlab oferă aceeași calitate la o fracțiune din prețul mărcilor mari care cer milioane. Cu 2 ani garanție și service local.",
-        "highlight": "Calitate profesională, la preț accesibil – cu 2 ani garanție."
+        "description": "Aparate profesionale de hidrodermabraziune, cu 2 ani garanție și service propriu în Ungaria.",
+        "highlight": "2 ani garanție, service propriu în Ungaria."
       }
     ]
   },
   "training": {
     "headline": "Instruire profesională pentru operare aparat",
     "badge": "Cu certificat FAR",
-    "intro": "Pentru fiecare aparat hydrofacial oferim instruire personală și curs oficial de operare a aparatului.",
+    "intro": "Pentru fiecare aparat de hidrodermabraziune oferim instruire personală și curs oficial de operare a aparatului.",
     "items": [
       "Principiul de funcționare și tehnologiile aparatului",
       "Protocoale de tratament pentru diferite tipuri de piele",
@@ -70,17 +65,41 @@
     "ctaText": "Mă interesează cursul"
   },
   "functionCards": [
-    { "icon": "droplet", "name": "Hidrodermabraziune", "description": "Curățare profundă și exfoliere cu vacuum" },
-    { "icon": "sound", "name": "Ultrasunete", "description": "Introducerea ingredientelor active în straturile profunde" },
-    { "icon": "bubbles", "name": "Tratament cu oxigen", "description": "Hidratare și revitalizare cu O₂" },
-    { "icon": "bolt", "name": "RF lifting", "description": "Fermitate a pielii cu radiofrecvență" },
-    { "icon": "snowflake", "name": "Criotermie", "description": "Tratament rece-cald pentru micșorarea porilor" },
-    { "icon": "spray", "name": "Spray gun", "description": "Tonifiere la finalul tratamentului" }
+    {
+      "icon": "droplet",
+      "name": "Hidrodermabraziune",
+      "description": "Curățare profundă și exfoliere cu vacuum"
+    },
+    {
+      "icon": "sound",
+      "name": "Ultrasunete",
+      "description": "Introducerea ingredientelor active în straturile profunde"
+    },
+    {
+      "icon": "bubbles",
+      "name": "Tratament cu oxigen",
+      "description": "Hidratare și revitalizare cu O₂"
+    },
+    {
+      "icon": "bolt",
+      "name": "RF lifting",
+      "description": "Fermitate a pielii cu radiofrecvență"
+    },
+    {
+      "icon": "snowflake",
+      "name": "Criotermie",
+      "description": "Tratament rece-cald pentru micșorarea porilor"
+    },
+    {
+      "icon": "spray",
+      "name": "Spray gun",
+      "description": "Tonifiere la finalul tratamentului"
+    }
   ],
   "faq": [
     {
-      "question": "Pentru ce tipuri de piele este potrivit tratamentul HydraFacial?",
-      "answer": "HydraFacial este potrivit pentru toate tipurile de piele, inclusiv pielea sensibilă. Intensitatea tratamentului poate fi personalizată."
+      "question": "Pentru ce tipuri de piele este potrivit tratamentul de hidrodermabraziune?",
+      "answer": "Hidrodermabraziunea este potrivită pentru toate tipurile de piele, inclusiv pielea sensibilă. Intensitatea tratamentului poate fi personalizată."
     },
     {
       "question": "Câte tratamente se pot efectua pe zi?",
@@ -92,7 +111,7 @@
     }
   ],
   "whatsIncluded": [
-    "Aparat HydraFacial",
+    "Aparat de hidrodermabraziune",
     "Set de capete de tratament",
     "Pachet de seruri de start",
     "Manual de utilizare (în limba română)",

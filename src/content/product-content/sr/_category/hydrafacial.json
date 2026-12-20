@@ -1,45 +1,40 @@
 {
   "stats": [
-    { "value": "2", "unit": "god.", "label": "Garancija", "icon": "shield" },
-    { "value": "6+", "label": "Funkcija u jednom", "icon": "layers" },
-    { "value": "30", "unit": "min", "label": "Vreme tretmana", "icon": "clock" },
-    { "value": "100%", "label": "Bezbolno", "icon": "heart" }
-  ],
-  "testimonials": [
     {
-      "name": "Katarina Nikolić",
-      "role": "Kozmetičar",
-      "location": "Novi Sad",
-      "text": "HydraFacial uređaj je postao hit u mom salonu! Klijenti već nakon prvog tretmana primećuju vidljive rezultate.",
-      "rating": 5
+      "value": "2",
+      "unit": "god.",
+      "label": "Garancija",
+      "icon": "shield"
     },
     {
-      "name": "Monika Petrović",
-      "role": "Vlasnik kozmetičkog salona",
-      "location": "Niš",
-      "text": "Profesionalan uređaj, lak za rukovanje, a klijenti ga obožavaju. Skinlab obuka je bila veoma temeljita.",
-      "rating": 5
+      "value": "6+",
+      "label": "Funkcija u jednom",
+      "icon": "layers"
     },
     {
-      "name": "Jovana Đorđević",
-      "role": "Kozmetičar",
-      "location": "Beograd",
-      "text": "Moj multifunkcionalni uređaj može sve što mi je potrebno. Čišćenje lica, hidratacija, lifting – sve u jednom uređaju.",
-      "rating": 5
+      "value": "30",
+      "unit": "min",
+      "label": "Vreme tretmana",
+      "icon": "clock"
+    },
+    {
+      "value": "100%",
+      "label": "Bezbolno",
+      "icon": "heart"
     }
   ],
   "expertQuote": {
-    "quote": "HydraFacial je jedna od najisplativijih investicija u salonu. Klijenti odmah vide rezultate i redovno se vraćaju – to znači garantovan prihod.",
+    "quote": "Hidrodermabrazijski tretman lica jedna je od najtraženijih usluga u salonu: klijentkinja razliku vidi već posle prvog tretmana, zato se mnoge vraćaju.",
     "author": "Horváth László",
     "role": "Suosnivač Skinlaba, direktor"
   },
   "featureRows": {
-    "headline": "Zašto izabrati multifunkcionalni hydrofacial uređaj?",
+    "headline": "Zašto izabrati multifunkcionalni uređaj za hidrodermabraziju?",
     "subtitle": "Kompleksno čišćenje i tretman lica jednim uređajem",
     "features": [
       {
         "title": "Svi tretmani u jednom uređaju",
-        "description": "Nije potrebno kupovati posebne uređaje za hidrodermabraziju, ultrazvuk i RF. Multifunkcionalni hydrofacial uređaji nude 6-12 funkcija u jednoj kompaktnoj jedinici.",
+        "description": "Nije potrebno kupovati posebne uređaje za hidrodermabraziju, ultrazvuk i RF. Multifunkcionalni hidrodermabrazijski uređaji nude 6-12 funkcija u jednoj kompaktnoj jedinici.",
         "highlight": "Jedan uređaj, jedna obuka, beskonačne mogućnosti."
       },
       {
@@ -49,15 +44,15 @@
       },
       {
         "title": "Pristupačna profesionalna tehnologija",
-        "description": "Skinlab hydrofacial uređaji nude isti kvalitet po pristupačnoj ceni koji poznati brendovi naplaćuju višestruko. Sa 2 godine garancije i servisnom podrškom.",
-        "highlight": "Profesionalni kvalitet, pristupačna cena – sa 2 godine garancije."
+        "description": "Profesionalni uređaji za hidrodermabraziju sa 2 godine garancije i servisnom podrškom.",
+        "highlight": "2 godine garancije, sopstveni servis u Mađarskoj."
       }
     ]
   },
   "training": {
     "headline": "Profesionalna obuka za rukovanje uređajem",
     "badge": "Sa FAR sertifikatom",
-    "intro": "Uz svaki naš hydrofacial uređaj dostupna je lična obuka i zvanična obuka za rukovanje uređajem.",
+    "intro": "Uz svaki naš uređaj za hidrodermabraziju dostupna je lična obuka i zvanična obuka za rukovanje uređajem.",
     "items": [
       "Princip rada uređaja i tehnologije",
       "Tretmanski protokoli za različite tipove kože",
@@ -70,17 +65,41 @@
     "ctaText": "Zanima me obuka"
   },
   "functionCards": [
-    { "icon": "droplet", "name": "Hidrodermabrazija", "description": "Vakuumsko duboko čišćenje i piling" },
-    { "icon": "sound", "name": "Ultrazvuk", "description": "Unošenje aktivnih sastojaka u duboke slojeve" },
-    { "icon": "bubbles", "name": "Kiseonički tretman", "description": "O₂ hidratacija i revitalizacija" },
-    { "icon": "bolt", "name": "RF lifting", "description": "Zatezanje kože radiofrekvencijom" },
-    { "icon": "snowflake", "name": "Krioterapija", "description": "Hladno-topli tretman za sužavanje pora" },
-    { "icon": "spray", "name": "Spray gun", "description": "Tonizacija za završetak tretmana" }
+    {
+      "icon": "droplet",
+      "name": "Hidrodermabrazija",
+      "description": "Vakuumsko duboko čišćenje i piling"
+    },
+    {
+      "icon": "sound",
+      "name": "Ultrazvuk",
+      "description": "Unošenje aktivnih sastojaka u duboke slojeve"
+    },
+    {
+      "icon": "bubbles",
+      "name": "Kiseonički tretman",
+      "description": "O₂ hidratacija i revitalizacija"
+    },
+    {
+      "icon": "bolt",
+      "name": "RF lifting",
+      "description": "Zatezanje kože radiofrekvencijom"
+    },
+    {
+      "icon": "snowflake",
+      "name": "Krioterapija",
+      "description": "Hladno-topli tretman za sužavanje pora"
+    },
+    {
+      "icon": "spray",
+      "name": "Spray gun",
+      "description": "Tonizacija za završetak tretmana"
+    }
   ],
   "faq": [
     {
-      "question": "Za koje tipove kože je pogodan HydraFacial tretman?",
-      "answer": "HydraFacial je pogodan za sve tipove kože, uključujući osetljivu kožu. Intenzitet tretmana se može prilagoditi."
+      "question": "Za koje tipove kože je pogodan tretman hidrodermabrazijom?",
+      "answer": "Hidrodermabrazija je pogodna za sve tipove kože, uključujući osetljivu kožu. Intenzitet tretmana se može prilagoditi."
     },
     {
       "question": "Koliko tretmana se može obaviti dnevno?",
@@ -92,7 +111,7 @@
     }
   ],
   "whatsIncluded": [
-    "HydraFacial uređaj",
+    "Uređaj za hidrodermabraziju",
     "Komplet tretmanskih glava",
     "Početni paket seruma",
     "Uputstvo za upotrebu (na srpskom)",

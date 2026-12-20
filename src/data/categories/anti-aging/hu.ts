@@ -59,7 +59,7 @@ export const hu: ShowcaseCopy = {
     imageAlt: 'Mikrotűs arckezelés Bio Pen Q2-vel a szalonban',
   },
   usp: [
-    { title: '2 év teljes körű garancia', sub: 'minden új gépre' },
+    { title: '2 év garancia', sub: 'minden új gépre' },
     { title: 'Saját magyar szerviz', sub: 'gyors javítás Érden' },
     { title: '0% THM részletfizetés', sub: '100 000 Ft feletti gépekre' },
     { title: 'Személyes tanácsadás', sub: 'az alapítóktól' },

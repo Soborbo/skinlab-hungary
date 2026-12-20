@@ -54,7 +54,7 @@ export const ro: ShowcaseCopy = {
     imageAlt: 'Tratament carbon peeling cu laserul PIXEL ND:YAG, cu ochelari de protecție',
   },
   usp: [
-    { title: 'Garanție completă 2 ani', sub: 'pentru fiecare aparat nou' },
+    { title: 'Garanție 2 ani', sub: 'pentru fiecare aparat nou' },
     { title: 'Instruire certificată FAR', sub: 'în grup mic, cu model' },
     { title: 'Service propriu în Ungaria', sub: 'reparații rapide la Érd' },
     { title: 'Rate cu DAE 0%', sub: 'avans 50% + rate lunare' },

@@ -29,14 +29,14 @@ const models: Record<string, ShowcaseModelCopy> = {
     keySpec: '11-in-1',
     tagline: 'the versatile system',
     forWho: 'Many treatments, one machine',
-    desc: '11 treatment options in one device: vacuum hydradermabrasion, oxygen infusion, radiofrequency tightening and an LED oxygen dome where music can play during the treatment.',
+    desc: '11 treatment options in one device: vacuum hydrodermabrasion, oxygen infusion, radiofrequency tightening and an LED oxygen dome where music can play during the treatment.',
     when: [
       "you'd offer many facial treatments from one machine",
       "you'd offer oxygen and RF treatments too",
       "you'd give clients a premium experience",
     ],
     compare: {
-      tech: 'Hydradermabrasion + oxygen + RF',
+      tech: 'Hydrodermabrasion + oxygen + RF',
       heads: '11 functions (vacuum, US, RF, oxygen, LED)',
       ai: 'None',
     },
@@ -63,16 +63,16 @@ const models: Record<string, ShowcaseModelCopy> = {
 export const en: ShowcaseCopy = {
   seo: {
     name: 'Hydrodermabrasion & Multifunctional Devices',
-    nameShort: 'Hydrafacial machines',
+    nameShort: 'Hydrodermabrasion machines',
     description: 'Hydrodermabrasion and combined cosmetic treatment devices.',
   },
   hero: {
-    titleLines: ['A hydrafacial machine', 'that makes skin glow.'],
+    titleLines: ['A hydrodermabrasion machine', 'that makes skin glow.'],
     lead: 'Deep cleansing, hydration and skin rejuvenation in one device, with visible results right after the first treatment. We help you choose the right machine for your salon, train you, and repair it if needed.',
     imageAlt: 'HydraScan PRO+ operator training in the Skinlab showroom',
   },
   usp: [
-    { title: '2-year full warranty', sub: 'on every new machine' },
+    { title: '2-year warranty', sub: 'on every new machine' },
     { title: 'Individual operator training', sub: 'in our showroom' },
     { title: 'Our own service in Hungary', sub: 'fast repair in Érd' },
     { title: '0% APR instalments', sub: '50% deposit + monthly payments' },
@@ -90,7 +90,7 @@ export const en: ShowcaseCopy = {
     help: compareHelp,
   },
   whyBuy: {
-    title: 'Why is a hydrafacial machine worth buying?',
+    title: 'Why is a hydrodermabrasion machine worth buying?',
     lead: "What's worth thinking through before you buy.",
     imageAlt: 'Hydrodermabrasion facial with a Skinlab device in the salon',
     items: [
@@ -104,7 +104,7 @@ export const en: ShowcaseCopy = {
       },
       {
         title: 'Well-priced treatment',
-        text: 'Salons can charge 15 000-30 000 Ft for a hydrafacial treatment, so the machine can pay for itself quickly.',
+        text: 'Salons typically charge 15 000-30 000 Ft for a hydrodermabrasion facial.',
       },
       {
         title: 'Skin analysis in front of the client',
@@ -124,19 +124,19 @@ export const en: ShowcaseCopy = {
   consult,
   faq: {
     title: 'Frequently asked questions',
-    lead: "The most common questions about hydrafacial treatment. If you can't find the answer, ask us directly.",
+    lead: "The most common questions about hydrodermabrasion treatment. If you can't find the answer, ask us directly.",
     items: [
       {
-        question: "What's the difference between a traditional facial cleansing and a hydrafacial?",
-        answer: 'A hydrafacial works with vacuum technology that delivers a serum infusion alongside deep cleansing. It is painless, causes no redness, and the client can go straight on with their day. After a traditional cleansing the face often stays red for days.',
+        question: "What's the difference between a traditional facial cleansing and hydrodermabrasion?",
+        answer: 'Hydrodermabrasion works with vacuum technology that delivers a serum infusion alongside deep cleansing. It is a gentle procedure that typically causes no redness, so the client can carry on with their day after the treatment.',
       },
       {
-        question: 'How often can a hydrafacial treatment be done?',
+        question: 'How often can a hydrodermabrasion treatment be done?',
         answer: 'A maintenance treatment is usually recommended every 4-6 weeks. As a course it can be done weekly to improve the skin condition. It is a very gentle procedure.',
       },
       {
         question: 'Is it suitable for every skin type?',
-        answer: 'Yes. A hydrafacial is one of the gentlest facial treatments and can be used on sensitive skin and rosacea too. It is only not recommended for active inflammatory acne.',
+        answer: 'Hydrodermabrasion is a gentle facial treatment that can be used on most skin types, including sensitive skin. It is not recommended in case of active inflammation.',
       },
     ],
   },

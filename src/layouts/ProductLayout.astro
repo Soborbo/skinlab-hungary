@@ -28,6 +28,8 @@ import ProductCTA from '../components/product/ProductCTA.astro';
 import FeatureRows from '../components/product/FeatureRows.astro';
 import TrainingCard from '../components/product/TrainingCard.astro';
 import Testimonials from '../components/product/Testimonials.astro';
+import ReviewCards from '../components/category/ReviewCards.astro';
+import { googleReviewsForProduct } from '@/data/google-reviews';
 import OwnerStory from '../components/product/OwnerStory.astro';
 import TechSpecs from '../components/product/TechSpecs.astro';
 import FunctionCards from '../components/product/FunctionCards.astro';
@@ -84,6 +86,9 @@ const resolvedSpecs = content.specs || huSpecs || product.specs || {} as Record<
 // Variáns-szövegek: product-content `variants[sku]` (name/description/specs) felülírja a HU-t.
 const localizedVariants = product.variants.map((v) => ({ ...v, ...content.variants?.[v.sku] }));
 const resolvedTestimonials = content.testimonials || [];
+// Valódi Google-vélemények, amelyek ezt a gépet/terméket név szerint említik.
+// Cégről szólnak, ezért NEM kerülnek a Product schema review-jai közé.
+const productGoogleReviews = googleReviewsForProduct(product.slug, product.categorySlug);
 const resolvedExpertQuote = content.expertQuote;
 const resolvedFunctionCards = content.functionCards || [];
 
@@ -202,6 +207,10 @@ const variantImageSets = product.hasVariants && product.variants.some(v => v.ima
 const ogImage = getOgImagePath(product.image) || '/og-image.jpg';
 
 // Aggregate rating + reviews from testimonials → rich snippets (schema.org)
+// FIGYELEM (jogi): a `testimonials` mezőbe CSAK igazolt vásárlótól származó, szó szerinti,
+// írásos hozzájárulással közölt vélemény kerülhet (a bizonyítékot meg kell őrizni). A korábbi,
+// nem igazolható véleményeket 2026-12-20-án minden nyelven töröltük; kitalált vagy átírt
+// vélemény és a belőle képzett AggregateRating tiltott (Fttv., Omnibus).
 const ratedTestimonials = (resolvedTestimonials as any[]).filter((tm) => typeof tm.rating === 'number' && tm.rating > 0);
 const toIsoDate = (d?: string): string | null => {
   const m = String(d || '').match(/(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})/);
@@ -520,6 +529,11 @@ const productSchema = product.price ? {
         testimonials={resolvedTestimonials}
         productName={displayName}
       />
+    )}
+
+    <!-- 20b. GOOGLE-VÉLEMÉNYEK (szó szerint, schema nélkül) -->
+    {productGoogleReviews.length > 0 && (
+      <ReviewCards title={t(locale, 'googleReviews.title')} reviews={productGoogleReviews} showRating={false} />
     )}
 
     <!-- 21. FAQ -->

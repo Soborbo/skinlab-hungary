@@ -32,7 +32,7 @@ export const de: ShowcaseCopy = {
     imageAlt: 'Nadelfreies DermaTECH+ Mesotherapie-Handstück in der Hand',
   },
   usp: [
-    { title: '2 Jahre Vollgarantie', sub: 'auf jedes neue Gerät' },
+    { title: '2 Jahre Garantie', sub: 'auf jedes neue Gerät' },
     { title: 'Eigener Service in Ungarn', sub: 'schnelle Reparatur in Érd' },
     { title: 'Komplette Schulung im Preis', sub: 'wir schulen dich am Gerät ein' },
     { title: 'Persönliche Beratung', sub: 'von den Gründern' },

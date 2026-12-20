@@ -35,7 +35,7 @@ export const hu: ShowcaseCopy = {
     imageAlt: 'DermaTECH+ tű nélküli mezoterápiás kezelőfej kézben',
   },
   usp: [
-    { title: '2 év teljes körű garancia', sub: 'minden új gépre' },
+    { title: '2 év garancia', sub: 'minden új gépre' },
     { title: 'Saját magyar szerviz', sub: 'gyors javítás Érden' },
     { title: 'Teljes körű oktatás az árban', sub: 'betanítunk a gépre' },
     { title: 'Személyes tanácsadás', sub: 'az alapítóktól' },

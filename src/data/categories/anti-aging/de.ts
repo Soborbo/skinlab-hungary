@@ -56,7 +56,7 @@ export const de: ShowcaseCopy = {
     imageAlt: 'Microneedling-Gesichtsbehandlung mit dem Bio Pen Q2 im Salon',
   },
   usp: [
-    { title: '2 Jahre Vollgarantie', sub: 'auf jedes neue Gerät' },
+    { title: '2 Jahre Garantie', sub: 'auf jedes neue Gerät' },
     { title: 'Eigener Service in Ungarn', sub: 'schnelle Reparatur in Érd' },
     { title: 'Ratenzahlung zu 0 % Zinsen', sub: 'für Geräte über 100 000 Ft' },
     { title: 'Persönliche Beratung', sub: 'von den Gründern' },

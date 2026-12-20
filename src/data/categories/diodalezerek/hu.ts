@@ -64,7 +64,7 @@ export const hu: ShowcaseCopy = {
     imageAlt: 'Diódalézeres szőrtelenítés OLYMPIA géppel a szalonban',
   },
   usp: [
-    { title: '2 év teljes körű garancia', sub: 'minden új gépre' },
+    { title: '2 év garancia', sub: 'minden új gépre' },
     { title: '8 órás helyszíni betanítás', sub: '+ 6 hónap utánkövetés' },
     { title: 'Saját magyar szerviz', sub: 'gyors javítás Érden' },
     { title: '0% THM részletfizetés', sub: '50% előleg + havi részletek' },
@@ -87,7 +87,7 @@ export const hu: ShowcaseCopy = {
     imageAlt: 'OLYMPIA diódalézer kezelőfeje kezelés közben',
     items: [
       {
-        title: 'Gyors megtérülés',
+        title: 'Megtérülés – szemléltető számítás',
         text: 'Kb. 3-4 vendéggel munkanaponként, 12 000 Ft-os kezelési díjjal és 2 000 Ft kezelésenkénti költséggel havonta 600-800 E Ft fedezet marad. Így a gép kb. 3,3-3,7 hónap alatt megtérülhet. Szemléltető számítás, nem pénzügyi ígéret.',
       },
       {

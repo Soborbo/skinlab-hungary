@@ -5,12 +5,33 @@
   "metaTitle": "SpectraGlow premium pico laser | Tattoo, pigment, skin rejuvenation",
   "metaDescription": "SpectraGlow PicoSecond ND:YAG laser with 2000ps pulse. Tattoo removal in 3–4 sessions, pigment treatment, skin rejuvenation. 1600 mJ energy, 2-year warranty.",
   "stats": [
-    { "value": "2000", "unit": "ps", "label": "Pulse duration", "icon": "zap" },
-    { "value": "1600", "unit": "mJ", "label": "Max. energy", "icon": "bolt" },
-    { "value": "3–4", "label": "Sessions (tattoo)", "icon": "sparkles" },
-    { "value": "2", "unit": "yr", "label": "Warranty", "icon": "shield" }
+    {
+      "value": "2000",
+      "unit": "ps",
+      "label": "Pulse duration",
+      "icon": "zap"
+    },
+    {
+      "value": "1600",
+      "unit": "mJ",
+      "label": "Max. energy",
+      "icon": "bolt"
+    },
+    {
+      "value": "3–4",
+      "label": "Sessions (tattoo)",
+      "icon": "sparkles"
+    },
+    {
+      "value": "2",
+      "unit": "yr",
+      "label": "Warranty",
+      "icon": "shield"
+    }
   ],
-  "roi": { "defaultTreatmentPrice": 50000 },
+  "roi": {
+    "defaultTreatmentPrice": 50000
+  },
   "videoDescription": {
     "headline": "SpectraGlow – The pinnacle of picosecond technology",
     "paragraphs": [
@@ -92,20 +113,6 @@
     "duration": "Two-day intensive training",
     "ctaText": "Interested in the training"
   },
-  "testimonials": [
-    {
-      "name": "Dr. Andrea Szűcs",
-      "date": "15 June 2025",
-      "text": "The SpectraGlow pico laser has become the most important device in my clinic. <mark>Tattoo removal results are visible much faster than with my previous Q-switched laser</mark> – clients are satisfied after 3–4 sessions, previously this took 8–10 treatments.",
-      "rating": 5
-    },
-    {
-      "name": "Krisztina Balogh",
-      "date": "22 August 2025",
-      "text": "I was initially sceptical about the pico laser price tag, but the results convinced me. <mark>Pigmentation treatment and skin rejuvenation deliver fantastic results</mark>, my clients love it. The device paid for itself in the first six months.",
-      "rating": 5
-    }
-  ],
   "expertQuote": {
     "quote": "Picosecond laser technology is the current pinnacle of pigment removal and skin rejuvenation. The SpectraGlow is one of the most effective pico lasers on the market – the 2000 ps pulse duration and 1600 mJ energy combination effectively treats even the most difficult tattoos.",
     "author": "Horváth László",
@@ -125,12 +132,36 @@
     "Certifications": "CE"
   },
   "functionCards": [
-    { "icon": "zap", "name": "Tattoo removal", "description": "Fast and effective removal of every colour tattoo with picosecond pulses, in as few as 3–4 sessions" },
-    { "icon": "sun", "name": "Pigmentation treatment", "description": "Effective fading and removal of freckles, sun spots, age spots and melasma" },
-    { "icon": "sparkles", "name": "Skin rejuvenation", "description": "Collagen stimulation, skin tightening and texture improvement through the rejuvenating effect of picosecond pulses" },
-    { "icon": "eye", "name": "Permanent makeup removal", "description": "Precise correction and removal of eyebrow, lip and eyelid permanent makeup" },
-    { "icon": "droplet", "name": "Acne scar treatment", "description": "Fading of post-acne scars, hyperpigmentation and uneven skin surface" },
-    { "icon": "bolt", "name": "Vascular treatment", "description": "Also suitable for treating vascular changes with the appropriate competence" }
+    {
+      "icon": "zap",
+      "name": "Tattoo removal",
+      "description": "Fast and effective removal of every colour tattoo with picosecond pulses, in as few as 3–4 sessions"
+    },
+    {
+      "icon": "sun",
+      "name": "Pigmentation treatment",
+      "description": "Effective fading and removal of freckles, sun spots, age spots and melasma"
+    },
+    {
+      "icon": "sparkles",
+      "name": "Skin rejuvenation",
+      "description": "Collagen stimulation, skin tightening and texture improvement through the rejuvenating effect of picosecond pulses"
+    },
+    {
+      "icon": "eye",
+      "name": "Permanent makeup removal",
+      "description": "Precise correction and removal of eyebrow, lip and eyelid permanent makeup"
+    },
+    {
+      "icon": "droplet",
+      "name": "Acne scar treatment",
+      "description": "Fading of post-acne scars, hyperpigmentation and uneven skin surface"
+    },
+    {
+      "icon": "bolt",
+      "name": "Vascular treatment",
+      "description": "Also suitable for treating vascular changes with the appropriate competence"
+    }
   ],
   "faq": [
     {
@@ -155,7 +186,7 @@
     },
     {
       "question": "How quickly does the SpectraGlow pay for itself?",
-      "answer": "Tattoo removal costs 30,000–80,000 Ft per treatment, pigment treatment 20,000–50,000 Ft, skin rejuvenation 25,000–60,000 Ft. With 3–5 clients per day, the SpectraGlow typically pays for itself in 4–6 months. Use our ROI calculator for an exact calculation!"
+      "answer": "Tattoo removal costs 30,000–80,000 Ft per treatment, pigment treatment 20,000–50,000 Ft, skin rejuvenation 25,000–60,000 Ft. How quickly the device pays for itself depends on your client numbers, your prices and your costs; use the ROI calculator to run your own numbers. The calculation is illustrative, not an income promise."
     },
     {
       "question": "Can I see the device before purchasing?",
@@ -170,7 +201,7 @@
     "Foot pedal",
     "User manual",
     "Device operator training (FAR certificate)",
-    "2-year full warranty",
+    "2-year warranty",
     "Replacement device programme for longer repairs"
   ]
 }

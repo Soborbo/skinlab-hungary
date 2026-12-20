@@ -95,9 +95,9 @@
         "image": "@assets/products/DAME4_01.webp"
       },
       {
-        "title": "Ekonomická návratnosť – za 1-3 mesiace",
-        "description": "DAME4 zabezpečuje výrazne rýchlu návratnosť investície, pretože na ošetrenia nie je potrebný spotrebný materiál, spotreba energie zariadenia je nízka a čas ošetrenia je až polovičný v porovnaní s tradičnými zariadeniami.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Pri 5–6 klientoch denne je možná návratnosť už za 1 mesiac</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M výstrelov = až 5–7 rokov nepretržitej prevádzky</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Žiadny spotrebný materiál, minimálna údržba</div>\n</div>",
-        "highlight": "Pri priemernej prevádzke salónu sa cena zariadenia vráti za 2–3 mesiace.",
+        "title": "Prevádzkové náklady a návratnosť",
+        "description": "DAME4 má nízke prevádzkové náklady, pretože na ošetrenia nie je potrebný spotrebný materiál, spotreba energie zariadenia je nízka a čas ošetrenia je až polovičný v porovnaní s tradičnými zariadeniami.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Návratnosť závisí od počtu vašich klientov a vašich cien – vypočítajte si ju v ROI kalkulačke</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M výstrelov = až 5–7 rokov nepretržitej prevádzky</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Žiadny spotrebný materiál, minimálna údržba</div>\n</div>",
+        "highlight": "Za aký čas sa vám prístroj vráti, závisí od počtu vašich klientov, vašich cien a nákladov.",
         "image": "@assets/products/DAME4_04.webp"
       }
     ]
@@ -124,26 +124,6 @@
     "duration": "Jednodňové intenzívne školenie",
     "ctaText": "Mám záujem o školenie"
   },
-  "testimonials": [
-    {
-      "name": "Petra Kováčová",
-      "date": "2025. 11. 15.",
-      "text": "DAME4 je úplne iná úroveň ako moje predchádzajúce zariadenie.<mark>Čipy COHERENT dávajú citeľne stabilnejší výkon</mark> a moje klientky milujú, že ošetrenie je vďaka chladeniu na -16 stupňov úplne bezbolestné.",
-      "rating": 5
-    },
-    {
-      "name": "Beauty Center Eva",
-      "date": "2025. 10. 28.",
-      "text": "Používame ho dva mesiace a<mark>už v prvom mesiaci sa nám vrátila jeho cena</mark>. Rýchlosť je neuveriteľná – kompletné ošetrenie nôh je hotové za 15 minút. Klienti sa neustále vracajú.",
-      "rating": 5
-    },
-    {
-      "name": "Tomáš Szilágyi",
-      "date": "2025. 09. 05.",
-      "text": "Pracujem aj s mužskými klientmi s hustým ochlpením chrbta a hrudníka.<mark>Výkon 1200 W DAME4 zvládne aj najhrubšie ochlpenie s ľahkosťou</mark> a 3-ročná záruka poskytuje veľkú istotu.",
-      "rating": 5
-    }
-  ],
   "expertQuote": {
     "quote": "DAME4 s americkými čipmi COHERENT a výkonom 1200 W je jedným z najvýkonnejších diódových laserov na trhu. 3-ročná záruka a životnosť 50 miliónov výstrelov znamenajú vynikajúci pomer ceny a výkonu v prémiovom segmente.",
     "author": "Horváth László",
@@ -189,11 +169,11 @@
     },
     {
       "question": "Za aký čas sa investícia do DAME4 vráti?",
-      "answer": "Pri priemernej prevádzke salónu za 2–3 mesiace. Pri intenzívnom využití (5–6 klientov denne) sa investícia môže vrátiť aj za 1 mesiac. Zariadenie nevyžaduje spotrebný materiál a jeho spotreba energie je nízka."
+      "answer": "Za aký čas sa vám prístroj vráti, závisí od počtu vašich klientov, vašich cien a nákladov. Zariadenie nevyžaduje spotrebný materiál a jeho spotreba energie je nízka."
     },
     {
       "question": "Akú záruku dostanem?",
-      "answer": "Poskytujeme 3-ročnú plnú záruku s továrenskými náhradnými dielmi a servisnou podporou. Ak oprava trvá dlhšie ako 10 pracovných dní, poskytneme náhradný prístroj v závislosti od dostupnosti, aby prevádzka vášho salónu nebola prerušená."
+      "answer": "Poskytujeme 3-ročnú záruku s továrenskými náhradnými dielmi a servisnou podporou. Ak oprava trvá dlhšie ako 10 pracovných dní, poskytneme náhradný prístroj v závislosti od dostupnosti, aby prevádzka vášho salónu nebola prerušená."
     },
     {
       "question": "Je ošetrenie naozaj bezbolestné?",
@@ -219,7 +199,7 @@
     "Ochranné okuliare (pre obsluhu + klienta)",
     "Návod na použitie (v slovenčine)",
     "Školenie obsluhy zariadenia (certifikát FAR)",
-    "3-ročná plná záruka",
+    "3-ročná záruka",
     "Program náhradného prístroja pri dlhšej oprave"
   ]
 }

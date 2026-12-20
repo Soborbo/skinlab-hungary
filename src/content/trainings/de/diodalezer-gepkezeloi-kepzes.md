@@ -1,7 +1,7 @@
 ---
 name: "Diodenlaser-Haarentfernungsschulung"
-description: "Professionelle Schulung zur dauerhaften Haarentfernung mit dem Diodenlaser – selektive Photothermolyse, auf Haut- und Haartyp abgestimmte Parametrierung, internationale Protokolle und praktische Ausbildung am Modell."
-shortDescription: "Die sichere und wirksame Durchführung der dauerhaften Haarentfernung mit dem Diodenlaser – vom Prinzip der selektiven Photothermolyse bis zur auf Haut- und Haartyp abgestimmten Parametrierung, aufbauend auf internationalen (polnischen) Protokollen, mit praktischer Ausbildung am Modell."
+description: "Professionelle Schulung zur langanhaltenden Haarentfernung mit dem Diodenlaser – selektive Photothermolyse, auf Haut- und Haartyp abgestimmte Parametrierung, internationale Protokolle und praktische Ausbildung am Modell."
+shortDescription: "Die sichere und wirksame Durchführung der langanhaltenden Haarentfernung mit dem Diodenlaser – vom Prinzip der selektiven Photothermolyse bis zur auf Haut- und Haartyp abgestimmten Parametrierung, aufbauend auf internationalen (polnischen) Protokollen, mit praktischer Ausbildung am Modell."
 price: 99990
 priceFormatted: "99 990 Ft"
 duration: "Ca. 4 Stunden"

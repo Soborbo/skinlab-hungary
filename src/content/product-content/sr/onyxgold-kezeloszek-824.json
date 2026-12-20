@@ -5,10 +5,28 @@
   "metaTitle": "OnyxGold stolica za tretmane | Crno-zlatna luksuzna kozmetička stolica",
   "metaDescription": "OnyxGold luksuzna kozmetička stolica u crno-zlatoj izvedbi. Ergonomski naslon, podesiva visina 50–65 cm, stabilna baza sa točkićima. Premium salonski nameštaj.",
   "stats": [
-    { "value": "50–65", "unit": "cm", "label": "Podesiva visina", "icon": "layers" },
-    { "value": "5", "label": "Kraka zvezdasta baza", "icon": "shield" },
-    { "value": "360°", "label": "Okretno sedište", "icon": "refresh" },
-    { "value": "2", "unit": "god.", "label": "Garancija", "icon": "award" }
+    {
+      "value": "50–65",
+      "unit": "cm",
+      "label": "Podesiva visina",
+      "icon": "layers"
+    },
+    {
+      "value": "5",
+      "label": "Kraka zvezdasta baza",
+      "icon": "shield"
+    },
+    {
+      "value": "360°",
+      "label": "Okretno sedište",
+      "icon": "refresh"
+    },
+    {
+      "value": "2",
+      "unit": "god.",
+      "label": "Garancija",
+      "icon": "award"
+    }
   ],
   "cta": {
     "final": {
@@ -40,14 +58,6 @@
       }
     ]
   },
-  "testimonials": [
-    {
-      "name": "Lakatos Réka",
-      "date": "2025. 09. 12.",
-      "text": "OnyxGold stolica potpuno je promenila ukupan utisak mog salona. <mark>Moji klijenti uvek komentarišu kako je elegantan prostor za tretmane</mark>, a meni je mnogo udobnije da radim u njemu ceo dan.",
-      "rating": 5
-    }
-  ],
   "faq": [
     {
       "question": "Da li treba OnyxGold stolicu sastavljati?",
@@ -71,6 +81,6 @@
     "Petokraka zvezdasta baza sa točkićima",
     "Gasni mehanizam za podešavanje visine",
     "Uputstvo za upotrebu",
-    "2 godine puna garancija"
+    "2 godine garancije"
   ]
 }

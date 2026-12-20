@@ -17,6 +17,10 @@ export interface ShowcaseUi {
   /** Ár nélküli terméknél. */
   askPrice: string;
   googleReviews: string;
+  /** A véleménylapozó gombjai és pöttyei (képernyőolvasónak). */
+  reviewPrev: string;
+  reviewNext: string;
+  reviewN: (n: number, total: number) => string;
   details: string;
   modelDetails: (name: string) => string;
   /** Egytermékes hero második gombja (a név a kártyán áll, a gomb rövid marad). */
@@ -83,6 +87,9 @@ const hu: ShowcaseUi = {
   compareCta: 'Összehasonlítás',
   askPrice: 'Kérj ajánlatot',
   googleReviews: 'Google-értékelések',
+  reviewPrev: 'Előző vélemény',
+  reviewNext: 'Következő vélemény',
+  reviewN: (n, total) => `Vélemény: ${n} / ${total}`,
   details: 'Részletek',
   modelDetails: (name) => `${name} részletei`,
   singleDetails: 'A gép részletei',
@@ -166,6 +173,9 @@ const en: ShowcaseUi = {
   compareCta: 'Compare',
   askPrice: 'Request a quote',
   googleReviews: 'Google reviews',
+  reviewPrev: 'Previous review',
+  reviewNext: 'Next review',
+  reviewN: (n, total) => `Review ${n} of ${total}`,
   details: 'Details',
   modelDetails: (name) => `${name} details`,
   singleDetails: 'Machine details',
@@ -232,6 +242,9 @@ const de: ShowcaseUi = {
   compareCta: 'Vergleich',
   askPrice: 'Angebot anfordern',
   googleReviews: 'Google-Bewertungen',
+  reviewPrev: 'Vorherige Bewertung',
+  reviewNext: 'Nächste Bewertung',
+  reviewN: (n, total) => `Bewertung ${n} von ${total}`,
   details: 'Details',
   modelDetails: (name) => `Details zu ${name}`,
   singleDetails: 'Details zum Gerät',
@@ -298,6 +311,9 @@ const cs: ShowcaseUi = {
   compareCta: 'Porovnání',
   askPrice: 'Vyžádej si nabídku',
   googleReviews: 'Hodnocení Google',
+  reviewPrev: 'Předchozí recenze',
+  reviewNext: 'Další recenze',
+  reviewN: (n, total) => `Recenze ${n} z ${total}`,
   details: 'Detaily',
   modelDetails: (name) => `Detail modelu ${name}`,
   singleDetails: 'Detail přístroje',
@@ -364,6 +380,9 @@ const sk: ShowcaseUi = {
   compareCta: 'Porovnanie',
   askPrice: 'Vyžiadaj si ponuku',
   googleReviews: 'Hodnotenia Google',
+  reviewPrev: 'Predchádzajúca recenzia',
+  reviewNext: 'Ďalšia recenzia',
+  reviewN: (n, total) => `Recenzia ${n} z ${total}`,
   details: 'Detaily',
   modelDetails: (name) => `Detail modelu ${name}`,
   singleDetails: 'Detail zariadenia',
@@ -430,6 +449,9 @@ const ro: ShowcaseUi = {
   compareCta: 'Comparație',
   askPrice: 'Cere o ofertă',
   googleReviews: 'Recenzii Google',
+  reviewPrev: 'Recenzia anterioară',
+  reviewNext: 'Recenzia următoare',
+  reviewN: (n, total) => `Recenzia ${n} din ${total}`,
   details: 'Detalii',
   modelDetails: (name) => `Detalii ${name}`,
   singleDetails: 'Detaliile aparatului',
@@ -496,6 +518,9 @@ const hr: ShowcaseUi = {
   compareCta: 'Usporedba',
   askPrice: 'Zatraži ponudu',
   googleReviews: 'Google recenzije',
+  reviewPrev: 'Prethodna recenzija',
+  reviewNext: 'Sljedeća recenzija',
+  reviewN: (n, total) => `Recenzija ${n} od ${total}`,
   details: 'Detalji',
   modelDetails: (name) => `Detalji o modelu ${name}`,
   singleDetails: 'Detalji o uređaju',
@@ -562,6 +587,9 @@ const sl: ShowcaseUi = {
   compareCta: 'Primerjava',
   askPrice: 'Zahtevaj ponudbo',
   googleReviews: 'Google ocene',
+  reviewPrev: 'Prejšnja ocena',
+  reviewNext: 'Naslednja ocena',
+  reviewN: (n, total) => `Ocena ${n} od ${total}`,
   details: 'Podrobnosti',
   modelDetails: (name) => `Podrobnosti o modelu ${name}`,
   singleDetails: 'Podrobnosti o napravi',
@@ -628,6 +656,9 @@ const sr: ShowcaseUi = {
   compareCta: 'Poređenje',
   askPrice: 'Zatraži ponudu',
   googleReviews: 'Google recenzije',
+  reviewPrev: 'Prethodna recenzija',
+  reviewNext: 'Sledeća recenzija',
+  reviewN: (n, total) => `Recenzija ${n} od ${total}`,
   details: 'Detalji',
   modelDetails: (name) => `Detalji o modelu ${name}`,
   singleDetails: 'Detalji o uređaju',

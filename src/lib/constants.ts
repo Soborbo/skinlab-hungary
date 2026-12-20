@@ -51,8 +51,9 @@ export const TEAM: { name: string; roleKey: string; bioKey: string; image: strin
  * A Skinlab Google-cégprofiljának átlagos értékelése, a főoldali hero
  * Google-kártyájához. CSAK a valódi, Google-on látható érték kerülhet ide
  * (kitalált értékelés tilos). `null` = a kártya nem jelenik meg.
+ * Utoljára ellenőrizve 2026-12-20 (Google Business Profile API): 11 értékelés, mind 5 csillagos.
  */
-export const GOOGLE_RATING: { value: number } | null = { value: 4.6 };
+export const GOOGLE_RATING: { value: number } | null = { value: 5.0 };
 
 /** A Google-cégprofil „Értékelés írása” linkje (az /ertekeles/ oldal és a főoldal használja). */
 export const GOOGLE_REVIEW_URL = 'https://g.page/r/CRCe0DvQHBYMEBM/review';

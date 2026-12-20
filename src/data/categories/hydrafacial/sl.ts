@@ -63,16 +63,16 @@ const models: Record<string, ShowcaseModelCopy> = {
 export const sl: ShowcaseCopy = {
   seo: {
     name: 'Hidrodermabrazija in večnamenske naprave',
-    nameShort: 'Hydrafacial naprave',
+    nameShort: 'Naprave za hidrodermabrazijo',
     description: 'Hidrodermabrazijske in kombinirane kozmetične naprave.',
   },
   hero: {
-    titleLines: ['Hydrafacial naprava,', 'ob kateri koža zasije.'],
+    titleLines: ['Naprava za hidrodermabrazijo,', 'ob kateri koža zasije.'],
     lead: 'Globinsko čiščenje, vlaženje in pomlajevanje kože v eni napravi, z vidnim rezultatom že po prvem tretmaju. Pomagamo ti izbrati napravo, ki ustreza tvojemu salonu, te usposobimo in jo po potrebi popravimo.',
     imageAlt: 'Usposabljanje za delo z napravo HydraScan PRO+ v Skinlab razstavnem salonu',
   },
   usp: [
-    { title: '2 leti polne garancije', sub: 'za vsako novo napravo' },
+    { title: '2 leti garancije', sub: 'za vsako novo napravo' },
     { title: 'Individualno usposabljanje', sub: 'v našem razstavnem salonu' },
     { title: 'Lasten servis na Madžarskem', sub: 'hitro popravilo v Érdu' },
     { title: 'Obroki z 0 % EOM', sub: '50 % predplačilo + mesečni obroki' },
@@ -90,7 +90,7 @@ export const sl: ShowcaseCopy = {
     help: compareHelp,
   },
   whyBuy: {
-    title: 'Zakaj se splača kupiti hydrafacial napravo?',
+    title: 'Zakaj se splača kupiti napravo za hidrodermabrazijo?',
     lead: 'Kaj je dobro premisliti pred nakupom.',
     imageAlt: 'Hidrodermabrazijski tretma obraza s Skinlab napravo v salonu',
     items: [
@@ -104,7 +104,7 @@ export const sl: ShowcaseCopy = {
       },
       {
         title: 'Tretma, ki se dobro zaračuna',
-        text: 'Saloni lahko za hydrafacial tretma zaračunajo 15 000-30 000 Ft, zato se naprava lahko hitro povrne.',
+        text: 'Saloni za hidrodermabrazijski tretma obraza običajno zaračunajo 15 000-30 000 Ft.',
       },
       {
         title: 'Analiza kože pred stranko',
@@ -124,19 +124,19 @@ export const sl: ShowcaseCopy = {
   consult,
   faq: {
     title: 'Pogosta vprašanja',
-    lead: 'Najpogostejša vprašanja o hydrafacial tretmaju. Če ne najdeš odgovora, nas vprašaj neposredno.',
+    lead: 'Najpogostejša vprašanja o hidrodermabrazijskem tretmaju. Če ne najdeš odgovora, nas vprašaj neposredno.',
     items: [
       {
-        question: 'Kakšna je razlika med klasičnim čiščenjem obraza in hydrafacialom?',
-        answer: 'Hydrafacial deluje z vakuumsko tehnologijo, ki poleg globinskega čiščenja zagotavlja tudi infuzijo seruma. Je neboleč, ne povzroča rdečice in stranka lahko takoj nadaljuje svoj dan. Po klasičnem čiščenju je obraz pogosto več dni rdeč.',
+        question: 'Kakšna je razlika med klasičnim čiščenjem obraza in hidrodermabrazijo?',
+        answer: 'Hidrodermabrazija deluje z vakuumsko tehnologijo, ki poleg globinskega čiščenja zagotavlja tudi infuzijo seruma. Je nežen postopek, ki običajno ne povzroča rdečice, zato lahko stranka po tretmaju nadaljuje svoj dan.',
       },
       {
-        question: 'Kako pogosto se lahko izvaja hydrafacial tretma?',
+        question: 'Kako pogosto se lahko izvaja hidrodermabrazijski tretma?',
         answer: 'Vzdrževalni tretma se običajno priporoča vsakih 4-6 tednov. Kot paket se za izboljšanje stanja kože lahko izvaja tudi tedensko. Je zelo nežen postopek.',
       },
       {
         question: 'Ali je primeren za vse tipe kože?',
-        answer: 'Da. Hydrafacial je eden najnežnejših tretmajev obraza, uporaben tudi na občutljivi koži in pri rozacei. Ne priporoča se le pri aktivnih vnetnih aknah.',
+        answer: 'Hidrodermabrazija je nežen tretma obraza, ki ga je mogoče uporabiti pri večini tipov kože, tudi na občutljivi koži. Ob aktivnem vnetju se ne priporoča.',
       },
     ],
   },

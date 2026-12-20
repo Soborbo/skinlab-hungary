@@ -54,7 +54,7 @@ export const cs: ShowcaseCopy = {
     imageAlt: 'Ošetření carbon peelingem laserem PIXEL ND:YAG, s ochrannými brýlemi',
   },
   usp: [
-    { title: 'Plná záruka 2 roky', sub: 'na každý nový přístroj' },
+    { title: 'Záruka 2 roky', sub: 'na každý nový přístroj' },
     { title: 'Školení s certifikací FAR', sub: 'v malé skupině, s modelkou' },
     { title: 'Vlastní servis v Maďarsku', sub: 'rychlá oprava v Érdu' },
     { title: 'Splátky s 0% RPSN', sub: '50% záloha + měsíční splátky' },

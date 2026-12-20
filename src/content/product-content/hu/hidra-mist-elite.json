@@ -1,12 +1,30 @@
 {
-  "name": "HydraMIST Elite 11az1-ben hydrofacial",
-  "shortDescription": "11 az 1-ben multifunkciós hydrofacial rendszer: vákuumos hydradermabrázió, oxigénes hatóanyag-bevitel, RF, LED-oxigén kupola és még sok más egy platformon.",
+  "name": "HydraMIST Elite 11 az 1-ben hidrodermabráziós rendszer",
+  "shortDescription": "11 az 1-ben multifunkciós arckezelő rendszer: vákuumos hidrodermabrázió, oxigénes hatóanyag-bevitel, RF, LED-oxigén kupola és még sok más egy platformon.",
   "description": "A HydraMIST Elite egy multifunkciós elektrokozmetikai rendszer, amely 11 bőrkezelési technológiát egyesít egyetlen platformon: vákuumos hydradermabrázió, ultrahangos peeling, CO₂ buborékos tisztítás, oxigénes és ultrahangos hatóanyag-bevitel, multipoláris RF bőrfeszesítés, ionos lifting, LED + oxigén kupola és hideg terápiás fej. Profi szalonhasználatra.",
   "stats": [
-    { "value": "11", "label": "Kezelés egy gépben", "icon": "spray" },
-    { "value": "0–80", "unit": "kPa", "label": "Állítható vákuum", "icon": "chart" },
-    { "value": "0–6", "unit": "bar", "label": "Oxigén nyomás", "icon": "bubbles" },
-    { "value": "3", "label": "Oldattartály (A/B/C)", "icon": "droplet" }
+    {
+      "value": "11",
+      "label": "Kezelés egy gépben",
+      "icon": "spray"
+    },
+    {
+      "value": "0–80",
+      "unit": "kPa",
+      "label": "Állítható vákuum",
+      "icon": "chart"
+    },
+    {
+      "value": "0–6",
+      "unit": "bar",
+      "label": "Oxigén nyomás",
+      "icon": "bubbles"
+    },
+    {
+      "value": "3",
+      "label": "Oldattartály (A/B/C)",
+      "icon": "droplet"
+    }
   ],
   "videoDescription": {
     "headline": "HydraMIST Elite – 11 technológia egyetlen platformon",

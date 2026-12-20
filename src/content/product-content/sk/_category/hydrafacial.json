@@ -1,102 +1,121 @@
 {
   "stats": [
-    { "value": "2", "unit": "rokov", "label": "Zaruka", "icon": "shield" },
-    { "value": "6+", "label": "Funkcia v jednom", "icon": "layers" },
-    { "value": "30", "unit": "min", "label": "Cas osetrenia", "icon": "clock" },
-    { "value": "100%", "label": "Bezbolestne", "icon": "heart" }
-  ],
-  "testimonials": [
     {
-      "name": "Katarina Szaboova",
-      "role": "Kozmeticka",
-      "location": "Bratislava",
-      "text": "HydraFacial pristroj sa stal hitom mojho salonu! Klienti uz po prvom osetreni zazivaju viditelne vysledky.",
-      "rating": 5
+      "value": "2",
+      "unit": "rokov",
+      "label": "Záruka",
+      "icon": "shield"
     },
     {
-      "name": "Monika Kissova",
-      "role": "Majitelka kozmetickeho salonu",
-      "location": "Kosice",
-      "text": "Profesionalny pristroj, jednoducho sa ovlada a klienti ho zboznuju. Zaskolenie od Skinlab bolo velmi dokladne.",
-      "rating": 5
+      "value": "6+",
+      "label": "Funkcií v jednom",
+      "icon": "layers"
     },
     {
-      "name": "Fanni Hegedusova",
-      "role": "Kozmeticka",
-      "location": "Bratislava",
-      "text": "Moj multifunkcny pristroj zvlada vsetko, co potrebujem. Cistenie tvare, hydratacia, lifting - v jednom zariadeni.",
-      "rating": 5
+      "value": "30",
+      "unit": "min",
+      "label": "Čas ošetrenia",
+      "icon": "clock"
+    },
+    {
+      "value": "100%",
+      "label": "Bezbolestné",
+      "icon": "heart"
     }
   ],
   "expertQuote": {
-    "quote": "HydraFacial je jednou z najlepsiech investicii s navratnostou v salone. Klienti okamzite vidia vysledky a pravidelne sa vracaju - to znamena garantovany prijem.",
+    "quote": "Hydrodermabrázne ošetrenie tváre patrí medzi najžiadanejšie salónne služby: klienti vidia rozdiel už po prvom ošetrení, preto sa mnohí vracajú.",
     "author": "Horváth László",
     "role": "Spoluzakladateľ Skinlab, konateľ"
   },
   "featureRows": {
-    "headline": "Preco si vybrat multifunkcny hydrofacial pristroj?",
-    "subtitle": "Komplexne cistenie tvare a osetrenie jednym pristrojom",
+    "headline": "Prečo si vybrať multifunkčný hydrodermabrázny prístroj?",
+    "subtitle": "Komplexné čistenie tváre a ošetrenie jedným prístrojom",
     "features": [
       {
-        "title": "Vsetky osetrenia v jednom pristroji",
-        "description": "Nemusite kupovat zvlast hydrodermabraziovy, ultrazvukovy a RF pristroj. Multifunkcne hydrofacial pristroje ponukaju 6-12 funkcii v jednej kompaktnej jednotke.",
-        "highlight": "Jeden pristroj, jedno zaskolenie, nekonecne moznosti."
+        "title": "Všetky ošetrenia v jednom prístroji",
+        "description": "Nemusíte kupovať zvlášť hydrodermabrázny, ultrazvukový a RF prístroj. Multifunkčné hydrodermabrázne prístroje ponúkajú 6 – 12 funkcií v jednej kompaktnej jednotke.",
+        "highlight": "Jeden prístroj, jedno zaškolenie, nekonečné možnosti."
       },
       {
-        "title": "Rychle, ucinne osetrovacie protokoly",
-        "description": "30-45 minutove komplexne osetrenie na jedno sedenie. Klient okamzite vidi a citi vysledok – uz pri prvom osetreni.",
-        "highlight": "Denne mozete prijat az 8-10 klientov s pomocou pristroja."
+        "title": "Rýchle, účinné ošetrovacie protokoly",
+        "description": "30 – 45-minútové komplexné ošetrenie na jedno sedenie. Klient okamžite vidí a cíti výsledok – už pri prvom ošetrení.",
+        "highlight": "S prístrojom môžete denne prijať až 8 – 10 klientov."
       },
       {
-        "title": "Cenovo dostupna profesionalna technologia",
-        "description": "Hydrofacial pristroje Skinlab ponukaju rovnaku kvalitu za zlomok ceny, ktoru velke znacky uctuiu za miliony. S 2-rocnou zarukou a slovenskim servisnym zazemiom.",
-        "highlight": "Profesionalna kvalita za dostupnu cenu – s 2-rocnou zarukou."
+        "title": "Cenovo dostupná profesionálna technológia",
+        "description": "Profesionálne hydrodermabrázne prístroje s 2-ročnou zárukou a vlastným servisným zázemím.",
+        "highlight": "2-ročná záruka, vlastný servis."
       }
     ]
   },
   "training": {
-    "headline": "Profesionalne skolenie obsluhy zariadenia",
-    "badge": "S certifikatom FAR",
-    "intro": "Ku kazdemu naskmu hydrofacial pristroju je k dispozicii osobne zaskolenie a oficialne skolenie obsluhy zariadenia.",
+    "headline": "Profesionálne školenie obsluhy zariadenia",
+    "badge": "S certifikátom FAR",
+    "intro": "Ku každému nášmu hydrodermabráznemu prístroju je k dispozícii osobné zaškolenie a oficiálne školenie obsluhy zariadenia.",
     "items": [
-      "Princip fungovania zariadenia a jeho technologie",
-      "Osetrovacie protokoly pre rozne typy pleti",
-      "Prakticke osetrenia na modelkach",
-      "Komunikacia s klientmi"
+      "Princíp fungovania zariadenia a jeho technológie",
+      "Ošetrovacie protokoly pre rôzne typy pleti",
+      "Praktické ošetrenia na modelkách",
+      "Komunikácia s klientmi"
     ],
-    "price": "Vyziadajte si ponuku",
-    "priceNote": "Oficialne vzdelavanie dospelych",
-    "duration": "Jednodnove skolenie",
-    "ctaText": "Mam zaujem o skolenie"
+    "price": "Vyžiadajte si ponuku",
+    "priceNote": "Oficiálne vzdelávanie dospelých",
+    "duration": "Jednodňové školenie",
+    "ctaText": "Mám záujem o školenie"
   },
   "functionCards": [
-    { "icon": "droplet", "name": "Hydrodermabrazia", "description": "Hlbkove cistenie a peeling vakuom" },
-    { "icon": "sound", "name": "Ultrazvuk", "description": "Vpravovanie ucinnych latok do hlbokych vrstiev" },
-    { "icon": "bubbles", "name": "Kyslickove osetrenie", "description": "O2 hydratacia a revitalizacia" },
-    { "icon": "bolt", "name": "RF lifting", "description": "Spevnovanie pleti radiofrekvenciou" },
-    { "icon": "snowflake", "name": "Kriotermia", "description": "Osetrenie chladom a teplom na stiahovanie porov" },
-    { "icon": "spray", "name": "Spray gun", "description": "Tonizacia na zaver osetrenia" }
+    {
+      "icon": "droplet",
+      "name": "Hydrodermabrázia",
+      "description": "Hĺbkové čistenie a peeling vákuom"
+    },
+    {
+      "icon": "sound",
+      "name": "Ultrazvuk",
+      "description": "Vpravovanie účinných látok do hlbokých vrstiev"
+    },
+    {
+      "icon": "bubbles",
+      "name": "Kyslíkové ošetrenie",
+      "description": "O2 hydratácia a revitalizácia"
+    },
+    {
+      "icon": "bolt",
+      "name": "RF lifting",
+      "description": "Spevňovanie pleti rádiofrekvenciou"
+    },
+    {
+      "icon": "snowflake",
+      "name": "Kryotermia",
+      "description": "Ošetrenie chladom a teplom na sťahovanie pórov"
+    },
+    {
+      "icon": "spray",
+      "name": "Spray gun",
+      "description": "Tonizácia na záver ošetrenia"
+    }
   ],
   "faq": [
     {
-      "question": "Pre ake typy pleti je vhodne osetrenie HydraFacial?",
-      "answer": "HydraFacial je vhodny pre vsetky typy pleti vrátane citlivej pleti. Intenzita osetrenia sa da prisposobit individualnym potrebam."
+      "question": "Pre aké typy pleti je vhodné hydrodermabrázne ošetrenie?",
+      "answer": "Hydrodermabrázia je vhodná pre všetky typy pleti vrátane citlivej pleti. Intenzitu ošetrenia možno prispôsobiť individuálnym potrebám."
     },
     {
-      "question": "Kolko osetreni mozno vykonat denne?",
-      "answer": "Jedno osetrenie trva priblizne 30-45 minut, takze denne mozete prijat az 8-10 klientov."
+      "question": "Koľko ošetrení možno vykonať denne?",
+      "answer": "Jedno ošetrenie trvá približne 30 – 45 minút, takže denne môžete prijať až 8 – 10 klientov."
     },
     {
-      "question": "Ake spotrebne materialy su potrebne?",
-      "answer": "K pristroju su potrebne specialne sera a roztoky, ktore nasim klientom poskytujeme za zvyhodnenu cenu."
+      "question": "Aké spotrebné materiály sú potrebné?",
+      "answer": "K prístroju sú potrebné špeciálne séra a roztoky, ktoré našim klientom poskytujeme za zvýhodnenú cenu."
     }
   ],
   "whatsIncluded": [
-    "HydraFacial pristroj",
-    "Sada osetrovacich hlavic",
-    "Startovaci balik sera",
-    "Navod na pouzitie (v slovencine)",
-    "Bezplatne zaskolenie",
-    "2-rocna zaruka"
+    "Hydrodermabrázny prístroj",
+    "Sada ošetrovacích hlavíc",
+    "Štartovací balík sér",
+    "Návod na použitie (v slovenčine)",
+    "Bezplatné zaškolenie",
+    "2-ročná záruka"
   ]
 }

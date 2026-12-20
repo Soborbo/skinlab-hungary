@@ -52,7 +52,7 @@ export const sk: ShowcaseCopy = {
     imageAlt: 'Zariadenie na ošetrenie tela THE SHAPER',
   },
   usp: [
-    { title: 'Plná záruka 2 roky', sub: 'na každé nové zariadenie' },
+    { title: 'Záruka 2 roky', sub: 'na každé nové zariadenie' },
     { title: 'Školiaci balík', sub: 'študijné materiály a protokoly' },
     { title: 'Vlastný servis v Maďarsku', sub: 'rýchla oprava v Érde' },
     { title: 'Splátky s 0 % RPMN', sub: '50 % záloha + mesačné splátky' },

@@ -52,7 +52,7 @@ export const ro: ShowcaseCopy = {
     imageAlt: 'Aparatul de tratament corporal THE SHAPER',
   },
   usp: [
-    { title: 'Garanție completă 2 ani', sub: 'pentru fiecare aparat nou' },
+    { title: 'Garanție 2 ani', sub: 'pentru fiecare aparat nou' },
     { title: 'Pachet de instruire', sub: 'materiale de curs și protocoale' },
     { title: 'Service propriu în Ungaria', sub: 'reparații rapide la Érd' },
     { title: 'Rate cu DAE 0%', sub: 'avans 50% + rate lunare' },

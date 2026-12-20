@@ -5,10 +5,28 @@
   "metaTitle": "OnyxGold ošetřovací židle | Černozlatá luxusní kosmetická židle",
   "metaDescription": "OnyxGold luxusní kosmetická židle v černozlatém provedení. Ergonomické opěradlo, nastavitelná výška 50–65 cm, stabilní základna s kolečky. Prémiový salónní nábytek.",
   "stats": [
-    { "value": "50–65", "unit": "cm", "label": "Nastavitelná výška", "icon": "layers" },
-    { "value": "5", "label": "Ramenná hvězdicová základna", "icon": "shield" },
-    { "value": "360°", "label": "Otočný sedák", "icon": "refresh" },
-    { "value": "2", "unit": "roky", "label": "Záruka", "icon": "award" }
+    {
+      "value": "50–65",
+      "unit": "cm",
+      "label": "Nastavitelná výška",
+      "icon": "layers"
+    },
+    {
+      "value": "5",
+      "label": "Ramenná hvězdicová základna",
+      "icon": "shield"
+    },
+    {
+      "value": "360°",
+      "label": "Otočný sedák",
+      "icon": "refresh"
+    },
+    {
+      "value": "2",
+      "unit": "roky",
+      "label": "Záruka",
+      "icon": "award"
+    }
   ],
   "cta": {
     "final": {
@@ -40,14 +58,6 @@
       }
     ]
   },
-  "testimonials": [
-    {
-      "name": "Lakatos Réka",
-      "date": "2025. 09. 12.",
-      "text": "OnyxGold židle zcela změnila celkový dojem mého salónu. <mark>Moji klienti vždy komentují, jak elegantní je ošetřovna</mark>, a mně se v ní také pracuje mnohem pohodlněji celý den.",
-      "rating": 5
-    }
-  ],
   "faq": [
     {
       "question": "Je nutné OnyxGold židli sestavit?",
@@ -71,6 +81,6 @@
     "Pětiramenná hvězdicová základna s kolečky",
     "Plynový výškový mechanismus",
     "Návod k použití",
-    "2 roky plná záruka"
+    "Záruka 2 roky"
   ]
 }

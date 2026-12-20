@@ -5,14 +5,13 @@
  * Szöveg szó szerint a src/data/google-reviews.ts-ből. A hosszú vélemény 6 sor
  * után levágódik, a „Tovább olvasom” nyitja ki (JS nélkül teljes hosszon látszik).
  *
- * LAPOZÓ KIKAPCSOLVA, amíg 3-nál több szöveges Google-vélemény nincs.
- * Visszakapcsolás: a lenti kikommentelt nyilak/pöttyök és a script végén a
- * kikommentelt lapozó-logika visszavétele; a rácsban ekkor 3 kártya látszik
- * egyszerre (mobilon 1).
+ * LAPOZÓ: 3-nál több vélemény esetén asztalon 3 kártya látszik a nyilak
+ * között, mobilon 1, alatta nyilakkal és pöttyökkel. A lépés körbeforgat.
+ * JS nélkül minden kártya látszik a rácsban.
  */
 import GoogleMark from './GoogleMark.astro';
 import { GOOGLE_RATING } from '@/lib/constants';
-import { GOOGLE_REVIEWS, reviewText } from '@/data/google-reviews';
+import { GOOGLE_REVIEWS, reviewText, type GoogleReview } from '@/data/google-reviews';
 import { getLocaleFromUrl, t, type Locale } from '@/i18n/ui';
 import { showcaseUi } from '@/i18n/showcase';
 
@@ -20,17 +19,25 @@ interface Props {
   title: string;
   /** Mobilon a szekció végén megjelenő CTA célja. */
   ctaHref?: string;
+  /** Alapból az első 3 vélemény; termékoldalon a termékhez illők. */
+  reviews?: GoogleReview[];
+  /** A cégszintű Google-átlag jelvénye. Termékoldalon kikapcsolva, hogy ne
+   *  tűnjön a termék értékelésének. */
+  showRating?: boolean;
 }
 
-const { title, ctaHref } = Astro.props;
+const { title, ctaHref, reviews: reviewsProp, showRating = true } = Astro.props;
 const locale = getLocaleFromUrl(Astro.url) as Locale;
 const ui = showcaseUi(locale);
-const rating = GOOGLE_RATING ? GOOGLE_RATING.value.toFixed(1).replace('.', ',') : null;
+const rating = showRating && GOOGLE_RATING ? GOOGLE_RATING.value.toFixed(1).replace('.', ',') : null;
 const initials = (name: string): string => name.split(/\s+/).map((p) => p[0]).slice(0, 2).join('').toUpperCase();
-const reviews = GOOGLE_REVIEWS.slice(0, 3);
+const allReviews = reviewsProp ?? GOOGLE_REVIEWS;
+const paged = allReviews.length > 3;
+const reviews = paged ? allReviews : allReviews.slice(0, 3);
+const gridCols = reviews.length === 1 ? 'max-w-xl' : reviews.length === 2 ? 'max-w-[720px] dt:grid-cols-2' : 'max-w-[1080px] dt:grid-cols-3';
 ---
 
-<section id="velemenyek" class="scroll-mt-24 bg-blush py-20 dt:py-[88px]">
+<section id="velemenyek" class="scroll-mt-24 bg-blush py-20 dt:py-[88px]" data-rv-paged={paged ? '' : undefined}>
   <div class="mx-auto max-w-7xl px-6 lg:px-8">
     <div class="sl-reveal mb-10 flex flex-col items-center gap-5 text-center dt:mb-8 dt:gap-3.5">
       <h2 class="m-0 font-heading text-[32px] font-normal leading-[1.2] dt:leading-[1.15] text-gray-900 dt:text-[42px]">{title}</h2>
@@ -45,10 +52,10 @@ const reviews = GOOGLE_REVIEWS.slice(0, 3);
     </div>
 
     <div class="flex items-center justify-center gap-4">
-      {/*
-      <button type="button" class="rv-nav max-dt:hidden" data-rv-step="-1" aria-label="Előző vélemény">‹</button>
-      */}
-      <div class="grid max-w-[1080px] flex-1 grid-cols-1 items-stretch gap-6 dt:grid-cols-3 dt:gap-5" aria-live="polite" data-rv-grid>
+      {paged && (
+        <button type="button" class="rv-nav hidden dt:flex" data-rv-step="-1" aria-label={ui.reviewPrev}>‹</button>
+      )}
+      <div class:list={['grid flex-1 grid-cols-1 items-stretch gap-6 dt:gap-5', gridCols]} aria-live="polite" data-rv-grid>
         {reviews.map((review, i) => (
           <article class="rv-card sl-lift flex flex-col gap-4 rounded-[14px] bg-white p-7 dt:gap-3.5 dt:rounded-[18px] dt:p-6">
             <div class="relative h-8 dt:hidden" aria-hidden="true"><span class="absolute -top-10 left-0 font-heading text-[80px] leading-none text-primary-300">„</span></div>
@@ -73,24 +80,68 @@ const reviews = GOOGLE_REVIEWS.slice(0, 3);
           </article>
         ))}
       </div>
-      {/*
-      <button type="button" class="rv-nav max-dt:hidden" data-rv-step="1" aria-label="Következő vélemény">›</button>
-      */}
+      {paged && (
+        <button type="button" class="rv-nav hidden dt:flex" data-rv-step="1" aria-label={ui.reviewNext}>›</button>
+      )}
     </div>
+    {paged && (
+      <div class="mt-6 flex items-center justify-center gap-3.5 dt:hidden">
+        <button type="button" class="rv-nav flex" data-rv-step="-1" aria-label={ui.reviewPrev}>‹</button>
+        <div class="flex gap-2">
+          {reviews.map((_, i) => (
+            <button type="button" class="rv-dot" data-rv-dot={i} aria-label={ui.reviewN(i + 1, reviews.length)} aria-current={i === 0 ? 'true' : undefined}></button>
+          ))}
+        </div>
+        <button type="button" class="rv-nav flex" data-rv-step="1" aria-label={ui.reviewNext}>›</button>
+      </div>
+    )}
     {ctaHref && (
       <a href={ctaHref} class="sl-btn sl-btn-pink mt-8 w-full dt:hidden" data-event="category-consultation-cta-click">{ui.reviewsCta}</a>
     )}
-    {/*
-    <div class="mt-6 flex items-center justify-center gap-3.5 dt:hidden">
-      <button type="button" class="rv-nav" data-rv-step="-1" aria-label="Előző vélemény">‹</button>
-      <div class="flex gap-2" data-rv-dots></div>
-      <button type="button" class="rv-nav" data-rv-step="1" aria-label="Következő vélemény">›</button>
-    </div>
-    */}
   </div>
 </section>
 
 <style>
+  .rv-nav {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 9999px;
+    background: #fff;
+    color: #111827;
+    font-size: 26px;
+    line-height: 1;
+    padding-bottom: 3px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    /* A display a Tailwind-osztályból jön (hidden dt:flex / flex), különben
+       a scoped stílus felülírná az elrejtést. */
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  .rv-nav:hover { transform: scale(1.08); }
+  .rv-nav:focus-visible, .rv-dot:focus-visible { outline: 3px solid var(--color-primary-300); outline-offset: 2px; }
+  .rv-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border-radius: 9999px;
+    background: var(--color-primary-200);
+    cursor: pointer;
+    transition: width 0.2s ease, background-color 0.2s ease;
+  }
+  .rv-dot[aria-current='true'] { width: 22px; background: var(--color-primary-700); }
+  [data-rv-grid].rv-next > * { animation: rv-next 0.35s ease both; }
+  [data-rv-grid].rv-prev > * { animation: rv-prev 0.35s ease both; }
+  @keyframes rv-next { from { transform: translateX(40px); opacity: 0.4; } to { transform: none; opacity: 1; } }
+  @keyframes rv-prev { from { transform: translateX(-40px); opacity: 0.4; } to { transform: none; opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    .rv-nav, .rv-dot { transition: none; }
+    .rv-nav:hover { transform: none; }
+    [data-rv-grid].rv-next > *, [data-rv-grid].rv-prev > * { animation: none; }
+  }
+
   .rv-card[data-clamp] .rv-text {
     display: -webkit-box;
     -webkit-line-clamp: 6;
@@ -101,10 +152,13 @@ const reviews = GOOGLE_REVIEWS.slice(0, 3);
 
 <script>
   // Csak a ténylegesen hosszú véleményeket vágjuk le, és csak JS-sel.
-  document.querySelectorAll<HTMLElement>('.rv-card').forEach((card) => {
+  // Rejtett kártyát nem lehet lemérni, ezért a lapozó a megjelenéskor mér.
+  const setupClamp = (card: HTMLElement): void => {
+    if (card.dataset.measured) return;
     const text = card.querySelector<HTMLElement>('.rv-text');
     const btn = card.querySelector<HTMLButtonElement>('.rv-more');
-    if (!text || !btn) return;
+    if (!text || !btn || card.hidden) return;
+    card.dataset.measured = '1';
     card.setAttribute('data-clamp', '');
     if (text.scrollHeight <= text.clientHeight + 2) {
       card.removeAttribute('data-clamp');
@@ -116,28 +170,48 @@ const reviews = GOOGLE_REVIEWS.slice(0, 3);
       btn.setAttribute('aria-expanded', String(!clamped));
       btn.textContent = (clamped ? btn.dataset.more : btn.dataset.less) ?? '';
     });
-  });
+  };
 
-  // LAPOZÓ (kikapcsolva, lásd a fájl tetején): 3 kártya látszik, a lépés
-  // körbeforgatja a sort, és a kártyák a lépés irányából becsúsznak.
-  // const grid = document.querySelector<HTMLElement>('[data-rv-grid]');
-  // const cards = grid ? Array.from(grid.children) as HTMLElement[] : [];
-  // let start = 0;
-  // const render = (dir: 'next' | 'prev'): void => {
-  //   cards.forEach((card, i) => {
-  //     const pos = (i - start + cards.length) % cards.length;
-  //     card.hidden = pos > 2;
-  //     card.style.order = String(pos);
-  //   });
-  //   grid?.classList.remove('rv-next', 'rv-prev');
-  //   void grid?.offsetWidth;
-  //   grid?.classList.add(dir === 'next' ? 'rv-next' : 'rv-prev');
-  // };
-  // document.querySelectorAll<HTMLButtonElement>('[data-rv-step]').forEach((btn) => {
-  //   btn.addEventListener('click', () => {
-  //     const step = Number(btn.dataset.rvStep);
-  //     start = (start + step + cards.length) % cards.length;
-  //     render(step > 0 ? 'next' : 'prev');
-  //   });
-  // });
+  const section = document.querySelector<HTMLElement>('#velemenyek[data-rv-paged]');
+  const grid = section?.querySelector<HTMLElement>('[data-rv-grid]');
+  const cards = grid ? (Array.from(grid.children) as HTMLElement[]) : [];
+
+  if (section && grid && cards.length > 0) {
+    // LAPOZÓ: asztalon 3, mobilon 1 kártya; a lépés körbeforgatja a sort.
+    const desktop = window.matchMedia('(min-width: 56.25rem)');
+    const dots = Array.from(section.querySelectorAll<HTMLButtonElement>('[data-rv-dot]'));
+    let start = 0;
+    const render = (dir?: 'next' | 'prev'): void => {
+      const visible = desktop.matches ? 3 : 1;
+      cards.forEach((card, i) => {
+        const pos = (i - start + cards.length) % cards.length;
+        card.hidden = pos >= visible;
+        card.style.order = String(pos);
+      });
+      dots.forEach((dot, i) => dot.setAttribute('aria-current', String(i === start)));
+      cards.forEach(setupClamp);
+      if (!dir) return;
+      grid.classList.remove('rv-next', 'rv-prev');
+      void grid.offsetWidth;
+      grid.classList.add(dir === 'next' ? 'rv-next' : 'rv-prev');
+    };
+    section.querySelectorAll<HTMLButtonElement>('[data-rv-step]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const step = Number(btn.dataset.rvStep);
+        start = (start + step + cards.length) % cards.length;
+        render(step > 0 ? 'next' : 'prev');
+      });
+    });
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        const dir = i > start ? 'next' : 'prev';
+        start = i;
+        render(dir);
+      });
+    });
+    desktop.addEventListener('change', () => render());
+    render();
+  } else {
+    document.querySelectorAll<HTMLElement>('.rv-card').forEach(setupClamp);
+  }
 </script>

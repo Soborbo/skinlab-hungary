@@ -63,16 +63,16 @@ const models: Record<string, ShowcaseModelCopy> = {
 export const de: ShowcaseCopy = {
   seo: {
     name: 'Hydrodermabrasion & Multifunktionsgeräte',
-    nameShort: 'Hydrafacial-Geräte',
+    nameShort: 'Hydrodermabrasionsgeräte',
     description: 'Hydrodermabrasions- und kombinierte kosmetische Behandlungsgeräte.',
   },
   hero: {
-    titleLines: ['Hydrafacial, das die', 'Haut strahlen lässt.'],
+    titleLines: ['Hydrodermabrasion, die die', 'Haut strahlen lässt.'],
     lead: 'Tiefenreinigung, Feuchtigkeit und Hautverjüngung in einem Gerät, mit sichtbarem Ergebnis schon nach der ersten Behandlung. Wir helfen dir, das passende Gerät für deinen Salon zu finden, schulen dich ein und reparieren es, wenn nötig.',
     imageAlt: 'HydraScan PRO+ Geräteschulung im Skinlab Showroom',
   },
   usp: [
-    { title: '2 Jahre Vollgarantie', sub: 'auf jedes neue Gerät' },
+    { title: '2 Jahre Garantie', sub: 'auf jedes neue Gerät' },
     { title: 'Individuelle Geräteschulung', sub: 'in unserem Showroom' },
     { title: 'Eigener Service in Ungarn', sub: 'schnelle Reparatur in Érd' },
     { title: 'Ratenzahlung zu 0 % Zinsen', sub: '50 % Anzahlung + Monatsraten' },
@@ -90,7 +90,7 @@ export const de: ShowcaseCopy = {
     help: compareHelp,
   },
   whyBuy: {
-    title: 'Warum lohnt sich ein Hydrafacial-Gerät?',
+    title: 'Warum lohnt sich ein Hydrodermabrasionsgerät?',
     lead: 'Was du vor dem Kauf durchdenken solltest.',
     imageAlt: 'Hydrodermabrasions-Gesichtsbehandlung mit einem Skinlab Gerät im Salon',
     items: [
@@ -104,7 +104,7 @@ export const de: ShowcaseCopy = {
       },
       {
         title: 'Gut kalkulierbare Behandlung',
-        text: 'Für eine Hydrafacial-Behandlung können Salons 15 000-30 000 Ft verlangen, so kann sich das Gerät schnell amortisieren.',
+        text: 'Für eine Hydrodermabrasionsbehandlung verlangen Salons typischerweise 15 000-30 000 Ft.',
       },
       {
         title: 'Hautanalyse vor der Kundin',
@@ -124,19 +124,19 @@ export const de: ShowcaseCopy = {
   consult,
   faq: {
     title: 'Häufige Fragen',
-    lead: 'Die häufigsten Fragen zur Hydrafacial-Behandlung. Wenn du die Antwort nicht findest, frag uns direkt.',
+    lead: 'Die häufigsten Fragen zur Hydrodermabrasion. Wenn du die Antwort nicht findest, frag uns direkt.',
     items: [
       {
-        question: 'Was ist der Unterschied zwischen klassischer Gesichtsreinigung und Hydrafacial?',
-        answer: 'Hydrafacial arbeitet mit Vakuumtechnologie, die neben der Tiefenreinigung auch eine Serum-Infusion liefert. Schmerzfrei, keine Rötung, die Kundin kann sofort weitermachen. Nach einer klassischen Reinigung ist das Gesicht oft tagelang gerötet.',
+        question: 'Was ist der Unterschied zwischen klassischer Gesichtsreinigung und Hydrodermabrasion?',
+        answer: 'Die Hydrodermabrasion arbeitet mit Vakuumtechnologie, die neben der Tiefenreinigung auch eine Serum-Infusion liefert. Ein schonendes Verfahren, das in der Regel keine Rötung verursacht, sodass die Kundin nach der Behandlung ihren Tag fortsetzen kann.',
       },
       {
-        question: 'Wie oft kann eine Hydrafacial-Behandlung durchgeführt werden?',
+        question: 'Wie oft kann eine Hydrodermabrasionsbehandlung durchgeführt werden?',
         answer: 'Zur Erhaltung wird meist alle 4-6 Wochen eine Behandlung empfohlen. Als Kur ist sie zur Verbesserung des Hautzustands auch wöchentlich möglich. Ein sehr schonendes Verfahren.',
       },
       {
         question: 'Ist es für jeden Hauttyp geeignet?',
-        answer: 'Ja. Hydrafacial ist eine der schonendsten Gesichtsbehandlungen und auch bei empfindlicher Haut und Rosazea anwendbar. Nur bei aktiver entzündlicher Akne wird sie nicht empfohlen.',
+        answer: 'Die Hydrodermabrasion ist eine schonende Gesichtsbehandlung und bei den meisten Hauttypen, auch bei empfindlicher Haut, anwendbar. Bei aktiven Entzündungen wird sie nicht empfohlen.',
       },
     ],
   },

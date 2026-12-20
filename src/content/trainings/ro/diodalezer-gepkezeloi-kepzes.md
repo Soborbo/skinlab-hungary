@@ -1,7 +1,7 @@
 ---
 name: "Curs de epilare cu laser cu diodă"
-description: "Curs profesional de epilare definitivă cu laser cu diodă – fototermoliză selectivă, parametrare adaptată tipului de piele și de păr, protocoale internaționale și instruire practică pe model."
-shortDescription: "Realizarea sigură și eficientă a epilării definitive cu laser cu diodă – de la principiul fototermolizei selective până la parametrarea adaptată tipului de piele și de păr, bazată pe protocoale internaționale (poloneze), cu instruire practică pe model."
+description: "Curs profesional de epilare de lungă durată cu laser cu diodă – fototermoliză selectivă, parametrare adaptată tipului de piele și de păr, protocoale internaționale și instruire practică pe model."
+shortDescription: "Realizarea sigură și eficientă a epilării de lungă durată cu laser cu diodă – de la principiul fototermolizei selective până la parametrarea adaptată tipului de piele și de păr, bazată pe protocoale internaționale (poloneze), cu instruire practică pe model."
 price: 99990
 priceFormatted: "99 990 Ft"
 duration: "Aprox. 4 ore"

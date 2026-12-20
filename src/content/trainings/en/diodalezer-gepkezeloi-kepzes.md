@@ -1,7 +1,7 @@
 ---
 name: "Diode Laser Hair Removal Training"
-description: "Professional diode laser permanent hair removal training – selective photothermolysis, parameter settings tailored to skin and hair type, international protocols and hands-on, model-based instruction."
-shortDescription: "Safe, effective execution of diode laser permanent hair removal – from the principle of selective photothermolysis to parameter settings tailored to skin and hair type, built on international (Polish) protocols, with hands-on, model-based instruction."
+description: "Professional diode laser long-lasting hair removal training – selective photothermolysis, parameter settings tailored to skin and hair type, international protocols and hands-on, model-based instruction."
+shortDescription: "Safe, effective execution of diode laser long-lasting hair removal – from the principle of selective photothermolysis to parameter settings tailored to skin and hair type, built on international (Polish) protocols, with hands-on, model-based instruction."
 price: 99990
 priceFormatted: "99 990 Ft"
 duration: "Approx. 4 hours"

@@ -53,15 +53,15 @@ export const ro: ShowcaseCopy = {
   seo: {
     name: 'Lasere cu diodă profesionale',
     nameShort: 'Lasere cu diodă',
-    description: 'Lasere cu diodă profesionale cu 4 lungimi de undă pentru epilare definitivă.',
+    description: 'Lasere cu diodă profesionale cu 4 lungimi de undă pentru epilare de lungă durată.',
   },
   hero: {
     titleLines: ['Laserul cu diodă care', 'îți aduce clienții înapoi.'],
-    lead: 'Epilare definitivă cu tehnologie cu 4 lungimi de undă, pentru orice tip de piele și de păr. Te ajutăm să alegi aparatul potrivit salonului tău, te instruim și, dacă e nevoie, îl reparăm.',
+    lead: 'Epilare de lungă durată cu tehnologie cu 4 lungimi de undă, pentru orice tip de piele și de păr. Te ajutăm să alegi aparatul potrivit salonului tău, te instruim și, dacă e nevoie, îl reparăm.',
     imageAlt: 'Epilare cu laserul cu diodă OLYMPIA în salon',
   },
   usp: [
-    { title: 'Garanție completă 2 ani', sub: 'pentru fiecare aparat nou' },
+    { title: 'Garanție 2 ani', sub: 'pentru fiecare aparat nou' },
     { title: 'Instruire de 8 ore la fața locului', sub: '+ 6 luni de asistență' },
     { title: 'Service propriu în Ungaria', sub: 'reparații rapide la Érd' },
     { title: 'Rate cu DAE 0%', sub: 'avans 50% + rate lunare' },
@@ -84,7 +84,7 @@ export const ro: ShowcaseCopy = {
     imageAlt: 'Piesa de mână a laserului cu diodă OLYMPIA în timpul tratamentului',
     items: [
       {
-        title: 'Amortizare rapidă',
+        title: 'Amortizare – calcul ilustrativ',
         text: 'Cu aproximativ 3-4 clienți pe zi lucrătoare, un preț de 12 000 Ft pe tratament și un cost de 2 000 Ft pe tratament, îți rămân lunar 600 000-800 000 Ft. Astfel aparatul se poate amortiza în aproximativ 3,3-3,7 luni. Calcul ilustrativ, nu o promisiune financiară.',
       },
       {

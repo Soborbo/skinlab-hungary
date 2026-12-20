@@ -95,9 +95,9 @@
         "image": "@assets/products/DAME4_01.webp"
       },
       {
-        "title": "Return on investment – within 1-3 months",
-        "description": "The DAME4 delivers exceptionally fast ROI, since no consumables are needed for treatments, the device's energy consumption is low, and treatment time is up to half that of conventional devices.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>With 5–6 clients per day, ROI in as little as 1 month</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M shots = up to 5–7 years of continuous operation</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>No consumables, minimal maintenance</div>\n</div>",
-        "highlight": "For an average-traffic salon, the device pays for itself within 2–3 months.",
+        "title": "Running costs and payback",
+        "description": "The DAME4 keeps running costs low: no consumables are needed for treatments, the device's energy consumption is low, and treatment time is up to half that of conventional devices.\n<div class=\"grid grid-cols-1 gap-y-1.5 mt-3\">\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>Payback depends on your client numbers and prices – run your own numbers in the ROI calculator</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>50M shots = up to 5–7 years of continuous operation</div>\n  <div class=\"flex items-center gap-2\"><svg class=\"w-4 h-4 text-primary-500 flex-shrink-0\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 13l4 4L19 7\" /></svg>No consumables, minimal maintenance</div>\n</div>",
+        "highlight": "How quickly the device pays for itself depends on your client numbers, your prices and your costs. The calculation is illustrative, not an income promise.",
         "image": "@assets/products/DAME4_04.webp"
       }
     ]
@@ -124,26 +124,6 @@
     "duration": "One-day intensive training",
     "ctaText": "Interested in the training"
   },
-  "testimonials": [
-    {
-      "name": "Kovács Petra",
-      "date": "2025. 11. 15.",
-      "text": "The DAME4 is a completely different level compared to my previous device. <mark>The COHERENT chips deliver noticeably more stable performance</mark>, and my clients love how painless the treatment is thanks to the -16 degree cooling.",
-      "rating": 5
-    },
-    {
-      "name": "Beauty Center Éva",
-      "date": "2025. 10. 28.",
-      "text": "We've been using it for two months and <mark>it already paid for itself in the first month</mark>. The speed is incredible – a full leg treatment is done in 15 minutes. Clients keep coming back.",
-      "rating": 5
-    },
-    {
-      "name": "Szilágyi Tamás",
-      "date": "2025. 09. 05.",
-      "text": "I also work with male clients with dense back and chest hair. <mark>The DAME4's 1200W handles even the thickest hair with ease</mark>, and the 3-year warranty provides great peace of mind.",
-      "rating": 5
-    }
-  ],
   "expertQuote": {
     "quote": "The DAME4 with its USA COHERENT chips and 1200W power is one of the most serious diode lasers on the Hungarian market. The 3-year warranty and 50 million shot lifespan represent excellent value in the premium segment.",
     "author": "Horváth László",
@@ -189,11 +169,11 @@
     },
     {
       "question": "How quickly does the DAME4 pay for itself?",
-      "answer": "For an average-traffic salon, within 2–3 months. With intensive utilization (5–6 clients per day), the investment can pay for itself in as little as 1 month. No consumables are needed, and energy consumption is low."
+      "answer": "No consumables are needed, and energy consumption is low. How quickly the device pays for itself depends on your client numbers, your prices and your costs; use the ROI calculator to run your own numbers. The calculation is illustrative, not an income promise."
     },
     {
       "question": "What warranty do I get?",
-      "answer": "We provide a 3-year comprehensive warranty with factory parts and service support. If a repair takes more than 10 working days, we provide a replacement device, subject to availability."
+      "answer": "We provide a 3-year warranty with factory parts and service support. If a repair takes more than 10 working days, we provide a replacement device, subject to availability."
     },
     {
       "question": "Is the treatment really painless?",
@@ -219,7 +199,7 @@
     "Safety glasses (operator + client)",
     "User manual (Hungarian)",
     "Operator training (FAR certificate)",
-    "3-year comprehensive warranty",
+    "3-year warranty",
     "Replacement device programme for longer repairs"
   ]
 }

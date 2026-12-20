@@ -55,7 +55,7 @@ export const hu: ShowcaseCopy = {
     imageAlt: 'THE SHAPER testkezelő gép',
   },
   usp: [
-    { title: '2 év teljes körű garancia', sub: 'minden új gépre' },
+    { title: '2 év garancia', sub: 'minden új gépre' },
     { title: 'Oktatási csomag', sub: 'tananyag és protokollok' },
     { title: 'Saját magyar szerviz', sub: 'gyors javítás Érden' },
     { title: '0% THM részletfizetés', sub: '50% előleg + havi részletek' },

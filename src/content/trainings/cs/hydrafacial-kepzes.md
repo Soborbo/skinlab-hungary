@@ -1,7 +1,7 @@
 ---
-name: "Školení Hydro-Facial / AquaPeeling"
-description: "Profesionální školení Hydro-Facial / AquaPeeling – diagnostika pleti, znalost účinných látek a ošetřovací protokoly, díky nimž poskytnete působivá, bezbolestná ošetření obličeje."
-shortDescription: "V hloubce ošetření Hydro-Facial / AquaPeeling nerozhoduje přístroj, ale znalosti: diagnostika pleti, znalost účinných látek a protokoly, díky nimž poskytnete působivá, oblíbená ošetření obličeje – s teoretickou i praktickou výukou na modelech."
+name: "Školení hydrodermabraze (aqua peeling)"
+description: "Profesionální školení hydrodermabraze (aqua peeling) – diagnostika pleti, znalost účinných látek a ošetřovací protokoly, díky nimž poskytnete působivá, šetrná ošetření obličeje."
+shortDescription: "V hloubce hydrodermabrazního ošetření (aqua peeling) nerozhoduje přístroj, ale znalosti: diagnostika pleti, znalost účinných látek a protokoly, díky nimž poskytnete působivá, oblíbená ošetření obličeje – s teoretickou i praktickou výukou na modelech."
 price: 79990
 priceFormatted: "79 990 Ft"
 duration: "Cca 3 hodiny"
@@ -9,7 +9,7 @@ maxParticipants: 4
 certificate: "Certifikát s FAR registrací, s číslem řady B"
 topics:
   - "Právní rámec a hygienické předpisy"
-  - "Fungování technologie Hydro-Facial / vakuové technologie"
+  - "Fungování hydrodermabraze a vakuové technologie"
   - "Rozpoznání typů pleti a kožních problémů"
   - "Znalost účinných látek (kyselina hyaluronová, niacinamid, antioxidanty)"
   - "Indikace a kontraindikace"
@@ -24,7 +24,7 @@ image: "@assets/hydrofacial-aquapeeling-kepzes.png"
 featured: true
 ---
 
-Ošetření Hydro-Facial (AquaPeeling) patří k nejoblíbenějším bezbolestným metodám obnovy pleti současnosti. Ošetření pleť zároveň čistí, hydratuje i revitalizuje, proto ho lze nabízet širokému okruhu klientů po celý rok.
+Hydrodermabrazní ošetření (aqua peeling) patří k oblíbeným šetrným metodám obnovy pleti současnosti. Ošetření pleť zároveň čistí, hydratuje i revitalizuje, proto ho lze nabízet širokému okruhu klientů po celý rok.
 
 Cílem našeho školení je, abyste si osvojili nejen obsluhu přístroje, ale pochopili fungování pleti, roli účinných látek a ty protokoly, díky nimž dosáhnete působivých výsledků.
 
@@ -48,7 +48,7 @@ Věříme, že úspěch ošetření nezávisí na přístroji, ale na odpovídaj
 
 ### 2. Teoretická výuka
 
-#### Fungování technologie Hydro-Facial
+#### Fungování hydrodermabraze
 
 - Princip fungování vakuové technologie
 - Čištění pleti a tekutý peeling
@@ -117,9 +117,9 @@ V průběhu školení předáme podrobný návod k péči o pleť po ošetření
 
 Doporučené profesionální produkty a účinné látky u nás pořídíte na jednom místě.
 
-## Proč klienti milují ošetření Hydro-Facial?
+## Proč klienti milují hydrodermabrazní ošetření?
 
-Hydro-Facial je jedním z nejoblíbenějších ošetření obličeje, protože už po prvním ošetření může poskytnout působivý výsledek:
+Hydrodermabraze je oblíbené ošetření obličeje, protože už po prvním ošetření může poskytnout působivý výsledek:
 
 - Svěžejší, osvěženější pleť obličeje
 - Intenzivní hydratace
@@ -128,11 +128,11 @@ Hydro-Facial je jedním z nejoblíbenějších ošetření obličeje, protože u
 - Zdravější záře
 - Přirozený vzhled bez make-upu
 
-S pomocí správné techniky, dobře zvolených účinných látek a personalizovaných protokolů se ošetření Hydro-Facial může stát mimořádně působivou a oblíbenou službou.
+S pomocí správné techniky, dobře zvolených účinných látek a personalizovaných protokolů se hydrodermabrazní ošetření může stát mimořádně působivou a oblíbenou službou.
 
 ## Používáš svůj „hydra" přístroj, a přesto klienti nejsou s výsledky spokojeni?
 
-Mnozí se domnívají, že úspěch ošetření Hydro-Facial nebo AquaPeeling určuje výhradně kvalita přístroje, síla vakua nebo sací energie. Skutečnost je však taková, že za působivými výsledky stojí především znalosti odborníka.
+Mnozí se domnívají, že úspěch hydrodermabrazního ošetření nebo aqua peelingu určuje výhradně kvalita přístroje, síla vakua nebo sací energie. Skutečnost je však taková, že za působivými výsledky stojí především znalosti odborníka.
 
 Správný tlak a sací síla jsou samozřejmě důležité, samy o sobě však nestačí. Skutečný rozdíl dělají následující faktory:
 
@@ -144,7 +144,7 @@ Správný tlak a sací síla jsou samozřejmě důležité, samy o sobě však n
 - Použitý ošetřovací protokol
 - Doporučení domácí péče
 
-Profesionální ošetření Hydro-Facial nespočívá v tom, že ošetřovací hlavicí „projedeme pleť". Za úspěšnými ošetřeními stojí promyšlené protokoly, diagnostika a praktické zkušenosti. Na našem školení vám ukážeme ty techniky a odborné postupy, díky nimž skutečně dosáhnete působivých výsledků a kvůli kterým se vaši klienti budou vracet.
+Profesionální hydrodermabrazní ošetření nespočívá v tom, že ošetřovací hlavicí „projedeme pleť". Za úspěšnými ošetřeními stojí promyšlené protokoly, diagnostika a praktické zkušenosti. Na našem školení vám ukážeme ty techniky a odborné postupy, díky nimž skutečně dosáhnete působivých výsledků a kvůli kterým se vaši klienti budou vracet.
 
 ## Místo konání
 

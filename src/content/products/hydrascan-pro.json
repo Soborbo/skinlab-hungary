@@ -4,10 +4,10 @@
   "sku": "hydscan001",
   "name": "HYDRASCAN PRO",
   "categorySlug": "hydrafacial",
-  "shortDescription": "Többfunkciós hydrofacial rendszer AI bőranalízissel: mélytisztítás, hidratálás, feszesítés és hatóanyagbevitel egyetlen kezelési protokollon belül.",
+  "shortDescription": "Többfunkciós hidrodermabráziós rendszer AI bőranalízissel: mélytisztítás, hidratálás, feszesítés és hatóanyagbevitel egyetlen kezelési protokollon belül.",
   "description": "A HydraScan PRO egy professzionális kozmetikai rendszer, amely egyesíti a modern bőrkezelések legfontosabb technológiáit egyetlen készülékben: mélytisztítás, hidratálás, feszesítés és hatóanyagbevitel – mindez egy kezelési protokollon belül, kompromisszumok nélkül.\n\nA készülék célja nem csupán az azonnali látványos eredmény, hanem a bőr állapotának tudatos, hosszú távú javítása. A kezelőfej-rendszer (ultrahang, bipoláris RF, hidroabrázió, hidrodermabrázió, OxyGenX/oxypod, hideg-meleg vasaló, oxy-spray jet peel és AI bőranalízis mikrokamera) lehetővé teszi, hogy minden vendég egyedi, személyre szabott kezelést kapjon.\n\nA beépített AI-alapú bőranalízis rendszer fénytechnológiák segítségével részletes képet ad a bőr állapotáról: elemzi a pórusokat, a hidratáltságot, a pigmentációt és a bőr rugalmasságát – így a kezelések valós adatok és személyre szabott diagnózis alapján épülnek fel.\n\nA vendég állapotáról előtte-utána képek és grafikonok készíthetők, a rendszer kezelési naplót vezet, így minden változás dokumentálható és átláthatóan bemutatható a vendégnek.",
-  "metaTitle": "HydraSCAN Pro | AI bőranalízissel egybeépített 8+1 funkciós hydrofacial gép",
-  "metaDescription": "Mesterséges intelligenciával támogatott hydrofacial készülék: valós idejű bőrdiagnózis, 8+1 kezelési funkció, digitális kezelési napló. 599.990 Ft, 2 év garancia.",
+  "metaTitle": "HydraSCAN Pro | AI bőranalízissel egybeépített 8+1 funkciós hidrodermabráziós gép",
+  "metaDescription": "Mesterséges intelligenciával támogatott hidrodermabráziós készülék: valós idejű bőrdiagnózis, 8+1 kezelési funkció, digitális kezelési napló. 599.990 Ft, 2 év garancia.",
   "price": 599990,
   "image": "@assets/products/hydrascan-pro-1.png",
   "youtubeVideos": [],
@@ -23,10 +23,28 @@
     "@assets/products/hydrascan-pro-before-after-3.png"
   ],
   "stats": [
-    { "value": "8+1", "label": "Kezelési funkció", "icon": "layers" },
-    { "value": "AI", "label": "Bőrdiagnózis", "icon": "zap" },
-    { "value": "2", "unit": "év", "label": "Garancia", "icon": "shield" },
-    { "value": "~30", "unit": "perc", "label": "Kezelési idő", "icon": "clock" }
+    {
+      "value": "8+1",
+      "label": "Kezelési funkció",
+      "icon": "layers"
+    },
+    {
+      "value": "AI",
+      "label": "Bőrdiagnózis",
+      "icon": "zap"
+    },
+    {
+      "value": "2",
+      "unit": "év",
+      "label": "Garancia",
+      "icon": "shield"
+    },
+    {
+      "value": "~30",
+      "unit": "perc",
+      "label": "Kezelési idő",
+      "icon": "clock"
+    }
   ],
   "specs": {
     "Kezelőfejek": "Ultrahang, bipoláris RF, hidroabrázió, hidrodermabrázió, OxyGenX/oxypod, hideg-meleg vasaló, oxy-spray (jet peel), AI bőranalízis mikrokamera",
@@ -64,7 +82,7 @@
     },
     {
       "question": "Mennyi idő alatt térül meg a HydraSCAN Pro?",
-      "answer": "Átlagosan 2-4 hónap alatt, napi 3-5 vendéggel számolva. Egy hydrofacial kezelés ára 15.000-30.000 Ft között mozog, az AI bőranalízissel kiegészített prémium kezelés akár 35.000-50.000 Ft-ért is kínálható. Használja a ROI kalkulátorunkat az oldalon a pontos számításhoz!"
+      "answer": "Átlagosan 2-4 hónap alatt, napi 3-5 vendéggel számolva. Egy hidrodermabráziós kezelés ára 15.000-30.000 Ft között mozog, az AI bőranalízissel kiegészített prémium kezelés akár 35.000-50.000 Ft-ért is kínálható. Használja a ROI kalkulátorunkat az oldalon a pontos számításhoz!"
     },
     {
       "question": "Milyen bőrtípusokra alkalmas a kezelés?",
@@ -90,7 +108,7 @@
     "AI bőranalízis modul (beépített)",
     "Induló szérum csomag",
     "Használati útmutató (magyar nyelvű)",
-    "2 év teljes körű garancia",
+    "2 év garancia",
     "Cseregép-program hosszabb javítás esetére"
   ]
 }

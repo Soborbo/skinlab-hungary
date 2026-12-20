@@ -32,7 +32,7 @@ export const sl: ShowcaseCopy = {
     imageAlt: 'Nastavek DermaTECH+ za mezoterapijo brez igel v roki',
   },
   usp: [
-    { title: '2 leti polne garancije', sub: 'za vsako novo napravo' },
+    { title: '2 leti garancije', sub: 'za vsako novo napravo' },
     { title: 'Lasten servis na Madžarskem', sub: 'hitro popravilo v Érdu' },
     { title: 'Celotno usposabljanje v ceni', sub: 'usposobimo te za napravo' },
     { title: 'Osebno svetovanje', sub: 'od ustanoviteljev' },
