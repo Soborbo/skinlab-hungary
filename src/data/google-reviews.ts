@@ -97,4 +97,33 @@ export const GOOGLE_REVIEWS: GoogleReview[] = [
       sr: "Super uređaji, a obuke obožavam: protiču u dobrom raspoloženju, strpljivi su i ljubazni. I na kraju, ali ne manje važno, ugođaj je svaki put jedinstven i poseban.",
     },
   },
+  {
+    name: 'Claudia Horváth',
+    text: 'Szuper gépek, professzionális oktatás . Nagyon szépen köszönöm ! Szívből ajánlom',
+    translations: {
+      en: 'Great machines, professional training. Thank you very much! I recommend them wholeheartedly',
+      de: 'Super Geräte, professionelle Schulung. Vielen herzlichen Dank! Ich empfehle sie von Herzen',
+      cs: 'Super přístroje, profesionální školení. Moc děkuji! Z celého srdce doporučuji',
+      sk: 'Super prístroje, profesionálne školenie. Veľmi pekne ďakujem! Z celého srdca odporúčam',
+      ro: 'Aparate super, instruire profesionistă. Vă mulțumesc din suflet! Recomand din toată inima',
+      hr: 'Super uređaji, profesionalna edukacija. Hvala vam puno! Od srca preporučujem',
+      sl: 'Super naprave, profesionalno usposabljanje. Najlepša hvala! Iz srca priporočam',
+      sr: 'Super uređaji, profesionalna obuka. Hvala vam puno! Od srca preporučujem',
+    },
+  },
+  {
+    // A név a Google-profilon is így, kisbetűvel szerepel.
+    name: 'zsalkovics adél',
+    text: 'Profi, kedves csapat!☺️',
+    translations: {
+      en: 'Professional, kind team!☺️',
+      de: 'Ein professionelles, herzliches Team!☺️',
+      cs: 'Profesionální, milý tým!☺️',
+      sk: 'Profesionálny, milý tím!☺️',
+      ro: 'O echipă profesionistă și amabilă!☺️',
+      hr: 'Profesionalan, ljubazan tim!☺️',
+      sl: 'Profesionalna, prijazna ekipa!☺️',
+      sr: 'Profesionalan, ljubazan tim!☺️',
+    },
+  },
 ];
