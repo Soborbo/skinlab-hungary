@@ -1,31 +1,26 @@
 {
   "stats": [
-    { "value": "2", "unit": "ani", "label": "Garanție", "icon": "shield" },
-    { "value": "6+", "label": "Funcții într-unul singur", "icon": "layers" },
-    { "value": "30", "unit": "min", "label": "Durată tratament", "icon": "clock" },
-    { "value": "100%", "label": "Nedureros", "icon": "heart" }
-  ],
-  "testimonials": [
     {
-      "name": "Elena Marinescu",
-      "role": "Cosmeticiană",
-      "location": "Cluj-Napoca",
-      "text": "Aparatul HydraFacial a devenit vedeta salonului meu! Clienții observă rezultate vizibile încă de la primul tratament.",
-      "rating": 5
+      "value": "2",
+      "unit": "ani",
+      "label": "Garanție",
+      "icon": "shield"
     },
     {
-      "name": "Maria Ionescu",
-      "role": "Proprietar salon de frumusețe",
-      "location": "Timișoara",
-      "text": "Aparat profesional, ușor de utilizat, iar clienții îl adoră. Instruirea oferită de Skinlab a fost foarte detaliată.",
-      "rating": 5
+      "value": "6+",
+      "label": "Funcții într-unul singur",
+      "icon": "layers"
     },
     {
-      "name": "Ioana Dumitrescu",
-      "role": "Cosmeticiană",
-      "location": "București",
-      "text": "Aparatul meu multifuncțional face tot ce am nevoie. Curățare facială, hidratare, lifting - totul într-un singur dispozitiv.",
-      "rating": 5
+      "value": "30",
+      "unit": "min",
+      "label": "Durată tratament",
+      "icon": "clock"
+    },
+    {
+      "value": "100%",
+      "label": "Nedureros",
+      "icon": "heart"
     }
   ],
   "expertQuote": {
@@ -70,12 +65,36 @@
     "ctaText": "Mă interesează cursul"
   },
   "functionCards": [
-    { "icon": "droplet", "name": "Hidrodermabraziune", "description": "Curățare profundă și exfoliere cu vacuum" },
-    { "icon": "sound", "name": "Ultrasunete", "description": "Introducerea ingredientelor active în straturile profunde" },
-    { "icon": "bubbles", "name": "Tratament cu oxigen", "description": "Hidratare și revitalizare cu O₂" },
-    { "icon": "bolt", "name": "RF lifting", "description": "Fermitate a pielii cu radiofrecvență" },
-    { "icon": "snowflake", "name": "Criotermie", "description": "Tratament rece-cald pentru micșorarea porilor" },
-    { "icon": "spray", "name": "Spray gun", "description": "Tonifiere la finalul tratamentului" }
+    {
+      "icon": "droplet",
+      "name": "Hidrodermabraziune",
+      "description": "Curățare profundă și exfoliere cu vacuum"
+    },
+    {
+      "icon": "sound",
+      "name": "Ultrasunete",
+      "description": "Introducerea ingredientelor active în straturile profunde"
+    },
+    {
+      "icon": "bubbles",
+      "name": "Tratament cu oxigen",
+      "description": "Hidratare și revitalizare cu O₂"
+    },
+    {
+      "icon": "bolt",
+      "name": "RF lifting",
+      "description": "Fermitate a pielii cu radiofrecvență"
+    },
+    {
+      "icon": "snowflake",
+      "name": "Criotermie",
+      "description": "Tratament rece-cald pentru micșorarea porilor"
+    },
+    {
+      "icon": "spray",
+      "name": "Spray gun",
+      "description": "Tonifiere la finalul tratamentului"
+    }
   ],
   "faq": [
     {

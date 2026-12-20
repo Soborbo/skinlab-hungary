@@ -64,7 +64,7 @@ export const hu: ShowcaseCopy = {
     imageAlt: 'Diódalézeres szőrtelenítés OLYMPIA géppel a szalonban',
   },
   usp: [
-    { title: '2 év teljes körű garancia', sub: 'minden új gépre' },
+    { title: '2 év garancia', sub: 'minden új gépre' },
     { title: '8 órás helyszíni betanítás', sub: '+ 6 hónap utánkövetés' },
     { title: 'Saját magyar szerviz', sub: 'gyors javítás Érden' },
     { title: '0% THM részletfizetés', sub: '50% előleg + havi részletek' },

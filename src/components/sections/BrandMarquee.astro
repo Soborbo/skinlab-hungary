@@ -15,13 +15,14 @@ const locale = getLocaleFromUrl(Astro.url) as Locale;
 // (Dragonhawk, Biotatum) need a larger height so the lettering matches.
 // `maxW` caps width so a wide lockup can't overflow the fixed-width card.
 // A Farmona 2026-10-05-én, a WJX 2026-10-29-én kikerült: már nem forgalmazzuk.
+// A Biotatum és a Brovi 2026-12-20-án kikerült: nincs élő termékük az oldalon, és
+// logót csak olyan márkától mutatunk, amelynek a termékét ténylegesen forgalmazzuk
+// (a logóhasználathoz a márkatulajdonos írásos engedélye kell).
 const brands = [
   { name: 'MAST', logo: '@assets/brands/mast-logo.png', h: 28, maxW: 130 },
   { name: 'Dragonhawk', logo: '@assets/brands/dragonhawk-logo.png', h: 54, maxW: 140 },
   { name: "M'onduniq", logo: '@assets/brands/monduniq-logo.png', h: 40, maxW: 144 },
-  { name: 'Biotatum', logo: '@assets/brands/biotatum-logo.png', h: 52, maxW: 140 },
   { name: 'Biopen', logo: '@assets/brands/biopen-logo.png', h: 38, maxW: 130 },
-  { name: 'Brovi', logo: '@assets/brands/brovi-logo.png', h: 30, maxW: 120 },
 ];
 ---
 

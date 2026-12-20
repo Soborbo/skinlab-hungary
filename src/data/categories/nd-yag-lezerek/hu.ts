@@ -57,7 +57,7 @@ export const hu: ShowcaseCopy = {
     imageAlt: 'Carbon peeling kezelés PIXEL ND:YAG lézerrel, védőszemüveggel',
   },
   usp: [
-    { title: '2 év teljes körű garancia', sub: 'minden új gépre' },
+    { title: '2 év garancia', sub: 'minden új gépre' },
     { title: 'FAR-tanúsított képzés', sub: 'kis csoportban, modellel' },
     { title: 'Saját magyar szerviz', sub: 'gyors javítás Érden' },
     { title: '0% THM részletfizetés', sub: '50% előleg + havi részletek' },

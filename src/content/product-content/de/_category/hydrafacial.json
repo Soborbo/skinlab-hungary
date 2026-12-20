@@ -1,31 +1,26 @@
 {
   "stats": [
-    { "value": "2", "unit": "Jahre", "label": "Garantie", "icon": "shield" },
-    { "value": "6+", "label": "Funktionen in einem", "icon": "layers" },
-    { "value": "30", "unit": "Min", "label": "Behandlungszeit", "icon": "clock" },
-    { "value": "100%", "label": "Schmerzfrei", "icon": "heart" }
-  ],
-  "testimonials": [
     {
-      "name": "Katrin Schneider",
-      "role": "Kosmetikerin",
-      "location": "München",
-      "text": "Das HydraFacial-Gerät ist der Bestseller meines Salons geworden! Die Kunden sehen bereits nach der ersten Behandlung sichtbare Ergebnisse.",
-      "rating": 5
+      "value": "2",
+      "unit": "Jahre",
+      "label": "Garantie",
+      "icon": "shield"
     },
     {
-      "name": "Monika Weber",
-      "role": "Inhaberin eines Schönheitssalons",
-      "location": "Hamburg",
-      "text": "Professionelles Gerät, einfach zu bedienen, und die Kunden lieben es. Die Skinlab-Einschulung war sehr gründlich.",
-      "rating": 5
+      "value": "6+",
+      "label": "Funktionen in einem",
+      "icon": "layers"
     },
     {
-      "name": "Fiona Hoffmann",
-      "role": "Kosmetikerin",
-      "location": "Berlin",
-      "text": "Mein multifunktionales Gerät kann alles, was ich brauche. Gesichtsreinigung, Hydratation, Lifting – alles in einem Gerät.",
-      "rating": 5
+      "value": "30",
+      "unit": "Min",
+      "label": "Behandlungszeit",
+      "icon": "clock"
+    },
+    {
+      "value": "100%",
+      "label": "Schmerzfrei",
+      "icon": "heart"
     }
   ],
   "expertQuote": {
@@ -70,12 +65,36 @@
     "ctaText": "Ich interessiere mich für die Schulung"
   },
   "functionCards": [
-    { "icon": "droplet", "name": "Hydrodermabrasion", "description": "Vakuum-Tiefenreinigung und Peeling" },
-    { "icon": "sound", "name": "Ultraschall", "description": "Wirkstoffeinschleusung in tiefe Schichten" },
-    { "icon": "bubbles", "name": "Sauerstoffbehandlung", "description": "O₂-Hydratation und Revitalisierung" },
-    { "icon": "bolt", "name": "RF-Lifting", "description": "Hautstraffung mit Radiofrequenz" },
-    { "icon": "snowflake", "name": "Kryotherapie", "description": "Kalt-Warm-Behandlung zur Porenverfeinerung" },
-    { "icon": "spray", "name": "Spray Gun", "description": "Abschließende Tonisierung der Behandlung" }
+    {
+      "icon": "droplet",
+      "name": "Hydrodermabrasion",
+      "description": "Vakuum-Tiefenreinigung und Peeling"
+    },
+    {
+      "icon": "sound",
+      "name": "Ultraschall",
+      "description": "Wirkstoffeinschleusung in tiefe Schichten"
+    },
+    {
+      "icon": "bubbles",
+      "name": "Sauerstoffbehandlung",
+      "description": "O₂-Hydratation und Revitalisierung"
+    },
+    {
+      "icon": "bolt",
+      "name": "RF-Lifting",
+      "description": "Hautstraffung mit Radiofrequenz"
+    },
+    {
+      "icon": "snowflake",
+      "name": "Kryotherapie",
+      "description": "Kalt-Warm-Behandlung zur Porenverfeinerung"
+    },
+    {
+      "icon": "spray",
+      "name": "Spray Gun",
+      "description": "Abschließende Tonisierung der Behandlung"
+    }
   ],
   "faq": [
     {

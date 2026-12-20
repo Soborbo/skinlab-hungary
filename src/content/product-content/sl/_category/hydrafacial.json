@@ -1,31 +1,26 @@
 {
   "stats": [
-    { "value": "2", "unit": "leti", "label": "Garancija", "icon": "shield" },
-    { "value": "6+", "label": "Funkcij v enem", "icon": "layers" },
-    { "value": "30", "unit": "min", "label": "Čas tretmaja", "icon": "clock" },
-    { "value": "100%", "label": "Neboleče", "icon": "heart" }
-  ],
-  "testimonials": [
     {
-      "name": "Ana Novak",
-      "role": "Kozmetičarka",
-      "location": "Ljubljana",
-      "text": "Naprava HydraFacial je postala hit mojega salona! Stranke opazijo vidne rezultate že po prvem tretmaju.",
-      "rating": 5
+      "value": "2",
+      "unit": "leti",
+      "label": "Garancija",
+      "icon": "shield"
     },
     {
-      "name": "Maja Horvat",
-      "role": "Lastnica lepotnega salona",
-      "location": "Maribor",
-      "text": "Profesionalna naprava, enostavna za uporabo, stranke pa jo obožujejo. Usposabljanje pri Skinlab je bilo zelo temeljito.",
-      "rating": 5
+      "value": "6+",
+      "label": "Funkcij v enem",
+      "icon": "layers"
     },
     {
-      "name": "Nina Krajnc",
-      "role": "Kozmetičarka",
-      "location": "Celje",
-      "text": "Moja večfunkcijska naprava zmore vse, kar potrebujem. Čiščenje obraza, vlaženje, lifting – vse v eni napravi.",
-      "rating": 5
+      "value": "30",
+      "unit": "min",
+      "label": "Čas tretmaja",
+      "icon": "clock"
+    },
+    {
+      "value": "100%",
+      "label": "Neboleče",
+      "icon": "heart"
     }
   ],
   "expertQuote": {
@@ -70,12 +65,36 @@
     "ctaText": "Zanima me usposabljanje"
   },
   "functionCards": [
-    { "icon": "droplet", "name": "Hidrodermabrazija", "description": "Globinsko čiščenje in piling z vakuumom" },
-    { "icon": "sound", "name": "Ultrazvok", "description": "Vnos aktivnih sestavin v globlje plasti" },
-    { "icon": "bubbles", "name": "Kisikova nega", "description": "O₂ vlaženje in revitalizacija" },
-    { "icon": "bolt", "name": "RF lifting", "description": "Učvrstitev kože z radiofrekvenco" },
-    { "icon": "snowflake", "name": "Krioterapija", "description": "Tretma s hladom in toploto za stiskanje por" },
-    { "icon": "spray", "name": "Spray gun", "description": "Zaključna tonizacija tretmaja" }
+    {
+      "icon": "droplet",
+      "name": "Hidrodermabrazija",
+      "description": "Globinsko čiščenje in piling z vakuumom"
+    },
+    {
+      "icon": "sound",
+      "name": "Ultrazvok",
+      "description": "Vnos aktivnih sestavin v globlje plasti"
+    },
+    {
+      "icon": "bubbles",
+      "name": "Kisikova nega",
+      "description": "O₂ vlaženje in revitalizacija"
+    },
+    {
+      "icon": "bolt",
+      "name": "RF lifting",
+      "description": "Učvrstitev kože z radiofrekvenco"
+    },
+    {
+      "icon": "snowflake",
+      "name": "Krioterapija",
+      "description": "Tretma s hladom in toploto za stiskanje por"
+    },
+    {
+      "icon": "spray",
+      "name": "Spray gun",
+      "description": "Zaključna tonizacija tretmaja"
+    }
   ],
   "faq": [
     {

@@ -1,31 +1,26 @@
 {
   "stats": [
-    { "value": "2", "unit": "rokov", "label": "Zaruka", "icon": "shield" },
-    { "value": "6+", "label": "Funkcia v jednom", "icon": "layers" },
-    { "value": "30", "unit": "min", "label": "Cas osetrenia", "icon": "clock" },
-    { "value": "100%", "label": "Bezbolestne", "icon": "heart" }
-  ],
-  "testimonials": [
     {
-      "name": "Katarina Szaboova",
-      "role": "Kozmeticka",
-      "location": "Bratislava",
-      "text": "HydraFacial pristroj sa stal hitom mojho salonu! Klienti uz po prvom osetreni zazivaju viditelne vysledky.",
-      "rating": 5
+      "value": "2",
+      "unit": "rokov",
+      "label": "Zaruka",
+      "icon": "shield"
     },
     {
-      "name": "Monika Kissova",
-      "role": "Majitelka kozmetickeho salonu",
-      "location": "Kosice",
-      "text": "Profesionalny pristroj, jednoducho sa ovlada a klienti ho zboznuju. Zaskolenie od Skinlab bolo velmi dokladne.",
-      "rating": 5
+      "value": "6+",
+      "label": "Funkcia v jednom",
+      "icon": "layers"
     },
     {
-      "name": "Fanni Hegedusova",
-      "role": "Kozmeticka",
-      "location": "Bratislava",
-      "text": "Moj multifunkcny pristroj zvlada vsetko, co potrebujem. Cistenie tvare, hydratacia, lifting - v jednom zariadeni.",
-      "rating": 5
+      "value": "30",
+      "unit": "min",
+      "label": "Cas osetrenia",
+      "icon": "clock"
+    },
+    {
+      "value": "100%",
+      "label": "Bezbolestne",
+      "icon": "heart"
     }
   ],
   "expertQuote": {
@@ -70,12 +65,36 @@
     "ctaText": "Mam zaujem o skolenie"
   },
   "functionCards": [
-    { "icon": "droplet", "name": "Hydrodermabrazia", "description": "Hlbkove cistenie a peeling vakuom" },
-    { "icon": "sound", "name": "Ultrazvuk", "description": "Vpravovanie ucinnych latok do hlbokych vrstiev" },
-    { "icon": "bubbles", "name": "Kyslickove osetrenie", "description": "O2 hydratacia a revitalizacia" },
-    { "icon": "bolt", "name": "RF lifting", "description": "Spevnovanie pleti radiofrekvenciou" },
-    { "icon": "snowflake", "name": "Kriotermia", "description": "Osetrenie chladom a teplom na stiahovanie porov" },
-    { "icon": "spray", "name": "Spray gun", "description": "Tonizacia na zaver osetrenia" }
+    {
+      "icon": "droplet",
+      "name": "Hydrodermabrazia",
+      "description": "Hlbkove cistenie a peeling vakuom"
+    },
+    {
+      "icon": "sound",
+      "name": "Ultrazvuk",
+      "description": "Vpravovanie ucinnych latok do hlbokych vrstiev"
+    },
+    {
+      "icon": "bubbles",
+      "name": "Kyslickove osetrenie",
+      "description": "O2 hydratacia a revitalizacia"
+    },
+    {
+      "icon": "bolt",
+      "name": "RF lifting",
+      "description": "Spevnovanie pleti radiofrekvenciou"
+    },
+    {
+      "icon": "snowflake",
+      "name": "Kriotermia",
+      "description": "Osetrenie chladom a teplom na stiahovanie porov"
+    },
+    {
+      "icon": "spray",
+      "name": "Spray gun",
+      "description": "Tonizacia na zaver osetrenia"
+    }
   ],
   "faq": [
     {

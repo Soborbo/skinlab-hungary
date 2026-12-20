@@ -5,10 +5,28 @@
   "metaTitle": "AlbaRoyal cosmetic chair | White-gold luxury salon chair",
   "metaDescription": "AlbaRoyal white-gold cosmetic chair. Ergonomic, adjustable height 49–62 cm, swivel, durable faux leather. Available at outlet price.",
   "stats": [
-    { "value": "49–62", "unit": "cm", "label": "Adjustable height", "icon": "layers" },
-    { "value": "360°", "label": "Swivel seat", "icon": "refresh" },
-    { "value": "5", "label": "Star base legs", "icon": "shield" },
-    { "value": "2", "unit": "years", "label": "Warranty", "icon": "award" }
+    {
+      "value": "49–62",
+      "unit": "cm",
+      "label": "Adjustable height",
+      "icon": "layers"
+    },
+    {
+      "value": "360°",
+      "label": "Swivel seat",
+      "icon": "refresh"
+    },
+    {
+      "value": "5",
+      "label": "Star base legs",
+      "icon": "shield"
+    },
+    {
+      "value": "2",
+      "unit": "years",
+      "label": "Warranty",
+      "icon": "award"
+    }
   ],
   "cta": {
     "final": {
@@ -40,14 +58,6 @@
       }
     ]
   },
-  "testimonials": [
-    {
-      "name": "Horváth Tímea",
-      "date": "2025. 10. 05.",
-      "text": "I love the AlbaRoyal chair! <mark>The white-gold design is gorgeous, and it's incredibly comfortable</mark>. Despite the Second Category classification, I received it in near-perfect condition. Fantastic value for money!",
-      "rating": 5
-    }
-  ],
   "faq": [
     {
       "question": "What does Second Category classification mean?",

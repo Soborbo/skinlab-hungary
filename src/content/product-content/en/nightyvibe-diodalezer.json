@@ -5,12 +5,32 @@
   "metaTitle": "NightyVibe Diode Laser | 2500W, SAFE-OPTION, Intelligent Control",
   "metaDescription": "NightyVibe 2500W intelligent diode laser with 4 wavelengths and SAFE-OPTION technology. 40M shots, digital handpiece, professional medical training. Certified.",
   "stats": [
-    { "value": "2500", "unit": "W", "label": "Power", "icon": "zap" },
-    { "value": "4", "label": "Wavelengths", "icon": "wave" },
-    { "value": "40M", "label": "Shot Lifespan", "icon": "clock" },
-    { "value": "2", "unit": "years", "label": "Warranty", "icon": "shield" }
+    {
+      "value": "2500",
+      "unit": "W",
+      "label": "Power",
+      "icon": "zap"
+    },
+    {
+      "value": "4",
+      "label": "Wavelengths",
+      "icon": "wave"
+    },
+    {
+      "value": "40M",
+      "label": "Shot Lifespan",
+      "icon": "clock"
+    },
+    {
+      "value": "2",
+      "unit": "years",
+      "label": "Warranty",
+      "icon": "shield"
+    }
   ],
-  "roi": { "defaultTreatmentPrice": 25000 },
+  "roi": {
+    "defaultTreatmentPrice": 25000
+  },
   "videoDescription": {
     "headline": "NightyVibe – The Smart Laser for Professionals",
     "paragraphs": [
@@ -91,20 +111,6 @@
     "duration": "One-day intensive training",
     "ctaText": "I am interested in the training"
   },
-  "testimonials": [
-    {
-      "name": "Katalin Nemeth",
-      "date": "2025. 06. 20.",
-      "text": "The NightyVibe SAFE-OPTION feature is a huge relief. <mark>I don't have to worry about choosing wrong settings</mark> – the device simply won't allow it. And the 2500W power noticeably speeds up treatments.",
-      "rating": 5
-    },
-    {
-      "name": "Szilvia Varga",
-      "date": "2025. 05. 15.",
-      "text": "The business package is what truly sets the NightyVibe apart. <mark>The marketing campaign plan and professional medical training helped me launch my salon</mark>. The device itself is also fantastic.",
-      "rating": 5
-    }
-  ],
   "expertQuote": {
     "quote": "With its 2500W power and SAFE-OPTION technology, the NightyVibe is one of the safest and most effective diode lasers. The complete business package is especially valuable for salons just starting out.",
     "author": "Horváth László",
@@ -112,12 +118,36 @@
     "image": "/images/misc/horvath-laszlo-beuszo.jpg"
   },
   "functionCards": [
-    { "icon": "zap", "name": "2500W Power", "description": "One of the highest power outputs on the market." },
-    { "icon": "sun", "name": "4 Wavelengths", "description": "755, 808, 940, 1064 nm – for every skin type." },
-    { "icon": "bolt", "name": "SAFE-OPTION", "description": "Prevents incorrect or dangerous settings." },
-    { "icon": "chart", "name": "Shot Counter", "description": "Digital handpiece with built-in counter." },
-    { "icon": "brain", "name": "Intelligent Control", "description": "Clinically data-optimized settings." },
-    { "icon": "clipboard", "name": "Business Package", "description": "Marketing plan, pricing strategy, client acquisition." }
+    {
+      "icon": "zap",
+      "name": "2500W Power",
+      "description": "One of the highest power outputs on the market."
+    },
+    {
+      "icon": "sun",
+      "name": "4 Wavelengths",
+      "description": "755, 808, 940, 1064 nm – for every skin type."
+    },
+    {
+      "icon": "bolt",
+      "name": "SAFE-OPTION",
+      "description": "Prevents incorrect or dangerous settings."
+    },
+    {
+      "icon": "chart",
+      "name": "Shot Counter",
+      "description": "Digital handpiece with built-in counter."
+    },
+    {
+      "icon": "brain",
+      "name": "Intelligent Control",
+      "description": "Clinically data-optimized settings."
+    },
+    {
+      "icon": "clipboard",
+      "name": "Business Package",
+      "description": "Marketing plan, pricing strategy, client acquisition."
+    }
   ],
   "faq": [
     {

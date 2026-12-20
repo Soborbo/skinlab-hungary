@@ -5,12 +5,33 @@
   "metaTitle": "NovaLite ND:YAG Laser | Tattoo, pigmentation & carbon peeling",
   "metaDescription": "NovaLite Q-switched ND:YAG laser: compact, portable device with 6 treatment heads, 3500 mJ energy. Tattoo removal, pigment treatment, carbon peeling. CE certified, 2-year warranty.",
   "stats": [
-    { "value": "6", "label": "Treatment heads", "icon": "layers" },
-    { "value": "3500", "unit": "mJ", "label": "Max. energy", "icon": "zap" },
-    { "value": "2500", "unit": "W", "label": "Power", "icon": "wave" },
-    { "value": "2", "unit": "yr", "label": "Warranty", "icon": "shield" }
+    {
+      "value": "6",
+      "label": "Treatment heads",
+      "icon": "layers"
+    },
+    {
+      "value": "3500",
+      "unit": "mJ",
+      "label": "Max. energy",
+      "icon": "zap"
+    },
+    {
+      "value": "2500",
+      "unit": "W",
+      "label": "Power",
+      "icon": "wave"
+    },
+    {
+      "value": "2",
+      "unit": "yr",
+      "label": "Warranty",
+      "icon": "shield"
+    }
   ],
-  "roi": { "defaultTreatmentPrice": 25000 },
+  "roi": {
+    "defaultTreatmentPrice": 25000
+  },
   "videoDescription": {
     "headline": "NovaLite – Compact power, premium quality",
     "paragraphs": [
@@ -87,14 +108,6 @@
     "duration": "One-day intensive training",
     "ctaText": "Interested in the training"
   },
-  "testimonials": [
-    {
-      "name": "Brigitta Tóth",
-      "date": "12 June 2025",
-      "text": "I primarily use the NovaLite for permanent makeup correction, and <mark>the No Scar heads are fantastic – minimal skin trauma, fast healing</mark>. My clients are very satisfied. The compact size also makes it ideal for mobile treatments!",
-      "rating": 5
-    }
-  ],
   "expertQuote": {
     "quote": "With 6 treatment heads and 3500 mJ energy, the NovaLite is one of the most powerful devices in the compact ND:YAG category. The No Scar heads are particularly valuable for permanent makeup corrections.",
     "author": "Horváth László",

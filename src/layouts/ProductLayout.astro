@@ -202,6 +202,10 @@ const variantImageSets = product.hasVariants && product.variants.some(v => v.ima
 const ogImage = getOgImagePath(product.image) || '/og-image.jpg';
 
 // Aggregate rating + reviews from testimonials → rich snippets (schema.org)
+// FIGYELEM (jogi): a `testimonials` mezőbe CSAK igazolt vásárlótól származó, szó szerinti,
+// írásos hozzájárulással közölt vélemény kerülhet (a bizonyítékot meg kell őrizni). A korábbi,
+// nem igazolható véleményeket 2026-12-20-án minden nyelven töröltük; kitalált vagy átírt
+// vélemény és a belőle képzett AggregateRating tiltott (Fttv., Omnibus).
 const ratedTestimonials = (resolvedTestimonials as any[]).filter((tm) => typeof tm.rating === 'number' && tm.rating > 0);
 const toIsoDate = (d?: string): string | null => {
   const m = String(d || '').match(/(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})/);

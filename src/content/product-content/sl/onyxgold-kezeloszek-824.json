@@ -5,10 +5,28 @@
   "metaTitle": "OnyxGold stol za tretmaje | Črno-zlat luksuzni kozmetični stol",
   "metaDescription": "OnyxGold luksuzni kozmetični stol v črno-zlati izvedbi. Ergonomski naslon, nastavljiva višina 50–65 cm, stabilna podlaga s kolesi. Premium salonsko pohištvo.",
   "stats": [
-    { "value": "50–65", "unit": "cm", "label": "Nastavljiva višina", "icon": "layers" },
-    { "value": "5", "label": "Kraka zvezdasta podlaga", "icon": "shield" },
-    { "value": "360°", "label": "Vrtljiv sedež", "icon": "refresh" },
-    { "value": "2", "unit": "leti", "label": "Garancija", "icon": "award" }
+    {
+      "value": "50–65",
+      "unit": "cm",
+      "label": "Nastavljiva višina",
+      "icon": "layers"
+    },
+    {
+      "value": "5",
+      "label": "Kraka zvezdasta podlaga",
+      "icon": "shield"
+    },
+    {
+      "value": "360°",
+      "label": "Vrtljiv sedež",
+      "icon": "refresh"
+    },
+    {
+      "value": "2",
+      "unit": "leti",
+      "label": "Garancija",
+      "icon": "award"
+    }
   ],
   "cta": {
     "final": {
@@ -40,14 +58,6 @@
       }
     ]
   },
-  "testimonials": [
-    {
-      "name": "Lakatos Réka",
-      "date": "2025. 09. 12.",
-      "text": "OnyxGold stol je popolnoma spremenil celoten vtis mojega salona. <mark>Moje stranke vedno komentirajo, kako eleganten je prostor za tretmaje</mark>, in meni je v njem bistveno bolj udobno delati ves dan.",
-      "rating": 5
-    }
-  ],
   "faq": [
     {
       "question": "Ali je treba OnyxGold stol sestaviti?",

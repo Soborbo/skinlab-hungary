@@ -67,16 +67,16 @@ const models: Record<string, ShowcaseModelCopy> = {
 export const hu: ShowcaseCopy = {
   seo: {
     name: 'Hidrodermabrázió és multifunkcionális gépek',
-    nameShort: 'Hydrafacial gépek',
+    nameShort: 'Hidrodermabráziós gépek',
     description: 'Hidrodermabráziós és kombinált kozmetikai kezelőgépek.',
   },
   hero: {
-    titleLines: ['Hydrafacial gép, amitől', 'ragyog a vendég bőre.'],
+    titleLines: ['Hidrodermabráziós gép, amitől', 'ragyog a vendég bőre.'],
     lead: 'Mélytisztítás, hidratálás és bőrfiatalítás egy készülékben, látványos eredménnyel már az első kezelés után. Segítünk kiválasztani a szalonodhoz illő gépet, betanítunk, és ha kell, megjavítjuk.',
     imageAlt: 'HydraScan PRO+ gépkezelői képzés a Skinlab bemutatótermében',
   },
   usp: [
-    { title: '2 év teljes körű garancia', sub: 'minden új gépre' },
+    { title: '2 év garancia', sub: 'minden új gépre' },
     { title: 'Egyéni gépkezelői képzés', sub: 'a bemutatótermünkben' },
     { title: 'Saját magyar szerviz', sub: 'gyors javítás Érden' },
     { title: '0% THM részletfizetés', sub: '50% előleg + havi részletek' },
@@ -94,7 +94,7 @@ export const hu: ShowcaseCopy = {
     help: compareHelp,
   },
   whyBuy: {
-    title: 'Miért éri meg hydrafacial gépet venni?',
+    title: 'Miért éri meg hidrodermabráziós gépet venni?',
     lead: 'Amit a vásárlás előtt érdemes végiggondolni.',
     imageAlt: 'Hidrodermabráziós arckezelés egy Skinlab készülékkel a szalonban',
     items: [
@@ -108,7 +108,7 @@ export const hu: ShowcaseCopy = {
       },
       {
         title: 'Jól árazható kezelés',
-        text: 'Hydrafacial kezelésért 15-30 000 Ft-ot is elkérhetnek a szalonok, így a gép gyorsan megtérülhet.',
+        text: 'Hidrodermabráziós arckezelésért a szalonok jellemzően 15-30 000 Ft-ot kérnek.',
       },
       {
         title: 'Bőranalízis a vendég előtt',
@@ -128,19 +128,19 @@ export const hu: ShowcaseCopy = {
   consult,
   faq: {
     title: 'Gyakori kérdések',
-    lead: 'A leggyakoribb kérdések a hydrafacial kezelésről. Ha nem találod a választ, kérdezz minket közvetlenül.',
+    lead: 'A leggyakoribb kérdések a hidrodermabráziós kezelésről. Ha nem találod a választ, kérdezz minket közvetlenül.',
     items: [
       {
-        question: 'Mi a különbség a hagyományos arctisztítás és a hydrafacial között?',
-        answer: 'A hydrafacial vákuumos technológiával dolgozik, ami a mélytisztítás mellett szérum-infúziót is biztosít. Fájdalommentes, nincs kipirulás, a vendég azonnal mehet tovább. A hagyományos tisztítás után sokszor napokig piros az arc.',
+        question: 'Mi a különbség a hagyományos arctisztítás és a hidrodermabrázió között?',
+        answer: 'A hidrodermabrázió vákuumos technológiával dolgozik, ami a mélytisztítás mellett szérum-infúziót is biztosít. Kíméletes eljárás, jellemzően nem jár kipirulással, így a vendég a kezelés után folytathatja a napját.',
       },
       {
-        question: 'Milyen gyakran lehet hydrafacial kezelést végezni?',
+        question: 'Milyen gyakran lehet hidrodermabráziós kezelést végezni?',
         answer: 'Általában 4-6 hetente ajánlott a fenntartó kezelés. Kúraszerűen hetente is végezhető a bőrállapot javítására. Nagyon kíméletes eljárás.',
       },
       {
         question: 'Minden bőrtípusra alkalmas?',
-        answer: 'Igen. A hydrafacial az egyik legkíméletesebb arckezelés, érzékeny bőrre, rozáceára is alkalmazható. Egyedül aktív gyulladásos aknénál nem javasolt.',
+        answer: 'A hidrodermabrázió kíméletes arckezelés, a legtöbb bőrtípuson, érzékeny bőrön is alkalmazható. Aktív gyulladás esetén nem javasolt.',
       },
     ],
   },

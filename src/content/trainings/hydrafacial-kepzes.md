@@ -1,7 +1,7 @@
 ---
-name: "Hydro-Facial / AquaPeeling képzés"
-description: "Professzionális Hydro-Facial / AquaPeeling képzés – bőrdiagnosztika, hatóanyag-ismeret és kezelési protokollok, amelyekkel látványos, fájdalommentes arckezeléseket nyújtasz."
-shortDescription: "A Hydro-Facial / AquaPeeling kezelés mélyén nem a gép, hanem a tudás dönt: bőrdiagnosztika, hatóanyag-ismeret és protokollok, amelyekkel látványos, vendégkedvenc arckezeléseket nyújtasz – elméleti és gyakorlati, modelles oktatással."
+name: "Hidrodermabrázió (aqua peeling) képzés"
+description: "Professzionális hidrodermabrázió (aqua peeling) képzés – bőrdiagnosztika, hatóanyag-ismeret és kezelési protokollok, amelyekkel látványos, kíméletes arckezeléseket nyújtasz."
+shortDescription: "A hidrodermabráziós (aqua peeling) kezelés mélyén nem a gép, hanem a tudás dönt: bőrdiagnosztika, hatóanyag-ismeret és protokollok, amelyekkel látványos, vendégkedvenc arckezeléseket nyújtasz – elméleti és gyakorlati, modelles oktatással."
 price: 79990
 priceFormatted: "79 990 Ft"
 duration: "Kb. 3 óra"
@@ -9,7 +9,7 @@ maxParticipants: 4
 certificate: "FAR-jegyzett, B-számos tanúsítvány"
 topics:
   - "Jogszabályi háttér és higiéniai előírások"
-  - "A Hydro-Facial / vákuumos technológia működése"
+  - "A hidrodermabrázió és a vákuumos technológia működése"
   - "Bőrtípusok és bőrproblémák felismerése"
   - "Hatóanyag-ismeret (hialuronsav, niacinamid, antioxidánsok)"
   - "Indikációk és kontraindikációk"
@@ -24,7 +24,7 @@ image: "@assets/hydrofacial-aquapeeling-kepzes.png"
 featured: true
 ---
 
-A Hydro-Facial (AquaPeeling) kezelés napjaink egyik legnépszerűbb, fájdalommentes bőrmegújító eljárása. A kezelés egyszerre tisztítja, hidratálja és revitalizálja a bőrt, ezért széles vendégkör számára kínálható egész évben.
+A hidrodermabráziós (aqua peeling) kezelés napjaink egyik népszerű, kíméletes bőrmegújító eljárása. A kezelés egyszerre tisztítja, hidratálja és revitalizálja a bőrt, ezért széles vendégkör számára kínálható egész évben.
 
 Képzésünk célja, hogy ne csupán a készülék kezelését sajátítsd el, hanem megértsd a bőr működését, a hatóanyagok szerepét és azokat a protokollokat, amelyekkel látványos eredményeket érhetsz el.
 
@@ -48,7 +48,7 @@ Hiszünk abban, hogy a sikeres kezelés nem a készüléken múlik, hanem a megf
 
 ### 2. Elméleti oktatás
 
-#### A Hydro-Facial technológia működése
+#### A hidrodermabrázió működése
 
 - A vákuumos technológia működési elve
 - Bőrtisztítás és folyadékos hámlasztás
@@ -117,9 +117,9 @@ A képzés során részletes útmutatót adunk át a kezelés utáni bőrápolá
 
 Az ajánlott professzionális termékek és hatóanyagok nálunk egy helyen beszerezhetők.
 
-## Miért szeretik a vendégek a Hydro-Facial kezelést?
+## Miért szeretik a vendégek a hidrodermabráziós kezelést?
 
-A Hydro-Facial az egyik legnépszerűbb arckezelés, mert már az első alkalom után látványos eredményt nyújthat:
+A hidrodermabrázió népszerű arckezelés, mert már az első alkalom után látványos eredményt nyújthat:
 
 - Frissebb, üdébb arcbőr
 - Intenzív hidratálás
@@ -128,11 +128,11 @@ A Hydro-Facial az egyik legnépszerűbb arckezelés, mert már az első alkalom 
 - Egészségesebb ragyogás
 - Smink nélküli, természetes megjelenés
 
-A megfelelő technika, a jól megválasztott hatóanyagok és a személyre szabott protokollok segítségével a Hydro-Facial kezelés rendkívül látványos és vendégkedvenc szolgáltatássá válhat.
+A megfelelő technika, a jól megválasztott hatóanyagok és a személyre szabott protokollok segítségével a hidrodermabráziós kezelés rendkívül látványos és vendégkedvenc szolgáltatássá válhat.
 
 ## Használod a „hydra" gépedet, mégsem elégedettek a vendégek az eredményekkel?
 
-Sokan úgy gondolják, hogy egy Hydro-Facial vagy AquaPeeling kezelés sikerét kizárólag a készülék minősége, a vákuum ereje vagy a szívóenergia határozza meg. A valóság azonban az, hogy a látványos eredmények mögött elsősorban a szakember tudása áll.
+Sokan úgy gondolják, hogy egy hidrodermabráziós vagy aqua peeling kezelés sikerét kizárólag a készülék minősége, a vákuum ereje vagy a szívóenergia határozza meg. A valóság azonban az, hogy a látványos eredmények mögött elsősorban a szakember tudása áll.
 
 A megfelelő nyomás és szívóerő természetesen fontos, de önmagában nem elegendő. A valódi különbséget az alábbiak jelentik:
 
@@ -144,7 +144,7 @@ A megfelelő nyomás és szívóerő természetesen fontos, de önmagában nem e
 - Az alkalmazott kezelési protokoll
 - Az otthoni ápolási javaslatok
 
-Egy professzionális Hydro-Facial kezelés nem abból áll, hogy „végigmegyünk a bőrön" a kezelőfejjel. A sikeres kezelések mögött tudatos protokollok, diagnosztika és gyakorlati tapasztalat áll. Képzésünkön megmutatjuk azokat a technikákat és szakmai fogásokat, amelyekkel valóban látványos eredményeket érhetsz el, és amelyek miatt a vendégeid visszatérnek.
+Egy professzionális hidrodermabráziós kezelés nem abból áll, hogy „végigmegyünk a bőrön" a kezelőfejjel. A sikeres kezelések mögött tudatos protokollok, diagnosztika és gyakorlati tapasztalat áll. Képzésünkön megmutatjuk azokat a technikákat és szakmai fogásokat, amelyekkel valóban látványos eredményeket érhetsz el, és amelyek miatt a vendégeid visszatérnek.
 
 ## Helyszín
 
