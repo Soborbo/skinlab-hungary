@@ -3,7 +3,7 @@
 ## Meglévő content JSON minták
 
 Használd ezeket mintának új termékoldal készítésekor:
-- `src/content/product-content/hu/hydrascan-pro.json` — legteljesebb (hydrafacial, functionCards, training, AI témájú)
+- `src/content/product-content/hu/hydrascan-pro.json` — legteljesebb (hidrodermabrazio, functionCards, training, AI témájú)
 - `src/content/product-content/hu/nyxqueen_4wave_diodalezer.json` — diódalézer (variánsok, hullámhosszak, PRO konfig)
 - `src/content/product-content/hu/pixelcarbonlezer.json` — ND:YAG (functionCards, carbon peeling, díjnyertes)
 

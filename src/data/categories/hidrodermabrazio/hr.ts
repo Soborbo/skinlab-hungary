@@ -1,5 +1,5 @@
 /**
- * Stranica kategorije hydrafacial - hrvatski tekst (prijevod ./hu.ts).
+ * Stranica kategorije hidrodermabrazio - hrvatski tekst (prijevod ./hu.ts).
  * Cijene, specifikacije i slike dolaze iz JSON-a proizvoda.
  */
 import type { ShowcaseModelCopy } from '@/lib/category-showcase';
