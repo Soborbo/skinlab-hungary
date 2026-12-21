@@ -13,9 +13,9 @@ import { hr } from './hr';
 import { sl } from './sl';
 import { sr } from './sr';
 
-export const hydrafacial: ShowcaseCategory = {
+export const hidrodermabrazio: ShowcaseCategory = {
   base: {
-    slug: 'hydrafacial',
+    slug: 'hidrodermabrazio',
     hero: {
       image: '@assets/hydrafacial-kezeles.jpg',
       // Asztalon is a négyzetes változat: a split hero kép-oszlopa álló vagy

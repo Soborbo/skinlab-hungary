@@ -151,7 +151,7 @@ export const CATEGORY_COLORS = {
     gradient: 'from-[#c9a9b8] to-[#b48fa1]',
     gradientHero: 'from-[#f3e8ee] via-[#f9f1f5] to-white',
   },
-  hydrafacial: {
+  hidrodermabrazio: {
     accent: '#a9c9c4',       // sage mint
     accentLight: '#e8f3f1',   // mint mist
     accentDark: '#6a9490',    // deep sage
@@ -249,16 +249,16 @@ export const CATEGORIES = [
     color: 'nd-yag-lezerek' as keyof typeof CATEGORY_COLORS,
   },
   {
-    id: 'hydrafacial',
+    id: 'hidrodermabrazio',
     name: 'Hidrodermabrázió és multifunkcionális gépek',
     nameShort: 'Hidrodermabrázió',
-    slug: 'hydrafacial',
+    slug: 'hidrodermabrazio',
     description: 'Hidrodermabráziós és kombinált kozmetikai kezelőgépek.',
     icon: 'droplet',
     image: '/images/opt/products/hydrascan-pro-2026-1-480w.webp',
     featured: true,
     productCount: 3,
-    color: 'hydrafacial' as keyof typeof CATEGORY_COLORS,
+    color: 'hidrodermabrazio' as keyof typeof CATEGORY_COLORS,
   },
   {
     id: 'hidegplazma',
@@ -381,7 +381,7 @@ export const CATEGORIES = [
 // (homepage) / CATEGORIES[].image (consultation wizard).
 export const CATEGORY_CARD_IMAGE: Record<string, string> = {
   diodalezerek: '/images/opt/products/helios-1600w-diodalezer-1-828w.avif',
-  hydrafacial: '/images/opt/products/hydrascan-pro-plus-1-800w.avif',
+  hidrodermabrazio: '/images/opt/products/hydrascan-pro-plus-1-800w.avif',
   // hidegplazma: nincs override. Az AURA archiválása (draft) óta a fallback adja a
   // helyes képet: THE FROST fehér hátterű packshotja. (Megjegyzés: a két termék
   // UGYANAZT a FROSTCOLD.webp fájlt használta, és a manifest az ábécében előbb
@@ -428,7 +428,7 @@ export const MEGA_MENU: {
     {
       titleKey: 'megaMenu.treatments',
       items: [
-        { labelKey: 'categories.hydrafacial', href: '/hydrafacial', count: 3, descriptionKey: 'megaMenu.hydrafacialDesc' },
+        { labelKey: 'categories.hidrodermabrazio', href: '/hidrodermabrazio', count: 3, descriptionKey: 'megaMenu.hidrodermabrazioDesc' },
         { labelKey: 'categories.arckezelo-rendszerek', href: '/arckezelo-rendszerek', count: 1, descriptionKey: 'megaMenu.smartFacialDesc' },
         { labelKey: 'categories.hidegplazma', href: '/hidegplazma', count: 1, descriptionKey: 'megaMenu.hidegplazmaDesc' },
         { labelKey: 'categories.bordiagnosztika', href: '/bordiagnosztika', count: 1, descriptionKey: 'megaMenu.bordiagnosztikaDesc' },
@@ -462,7 +462,7 @@ export const MEGA_MENU: {
 // each category; these slugs override that because their first product's main
 // image is a lifestyle/non-white shot, and the menu must use white-bg images only.
 export const CATEGORY_MENU_IMAGE: Record<string, string> = {
-  hydrafacial: '@assets/products/hydrascan-pro-plus-webshop-1.png',
+  hidrodermabrazio: '@assets/products/hydrascan-pro-plus-webshop-1.png',
   testkezeles: '@assets/products/freeze-me-slim-3.png',
   kellekek: '@assets/products/ocheart.webp',
   kezeloanyagok: '@assets/products/monduniq-botopax-peptid-koktel-1.webp',

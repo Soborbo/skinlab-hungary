@@ -1,5 +1,5 @@
 /**
- * Pagina categoriei hydrafacial - text în română (traducerea ./hu.ts).
+ * Pagina categoriei hidrodermabrazio - text în română (traducerea ./hu.ts).
  * Prețurile, specificațiile și imaginile vin din JSON-urile produselor.
  */
 import type { ShowcaseModelCopy } from '@/lib/category-showcase';

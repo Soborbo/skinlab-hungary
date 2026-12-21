@@ -6,7 +6,7 @@ Teljes, production-ready termékoldal készítése a hydrascan-pro referencia-st
 
 Kérd be (ha nem adta meg):
 1. **Termék slug** — fájlnév és URL (pl. `novalight-4wave`)
-2. **Kategória slug** — `diodalezerek` | `sminktetovalas` | `nd-yag-lezerek` | `hydrafacial` | `anti-aging` | `szalonberendezes`
+2. **Kategória slug** — `diodalezerek` | `sminktetovalas` | `nd-yag-lezerek` | `hidrodermabrazio` | `anti-aging` | `szalonberendezes`
 3. **Termék neve**
 4. **Rövid leírás** (1-2 mondat)
 5. **Ár** (HUF szám, vagy `null`)

@@ -22,7 +22,7 @@
 import type { ShowcaseCategory } from '@/lib/types/category-showcase';
 import { antiAging } from './anti-aging';
 import { diodalezerek } from './diodalezerek';
-import { hydrafacial } from './hydrafacial';
+import { hidrodermabrazio } from './hidrodermabrazio';
 import { kellekek } from './kellekek';
 import { kezeloanyagok } from './kezeloanyagok';
 import { mezoterapia } from './mezoterapia';
@@ -33,7 +33,7 @@ import { testkezeles } from './testkezeles';
 export const SHOWCASE_CATEGORIES: Record<string, ShowcaseCategory> = {
   'anti-aging': antiAging,
   diodalezerek,
-  hydrafacial,
+  hidrodermabrazio,
   kellekek,
   kezeloanyagok,
   mezoterapia,

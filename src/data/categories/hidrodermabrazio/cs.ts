@@ -1,5 +1,5 @@
 /**
- * Stránka kategorie hydrafacial - český text (překlad ./hu.ts).
+ * Stránka kategorie hidrodermabrazio - český text (překlad ./hu.ts).
  * Ceny, specifikace a obrázky jsou z produktových JSON.
  */
 import type { ShowcaseModelCopy } from '@/lib/category-showcase';

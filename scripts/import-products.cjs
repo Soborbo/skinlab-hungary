@@ -23,7 +23,7 @@ const CATEGORY_MAP = {
   'Q-kapcsolt ND:YAG lézerkészülékek': 'nd-yag-lezerek',
   'Q-kapcsolt ND:YAG lézerkészülékek/Kiegészítő eszközök lézerkészülékekhez': 'kellekek',
   'Picosekundumos lézerkészülékek': 'pico-lezerek',
-  'Hidrodermabrázió, multifunkcionális kozmetikai kezelőgépek': 'hydrafacial',
+  'Hidrodermabrázió, multifunkcionális kozmetikai kezelőgépek': 'hidrodermabrazio',
   'Hidrodermabrázió, multifunkcionális kozmetikai kezelőgépek/Hydrofacial oldatok és kozmetikai kezelőanyagok': 'kellekek',
   'Anti-aging és bőrmegújító készülékek': 'anti-aging',
   'MAST sminktetováló eszközök': 'sminktetovalas',
@@ -31,7 +31,7 @@ const CATEGORY_MAP = {
   'MAST sminktetováló eszközök/Sminktetováló tűmodulok': 'kellekek',
   'Tetoválógépek': 'tetovalogepek',
   'Mesterséges intelligencia bőranalízis (AI)': 'anti-aging',
-  'Egyéb kozmetikai készülékek': 'hydrafacial', // OxyGenX
+  'Egyéb kozmetikai készülékek': 'hidrodermabrazio', // OxyGenX
   'Kezelés és utóápolás ': 'kellekek',
   'Szalonberendezés/Kozmetikai ágyak': 'szalonberendezes',
   'Szalonberendezés/Eszközkocsi': 'szalonberendezes',

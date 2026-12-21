@@ -5,7 +5,7 @@ import { buildProductData } from '../../lib/product-data';
 
 export async function getStaticPaths() {
   const products = await getCollection('products', ({ data }) => {
-    return data.categorySlug === 'hydrafacial' && !data.draft;
+    return data.categorySlug === 'hidrodermabrazio' && !data.draft;
   });
 
   return products.map((product) => ({

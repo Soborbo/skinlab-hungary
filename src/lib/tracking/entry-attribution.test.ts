@@ -143,8 +143,8 @@ describe('a belépési oldal túléli az űrlap-oldalra kattintást', () => {
     const konzultacio = await journey('/mezoterapia/', '', ['/konzultacio/']);
     expect(konzultacio.landing_url).toBe(`${ORIGIN}/mezoterapia/`);
 
-    const megrendeles = await journey('/hydrafacial/', '', ['/kosar/', '/megrendeles/']);
-    expect(megrendeles.landing_url).toBe(`${ORIGIN}/hydrafacial/`);
+    const megrendeles = await journey('/hidrodermabrazio/', '', ['/kosar/', '/megrendeles/']);
+    expect(megrendeles.landing_url).toBe(`${ORIGIN}/hidrodermabrazio/`);
   });
 
   it('nyelvi prefix mögötti űrlap-oldalra is (a [locale] route-ok ugyanezek a slugok)', async () => {

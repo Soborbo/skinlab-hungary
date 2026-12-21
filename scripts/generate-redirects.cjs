@@ -125,8 +125,7 @@ const categoryRedirects = `
 /dioda-lezer /diodalezerek 301
 /dioda-lezerek /diodalezerek 301
 /diodalezeres-szortelenito /diodalezerek 301
-/hydro-facial /hydrafacial 301
-/hidrodermabrazio /hydrafacial 301
+/hydro-facial /hidrodermabrazio 301
 /nd-yag /nd-yag-lezerek 301
 /ndyag /nd-yag-lezerek 301
 /pico /pico-lezerek 301
