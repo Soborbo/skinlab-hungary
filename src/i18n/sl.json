@@ -80,7 +80,7 @@
     "warranty": "2-letna garancija",
     "warrantyDesc": "Za kozmetične naprave (naprave za tetoviranje in PMU: 1 leto)",
     "shipping": "Zanesljiva dostava",
-    "shippingDesc": "Izdelki na zalogi takoj, naprave v 15–20 delovnih dneh",
+    "shippingDesc": "Izdelki na zalogi takoj, naprave v 15–25 delovnih dneh",
     "training": "FAR certifikat",
     "trainingDesc": "Uradno usposabljanje operaterjev",
     "service": "Lasten servis",
@@ -196,7 +196,7 @@
     "ownerTag": "Predaja in usposabljanje",
     "ownerTagNamed": "Predaja in usposabljanje – {ownerName}",
     "uspInStockSub": "Dostava ali prevzem v Érdu",
-    "uspPreorderTitle": "15–20 delovnih dni",
+    "uspPreorderTitle": "15–25 delovnih dni",
     "uspPreorderSub": "Predvidljiva dostava",
     "uspBackorderSub": "Prihod po dogovoru",
     "uspWarranty": "Garancija {years} leti",
@@ -363,7 +363,7 @@
     "vatId": "ID za DDV",
     "howToReach": "Kako do nas",
     "howToReachDesc": "Bajcsy-Zsilinszky út 156., Érd (Parkváros) – nekaj minut vožnje od izvoza Érd z avtoceste M7.",
-    "openingHoursDetails": "Ponedeljek–Petek: po predhodnem dogovoru",
+    "openingHoursDetails": "Ponedeljek–Sobota: po predhodnem dogovoru",
     "openingHoursNote": "Prosimo, dogovorite se za termin po telefonu ali e-pošti!",
     "heroAlt": "Razstavni salon Skinlab v Érdu: sejna miza in stena iz vrtnic s svetlečim logotipom",
     "founderAltSzimonetta": "Szimonetta Gaszler, soustanoviteljica Skinlab",
@@ -793,7 +793,7 @@
       "ownWorkshop": "Lastna servisna delavnica",
       "ownWorkshopDesc": "Popravila na Madžarskem – ni treba čakati mesecev na tuji servis.",
       "fastRepair": "Hitro popravilo",
-      "fastRepairDesc": "Večino težav rešimo v 3-5 delovnih dneh."
+      "fastRepairDesc": "Večino težav rešimo v 3–7 delovnih dneh."
     },
     "steps": {
       "title": "Kako deluje servis?",
@@ -852,12 +852,21 @@
     "subtitle": "Vse, kar morate vedeti o Skinlab napravah, izobraževanjih, garanciji in dostavi.",
     "ctaTitle": "Niste našli odgovora?",
     "ctaSubtitle": "Naša ekipa z veseljem pomaga pri kakršnem koli vprašanju. Pokličite nas ali pošljite sporočilo.",
+    "searchLabel": "Išči med vprašanji",
+    "searchPlaceholder": "Npr. dostava, garancija",
+    "noResults": "Za to iskanje ni zadetkov. Poskusi z drugo besedo ali nam piši.",
+    "jumpLabel": "Skoči na kategorijo",
+    "clearSearch": "Počisti iskanje",
+    "resultCount": "Zadetki: {count}",
     "category": {
       "orderShipping": "Naročilo in dostava",
       "warrantyService": "Garancija in servis",
       "training": "Izobraževanja in tečaji",
       "products": "Izdelki in tehnologija",
-      "general": "Splošno"
+      "general": "Splošno",
+      "payment": "Plačilo in financiranje",
+      "showroom": "Razstavni salon",
+      "safety": "Varnost in dokumentacija"
     },
     "orderShipping": {
       "q1": "Koliko časa traja dostava naročene naprave?",
@@ -1127,7 +1136,7 @@
     "professionalTitle": "Dostava profesionalnih naprav",
     "professionalDesc": "Večino naših naprav izdelujemo po naročilu v profesionalni kakovosti, zato se dostavni roki razlikujejo od običajnih skladiščnih izdelkov. Po potrditvi naročila spremljamo celoten proces izdelave, nadzora kakovosti in dostave ter vas obveščamo z jasno določenimi roki.",
     "deliveryTime": "Rok dostave",
-    "deliveryTimeValue": "15-20 delovnih dni od potrditve naročila",
+    "deliveryTimeValue": "15-25 delovnih dni od potrditve naročila",
     "customConfig": "Posebna konfiguracija in pomembno opozorilo",
     "customConfigNote": "Pri napravah s posebno barvo, konfiguracijo ali v obdobju najvišjega povpraševanja se lahko dostavni rok tudi podvoji. Navedeni rok je okviren: zaradi mednarodnih logističnih dejavnikov lahko pride do zamud, za katere ne prevzemamo odgovornosti. Pričakovani rok vedno pisno zabeležimo v pogodbi.",
     "dhlPartnerTitle": "Dostavljamo prek uradnega logističnega partnerja",

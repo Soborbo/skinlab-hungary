@@ -80,7 +80,7 @@
     "warranty": "2 év garancia",
     "warrantyDesc": "Kozmetikai gépekre (tetováló- és sminktetováló gépekre 1 év)",
     "shipping": "Országos szállítás",
-    "shippingDesc": "Raktári tételek készletről, gépek 15–20 munkanap",
+    "shippingDesc": "Raktári tételek készletről, gépek 15–25 munkanap",
     "training": "FAR tanúsítvány",
     "trainingDesc": "Hivatalos gépkezelői képzés",
     "service": "Saját szerviz",
@@ -196,7 +196,7 @@
     "ownerTag": "Átadás és betanítás",
     "ownerTagNamed": "Átadás és betanítás – {ownerName}",
     "uspInStockSub": "Szállítás vagy érdi átvétel",
-    "uspPreorderTitle": "15–20 munkanap",
+    "uspPreorderTitle": "15–25 munkanap",
     "uspPreorderSub": "Kiszámítható szállítás",
     "uspBackorderSub": "Érkezés egyeztetés szerint",
     "uspWarranty": "{years} év garancia",
@@ -363,7 +363,7 @@
     "vatId": "EU adószám",
     "howToReach": "Megközelítés",
     "howToReachDesc": "Bajcsy-Zsilinszky út 156., Érd (Parkváros) – az M7-es autópálya érdi lehajtójától néhány perc autóval.",
-    "openingHoursDetails": "Hétfő–Péntek: előre egyeztetett időpontban",
+    "openingHoursDetails": "Hétfő–Szombat: előre egyeztetett időpontban",
     "openingHoursNote": "Kérlek, egyeztess időpontot telefonon vagy e-mailben!",
     "heroAlt": "A Skinlab érdi bemutatóterme: tárgyalóasztal, rózsafal a világító logóval",
     "founderAltSzimonetta": "Gaszler Szimonetta, Skinlab társalapító",
@@ -793,7 +793,7 @@
       "ownWorkshop": "Saját szervizműhely",
       "ownWorkshopDesc": "Magyarországi javítás, nem kell hónapokat várni külföldi szervizre.",
       "fastRepair": "Gyors javítás",
-      "fastRepairDesc": "A legtöbb hibát 3-5 munkanapon belül kijavítjuk."
+      "fastRepairDesc": "A kisebb hibákat 3–7 munkanapon belül kijavítjuk."
     },
     "steps": {
       "title": "Hogyan működik a szerviz?",
@@ -869,7 +869,7 @@
     "professionalTitle": "Professzionális készülékek szállítása",
     "professionalDesc": "Gépeink nagy része egyedi rendelésre, professzionális minőségben készül, ezért a szállítási idő eltér a raktárkészletről forgalmazott termékekétől. A megrendelés visszaigazolása után a gyártás, minőségellenőrzés és szállítás teljes folyamatát nyomon követjük és átlátható határidőkkel kommunikáljuk.",
     "deliveryTime": "Szállítási idő",
-    "deliveryTimeValue": "15-20 munkanap a rendelés visszaigazolásától",
+    "deliveryTimeValue": "15–25 munkanap a rendelés visszaigazolásától",
     "customConfig": "Egyedi konfiguráció és fontos tudnivaló",
     "customConfigNote": "Egyedi színű, konfigurációjú vagy szezonálisan kiugró keresletű gépeknél a szállítási idő akár meg is duplázódhat. A megadott időtartam tájékoztató jellegű: nemzetközi logisztikai tényezők miatt csúszás előfordulhat, amiért felelősséget nem vállalunk. A várható határidőt minden esetben írásban rögzítjük a szerződésben.",
     "dhlPartnerTitle": "Hivatalos logisztikai partnerünkkel szállítunk",
@@ -940,22 +940,31 @@
     "subtitle": "Minden, amit a Skinlab gépeiről, képzéseinkről, garanciáról és szállításról tudni érdemes.",
     "ctaTitle": "Nem találtad a választ?",
     "ctaSubtitle": "Munkatársaink örömmel segítenek minden egyéni kérdésben. Keress minket telefonon vagy üzenetben.",
+    "searchLabel": "Keresés a kérdések között",
+    "searchPlaceholder": "Pl. szállítás, garancia, képzés",
+    "noResults": "Erre a keresésre nincs találat. Próbáld más szóval, vagy írj nekünk.",
+    "jumpLabel": "Ugrás kategóriára",
+    "clearSearch": "Keresés törlése",
+    "resultCount": "{count} találat",
     "category": {
       "orderShipping": "Rendelés és szállítás",
       "warrantyService": "Garancia és szerviz",
       "training": "Oktatások és képzések",
       "products": "Termékek és technológia",
-      "general": "Általános"
+      "general": "Általános",
+      "payment": "Fizetés és finanszírozás",
+      "showroom": "Bemutatóterem",
+      "safety": "Biztonság és dokumentáció"
     },
     "orderShipping": {
       "q1": "Mennyi idő alatt érkezik meg a megrendelt gép?",
-      "a1": "A professzionális kozmetikai és esztétikai gépek rendelésre érkeznek, ezért a szállítási idő általában 15–25 munkanap. Egyedi szín vagy konfiguráció esetén ez akár meg is duplázódhat. A raktáron tartott kellékek és tartozékok 1–4 munkanap alatt szállíthatók.",
+      "a1": "A gépek rendelésre érkeznek, ezért a szállítási idő általában 15–25 munkanap a megrendelés visszaigazolásától. Egyedi szín vagy konfiguráció esetén ez akár meg is duplázódhat. A gyártás az előleg beérkezésével indul, a várható határidőt a visszaigazoláskor írásban rögzítjük.\n\nA határidő tájékoztató jellegű: nemzetközi logisztikai okból előfordulhat csúszás, ezért ha fix időpontra kell a gép, érdemes tartalékkal rendelned. A raktáron tartott kellékek és tartozékok 1–4 munkanap alatt szállíthatók.",
       "q2": "Hogyan érkezik a gép az országba?",
-      "a2": "Minden gép a DHL hivatalos, szerződött partnere által, teljes körű vámkezeléssel, hiteles dokumentációval és nyomon követhető módon lép be Magyarországra. Nem dolgozunk kétes DDP megoldásokkal – a folyamat jogszerű, átlátható és biztonságos.",
+      "a2": "Minden gép szerződött nemzetközi logisztikai partnerünkkel, DDP feltételekkel érkezik Magyarországra: a vámkezelést és az importügyintézést mi intézzük, a saját költségünkön, neked nem kell vele foglalkoznod. A szállítás végig nyomon követhető, a géphez hiteles származási dokumentáció és számla tartozik. Szürkeimport megoldásokkal nem dolgozunk.",
       "q3": "Milyen fizetési módok közül választhatok?",
-      "a3": "Egyedi rendelésű gépeknél a teljes vételár 50%-át előlegként kell megfizetni rendeléskor, a fennmaradó 50%-ot pedig a gép megérkezésekor, átadás előtt. Akciós termékeknél a teljes összeg előre fizetendő. Elfogadott módok: SimplePay bankkártyás fizetés, előre utalás, illetve a showroomban készpénzes vagy POS terminálos fizetés.",
+      "a3": "Online rendelésnél SimplePay bankkártyás fizetés (VISA, Mastercard, Maestro) vagy előre utalás közül választhatsz. A bemutatóteremben, előre egyeztetett időpontban készpénzzel vagy POS terminálon is fizethetsz. PayPallal nem lehet fizetni.\n\nEgyedi rendelésű gépeknél a vételár 50%-a előleg rendeléskor, a fennmaradó 50% a gép megérkezésekor, átadás előtt esedékes. Akciós termékeknél a teljes összeg előre fizetendő.",
       "q4": "Hol vehetem át a gépet?",
-      "a4": "A gépek átvétele történhet személyesen a showroomunkban ({showroom}), ahol a beüzemelést, az oktatást és a dokumentációt is részletesen átbeszéljük – ez díjmentes, előzetes időpontegyeztetéssel. Amennyiben a személyes átvétel nem megoldható, saját szerződött futárszolgálatunk vállalja a kiszállítást egyedi árazás alapján."
+      "a4": "A gépek átvétele történhet személyesen a showroomunkban ({showroom}), ahol a beüzemelést, az oktatást és a dokumentációt is részletesen átbeszéljük – ez díjmentes, előzetes időpontegyeztetéssel. Amennyiben a személyes átvétel nem megoldható, saját szerződött futárszolgálatunk vállalja a kiszállítást egyedi árazás alapján. Emeletre szállítás és beüzemelés előzetes egyeztetéssel, külön díjért kérhető."
     },
     "warrantyService": {
       "q1": "Milyen garancia jár a gépekre?",
@@ -965,7 +974,7 @@
       "q3": "Kapok cseregépet a javítás idejére?",
       "a3": "Ha az előzetes bevizsgálás alapján a javítás várhatóan 10 munkanapnál tovább tart, a javítás idejére cseregépet biztosítunk a cseregép-állomány függvényében – garanciális ügynél díjmentesen, egyéb esetben kedvezményes feltételekkel. A cseregép nem feltétlenül azonos típusú, de a kezelések folytatására alkalmas, így a vállalkozásod működése a szerviz alatt is biztosított.",
       "q4": "Mit tegyek, ha a gép hibát jelez vagy nem kapcsol be?",
-      "a4": "Első lépésként kapcsold ki a gépet, áramtalanítsd, hagyd lehűlni, majd indítsd újra. Ha a hiba továbbra is fennáll, keress minket a {phone} telefonszámon vagy a {email} címen – a távdiagnosztika sok esetben megoldja a problémát."
+      "a4": "Első lépésként kapcsold ki a gépet, áramtalanítsd, hagyd lehűlni, majd indítsd újra. Ha a hiba megmarad, keress minket a {phone} telefonszámon vagy a {email} címen. Írd meg a gép típusát, a sorozatszámát és a hiba leírását, lehetőleg fotóval vagy rövid videóval: a távdiagnosztika sok esetben megoldja a problémát.\n\nA gépet ne szereld szét, és ne próbáld magad megjavítani, mert az a garancia elvesztésével jár."
     },
     "training": {
       "q1": "Hivatalos tanúsítványt kapok a képzés után?",
@@ -975,7 +984,7 @@
       "q3": "Mit tartalmaznak az oktatások?",
       "a3": "Képzéseink egészségügyi háttérre épülnek és bevált technológiákra támaszkodnak. Mélyreható elméleti és gyakorlati tudást adunk át: paraméter-beállítások, kezelési protokollok, hibafaktorok, jogi keretek és dokumentációs követelmények, valamint marketing és üzleti modul is a képzés része.",
       "q4": "Jár-e oktatás a vásárolt géphez?",
-      "a4": "Igen. A gépek átvételekor vagy külön egyeztetett időpontban elméleti oktatást, kezelési protokollokat, valamint részletes használati és karbantartási útmutatót biztosítunk – így magabiztosan, felkészülten kezdheted meg a munkát."
+      "a4": "Igen, a gépvásárláshoz ingyenes gépkezelői képzés jár, ez a gép árában van. A gép átvételekor vagy külön egyeztetett időpontban elméleti oktatást, kezelési protokollokat, valamint részletes használati és karbantartási útmutatót kapsz, így magabiztosan, felkészülten kezdheted meg a munkát. A képzés FAR-ban nyilvántartott tanúsítvánnyal zárul."
     },
     "products": {
       "q1": "Kell-e hatósági engedély a diódalézer használatához?",
@@ -991,9 +1000,9 @@
       "q1": "Ki a Skinlab Hungary?",
       "a1": "A Skinlab Beauty Equipment Kft. professzionális kozmetikai és orvosesztétikai gépek hivatalos forgalmazója Magyarországon. Hiteles dokumentációval, saját szervizháttérrel, kozmetikai gépekre 2 év, tetováló- és sminktetováló gépekre 1 év garanciával és FAR-jegyzett oktatásokkal támogatjuk partnereink szakmai fejlődését.",
       "q2": "Hogyan vehetem fel veletek a kapcsolatot?",
-      "a2": "Telefonon a {phone} számon, e-mailben a {email} címen érsz el bennünket. Ügyfélszolgálatunk hétfőtől péntekig 10:00–18:00, szombaton 10:00–14:00 között elérhető. Weboldalunkon keresztül is üzenhetsz az üzenetküldő űrlapon.",
+      "a2": "Telefonon a {phone} számon, e-mailben a {email} címen érsz el bennünket. Ügyfélszolgálatunk magyar nyelven, hétfőtől péntekig 10:00–18:00, szombaton 10:00–14:00 között érhető el. Weboldalunkon keresztül is üzenhetsz az üzenetküldő űrlapon.",
       "q3": "Megnézhetem a gépeket személyesen?",
-      "a3": "Természetesen – a showroom ({showroom}) előzetes időpontfoglalással díjmentesen látogatható. Ott élőben kipróbálhatod a készülékeket, szakértőinktől személyre szabott tanácsot kapsz, és akár a beüzemelést is megbeszélhetjük."
+      "a3": "Természetesen: a bemutatóterem ({showroom}) előzetes időpontfoglalással, díjmentesen látogatható, hétfőtől szombatig. Ott élőben kipróbálhatod a készülékeket, szakértőinktől személyre szabott tanácsot kapsz, és akár a beüzemelést is megbeszélhetjük."
     }
   },
   "breadcrumb": {

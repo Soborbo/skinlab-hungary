@@ -80,7 +80,7 @@
     "warranty": "Garanție 2 ani",
     "warrantyDesc": "Pentru aparatele cosmetice (aparate de tatuaj și PMU: 1 an)",
     "shipping": "Livrare de încredere",
-    "shippingDesc": "Produsele în stoc din stoc, aparatele în 15–20 de zile lucrătoare",
+    "shippingDesc": "Produsele în stoc din stoc, aparatele în 15–25 de zile lucrătoare",
     "training": "Certificat FAR",
     "trainingDesc": "Curs oficial de operator",
     "service": "Service propriu",
@@ -196,7 +196,7 @@
     "ownerTag": "Predare și instruire",
     "ownerTagNamed": "Predare și instruire – {ownerName}",
     "uspInStockSub": "Livrare sau ridicare din Érd",
-    "uspPreorderTitle": "15–20 zile lucrătoare",
+    "uspPreorderTitle": "15–25 zile lucrătoare",
     "uspPreorderSub": "Livrare previzibilă",
     "uspBackorderSub": "Sosire conform înțelegerii",
     "uspWarranty": "Garanție {years} ani",
@@ -363,7 +363,7 @@
     "vatId": "Cod TVA UE",
     "howToReach": "Cum ajungeți la noi",
     "howToReachDesc": "Bajcsy-Zsilinszky út 156., Érd (Parkváros) – la câteva minute cu mașina de la ieșirea Érd de pe autostrada M7.",
-    "openingHoursDetails": "Luni–Vineri: cu programare",
+    "openingHoursDetails": "Luni–Sâmbătă: cu programare",
     "openingHoursNote": "Vă rugăm să programați o vizită telefonic sau prin email!",
     "heroAlt": "Showroomul Skinlab din Érd: masă de discuții și perete de trandafiri cu logo luminos",
     "founderAltSzimonetta": "Szimonetta Gaszler, cofondatoare Skinlab",
@@ -793,7 +793,7 @@
       "ownWorkshop": "Atelier de service propriu",
       "ownWorkshopDesc": "Reparații în Ungaria – nu mai aștepți luni de zile pentru service străin.",
       "fastRepair": "Reparație rapidă",
-      "fastRepairDesc": "Majoritatea problemelor sunt rezolvate în 3-5 zile lucrătoare."
+      "fastRepairDesc": "Majoritatea problemelor sunt rezolvate în 3–7 zile lucrătoare."
     },
     "steps": {
       "title": "Cum funcționează service-ul?",
@@ -852,12 +852,21 @@
     "subtitle": "Tot ce trebuie să știi despre echipamentele Skinlab, cursuri, garanție și livrare.",
     "ctaTitle": "Nu ai găsit răspunsul?",
     "ctaSubtitle": "Echipa noastră este bucuroasă să te ajute cu orice întrebare specifică. Ne poți contacta prin telefon sau mesaj.",
+    "searchLabel": "Caută în întrebări",
+    "searchPlaceholder": "De ex. livrare, garanție",
+    "noResults": "Niciun rezultat pentru această căutare. Încearcă alt cuvânt sau scrie-ne.",
+    "jumpLabel": "Salt la categorie",
+    "clearSearch": "Șterge căutarea",
+    "resultCount": "Rezultate: {count}",
     "category": {
       "orderShipping": "Comandă și livrare",
       "warrantyService": "Garanție și service",
       "training": "Cursuri și formare",
       "products": "Produse și tehnologie",
-      "general": "Generale"
+      "general": "Generale",
+      "payment": "Plată și finanțare",
+      "showroom": "Showroom",
+      "safety": "Siguranță și documentație"
     },
     "orderShipping": {
       "q1": "Cât durează livrarea aparatului comandat?",
@@ -1127,7 +1136,7 @@
     "professionalTitle": "Livrarea echipamentelor profesionale",
     "professionalDesc": "Majoritatea aparatelor noastre se produc la comandă, în calitate profesională, de aceea termenele de livrare diferă de produsele standard din stoc. După confirmarea comenzii urmărim întregul proces de producție, control al calității și livrare și vă comunicăm termene clare.",
     "deliveryTime": "Timp de livrare",
-    "deliveryTimeValue": "15-20 zile lucrătoare de la confirmarea comenzii",
+    "deliveryTimeValue": "15-25 zile lucrătoare de la confirmarea comenzii",
     "customConfig": "Configurare personalizată și aviz important",
     "customConfigNote": "Pentru culori sau configurații speciale, precum și în perioade de cerere maximă, timpul de livrare se poate dubla. Termenul indicat este orientativ: din cauza factorilor logistici internaționali pot apărea întârzieri, pentru care nu ne asumăm răspunderea. Termenul estimat este întotdeauna consemnat în scris în contract.",
     "dhlPartnerTitle": "Livrăm prin partenerul nostru oficial de logistică",

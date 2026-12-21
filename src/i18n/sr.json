@@ -80,7 +80,7 @@
     "warranty": "2 godine garancije",
     "warrantyDesc": "Na kozmetičke uređaje (uređaji za tetoviranje i PMU: 1 godina)",
     "shipping": "Pouzdana isporuka",
-    "shippingDesc": "Artikli na stanju odmah, uređaji za 15–20 radnih dana",
+    "shippingDesc": "Artikli na stanju odmah, uređaji za 15–25 radnih dana",
     "training": "FAR sertifikat",
     "trainingDesc": "Zvanična obuka operatera",
     "service": "Sopstveni servis",
@@ -196,7 +196,7 @@
     "ownerTag": "Primopredaja i obuka",
     "ownerTagNamed": "Primopredaja i obuka – {ownerName}",
     "uspInStockSub": "Dostava ili preuzimanje u Érdu",
-    "uspPreorderTitle": "15–20 radnih dana",
+    "uspPreorderTitle": "15–25 radnih dana",
     "uspPreorderSub": "Predvidiva dostava",
     "uspBackorderSub": "Dolazak po dogovoru",
     "uspWarranty": "Garancija {years} godine",
@@ -363,7 +363,7 @@
     "vatId": "EU PDV ID",
     "howToReach": "Kako do nas",
     "howToReachDesc": "Bajcsy-Zsilinszky út 156., Érd (Parkváros) – nekoliko minuta vožnje od izlaza Érd sa autoputa M7.",
-    "openingHoursDetails": "Ponedeljak–Petak: uz prethodni dogovor",
+    "openingHoursDetails": "Ponedeljak–Subota: uz prethodni dogovor",
     "openingHoursNote": "Molimo dogovorite termin telefonom ili e-mailom!",
     "heroAlt": "Izložbeni salon Skinlab u Érdu: sto za sastanke i zid od ruža sa svetlećim logom",
     "founderAltSzimonetta": "Szimonetta Gaszler, suosnivačica Skinlaba",
@@ -793,7 +793,7 @@
       "ownWorkshop": "Sopstvena servisna radionica",
       "ownWorkshopDesc": "Popravke u Mađarskoj – ne morate čekati mesecima na inostrani servis.",
       "fastRepair": "Brza popravka",
-      "fastRepairDesc": "Većinu problema rešavamo u roku od 3-5 radnih dana."
+      "fastRepairDesc": "Većinu problema rešavamo u roku od 3–7 radnih dana."
     },
     "steps": {
       "title": "Kako funkcioniše servis?",
@@ -852,12 +852,21 @@
     "subtitle": "Sve što treba da znate o Skinlab uređajima, obukama, garanciji i isporuci.",
     "ctaTitle": "Niste pronašli odgovor?",
     "ctaSubtitle": "Naš tim će rado pomoći sa svakim konkretnim pitanjem. Pozovite nas ili pošaljite poruku.",
+    "searchLabel": "Pretraži pitanja",
+    "searchPlaceholder": "Npr. dostava, garancija",
+    "noResults": "Nema rezultata za ovu pretragu. Pokušaj sa drugom reči ili nam piši.",
+    "jumpLabel": "Skoči na kategoriju",
+    "clearSearch": "Obriši pretragu",
+    "resultCount": "Rezultata: {count}",
     "category": {
       "orderShipping": "Narudžba i isporuka",
       "warrantyService": "Garancija i servis",
       "training": "Obuke i kursevi",
       "products": "Proizvodi i tehnologija",
-      "general": "Opšte"
+      "general": "Opšte",
+      "payment": "Plaćanje i finansiranje",
+      "showroom": "Izložbeni salon",
+      "safety": "Bezbednost i dokumentacija"
     },
     "orderShipping": {
       "q1": "Koliko traje isporuka naručenog uređaja?",
@@ -1127,7 +1136,7 @@
     "intlTitle": "Isporuka i primopredaja",
     "intlNote": "Detalje vaše porudžbine uvek dogovaramo lično: naš kolega će vas kontaktirati kako bismo se dogovorili o isporuci ili ličnom preuzimanju i načinu plaćanja. Tako možemo da garantujemo bezbednu primopredaju i za uređaje visoke vrednosti i osetljive konstrukcije.",
     "deliveryTime": "Rok isporuke",
-    "deliveryTimeValue": "15-20 radnih dana od potvrde narudžbine",
+    "deliveryTimeValue": "15-25 radnih dana od potvrde narudžbine",
     "customConfig": "Posebna konfiguracija i važna napomena",
     "customConfigNote": "Za posebne boje, konfiguracije ili u periodima vršne tražnje rok isporuke može i udvostručiti. Navedeni rok je orijentacioni: zbog međunarodnih logističkih faktora može doći do kašnjenja, za koje ne preuzimamo odgovornost. Očekivani rok uvek se pisano unosi u ugovor.",
     "dhlPartnerTitle": "Isporučujemo preko zvaničnog logističkog partnera",
