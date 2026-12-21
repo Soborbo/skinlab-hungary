@@ -80,7 +80,7 @@
     "warranty": "2-Year Warranty",
     "warrantyDesc": "On cosmetic devices (tattoo and PMU machines: 1 year)",
     "shipping": "Reliable delivery",
-    "shippingDesc": "In-stock items ship right away, machines in 15–20 business days",
+    "shippingDesc": "In-stock items ship right away, machines in 15–25 business days",
     "training": "FAR Certificate",
     "trainingDesc": "Official operator training",
     "service": "In-house Service",
@@ -196,7 +196,7 @@
     "ownerTag": "Handover and training",
     "ownerTagNamed": "Handover and training – {ownerName}",
     "uspInStockSub": "Delivery or pickup in Érd",
-    "uspPreorderTitle": "15–20 working days",
+    "uspPreorderTitle": "15–25 working days",
     "uspPreorderSub": "Predictable delivery",
     "uspBackorderSub": "Arrival by arrangement",
     "uspWarranty": "{years}-year warranty",
@@ -363,7 +363,7 @@
     "vatId": "EU VAT ID",
     "howToReach": "How to Reach Us",
     "howToReachDesc": "Bajcsy-Zsilinszky út 156., Érd (Parkváros) – a few minutes by car from the Érd exit of the M7 motorway.",
-    "openingHoursDetails": "Monday–Friday: by appointment",
+    "openingHoursDetails": "Monday–Saturday: by appointment",
     "openingHoursNote": "Please schedule an appointment by phone or email!",
     "heroAlt": "The Skinlab showroom in Érd: meeting table and rose wall with the illuminated logo",
     "founderAltSzimonetta": "Szimonetta Gaszler, Skinlab co-founder",
@@ -793,7 +793,7 @@
       "ownWorkshop": "In-house Service Workshop",
       "ownWorkshopDesc": "Repairs in Hungary – no waiting months for foreign service.",
       "fastRepair": "Fast Repair",
-      "fastRepairDesc": "Most issues are resolved within 3-5 business days."
+      "fastRepairDesc": "Most issues are resolved within 3–7 business days."
     },
     "steps": {
       "title": "How does the service work?",
@@ -852,12 +852,21 @@
     "subtitle": "Everything you need to know about Skinlab equipment, training, warranty and shipping.",
     "ctaTitle": "Didn't find your answer?",
     "ctaSubtitle": "Our team is happy to help with any specific question. Reach us by phone or message.",
+    "searchLabel": "Search the questions",
+    "searchPlaceholder": "E.g. delivery, warranty",
+    "noResults": "No results for this search. Try another word or get in touch.",
+    "jumpLabel": "Jump to category",
+    "clearSearch": "Clear search",
+    "resultCount": "{count} results",
     "category": {
       "orderShipping": "Ordering and shipping",
       "warrantyService": "Warranty and service",
       "training": "Training and courses",
       "products": "Products and technology",
-      "general": "General"
+      "general": "General",
+      "payment": "Payment and financing",
+      "showroom": "Showroom",
+      "safety": "Safety and documentation"
     },
     "orderShipping": {
       "q1": "How long does it take for the ordered machine to arrive?",
@@ -1127,7 +1136,7 @@
     "professionalTitle": "Shipping of professional equipment",
     "professionalDesc": "Most of our machines are built to order in professional quality, so delivery times differ from standard stock products. After order confirmation, we track the full manufacturing, quality check and shipping process and keep you informed with clear deadlines.",
     "deliveryTime": "Delivery time",
-    "deliveryTimeValue": "15-20 business days from order confirmation",
+    "deliveryTimeValue": "15-25 business days from order confirmation",
     "customConfig": "Custom configuration and important notice",
     "customConfigNote": "For custom colors, configurations or during peak-demand periods the delivery time may double. The stated timeframe is indicative: international logistics conditions may cause delays, for which we cannot accept liability. The expected delivery deadline is always recorded in writing in the contract.",
     "dhlPartnerTitle": "We ship through our official logistics partner",

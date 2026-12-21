@@ -80,7 +80,7 @@
     "warranty": "2-ročná záruka",
     "warrantyDesc": "Na kozmetické prístroje (tetovacie a PMU prístroje: 1 rok)",
     "shipping": "Spoľahlivé doručenie",
-    "shippingDesc": "Skladový tovar zo skladu, prístroje za 15–20 pracovných dní",
+    "shippingDesc": "Skladový tovar zo skladu, prístroje za 15–25 pracovných dní",
     "training": "FAR certifikát",
     "trainingDesc": "Oficiálne školenie operátorov",
     "service": "Vlastný servis",
@@ -196,7 +196,7 @@
     "ownerTag": "Odovzdanie a zaškolenie",
     "ownerTagNamed": "Odovzdanie a zaškolenie – {ownerName}",
     "uspInStockSub": "Doručenie alebo osobný odber v Érde",
-    "uspPreorderTitle": "15–20 pracovných dní",
+    "uspPreorderTitle": "15–25 pracovných dní",
     "uspPreorderSub": "Predvídateľné doručenie",
     "uspBackorderSub": "Dodanie po dohode",
     "uspWarranty": "Záruka {years} roky",
@@ -334,7 +334,7 @@
     "vatId": "IČ DPH",
     "howToReach": "Ako sa k nám dostať",
     "howToReachDesc": "Bajcsy-Zsilinszky út 156., Érd (Parkváros) – pár minút autom od výjazdu Érd z diaľnice M7.",
-    "openingHoursDetails": "Pondelok–Piatok: po dohodnutí termínu",
+    "openingHoursDetails": "Pondelok–Sobota: po dohodnutí termínu",
     "openingHoursNote": "Prosíme, dohodnite si termín telefonicky alebo e-mailom!",
     "heroAlt": "Showroom Skinlab v Érde: rokovací stôl a stena z ruží so svietiacim logom",
     "founderAltSzimonetta": "Szimonetta Gaszler, spoluzakladateľka Skinlab",
@@ -764,7 +764,7 @@
       "ownWorkshop": "Vlastná servisná dielňa",
       "ownWorkshopDesc": "Opravy v Maďarsku – nemusíte čakať mesiace na zahraničný servis.",
       "fastRepair": "Rýchla oprava",
-      "fastRepairDesc": "Väčšinu problémov vyriešime do 3-5 pracovných dní."
+      "fastRepairDesc": "Väčšinu problémov vyriešime do 3–7 pracovných dní."
     },
     "steps": {
       "title": "Ako funguje servis?",
@@ -823,12 +823,21 @@
     "subtitle": "Všetko, čo potrebujete vedieť o zariadeniach, školeniach, záruke a doručení Skinlab.",
     "ctaTitle": "Nenašli ste odpoveď?",
     "ctaSubtitle": "Náš tím vám rád pomôže s akoukoľvek konkrétnou otázkou. Napíšte nám alebo zavolajte.",
+    "searchLabel": "Hľadať v otázkach",
+    "searchPlaceholder": "Napr. doprava, záruka",
+    "noResults": "Pre toto hľadanie nemáme žiadny výsledok. Skús iné slovo alebo nám napíš.",
+    "jumpLabel": "Prejsť na kategóriu",
+    "clearSearch": "Vymazať hľadanie",
+    "resultCount": "Výsledky: {count}",
     "category": {
       "orderShipping": "Objednávka a doručenie",
       "warrantyService": "Záruka a servis",
       "training": "Školenia a kurzy",
       "products": "Produkty a technológie",
-      "general": "Všeobecné"
+      "general": "Všeobecné",
+      "payment": "Platba a financovanie",
+      "showroom": "Showroom",
+      "safety": "Bezpečnosť a dokumentácia"
     },
     "orderShipping": {
       "q1": "Ako dlho trvá doručenie objednaného zariadenia?",
@@ -1127,7 +1136,7 @@
     "intlTitle": "Doprava a odovzdanie",
     "intlNote": "Detaily vašej objednávky vždy dohodneme osobne: náš kolega vás bude kontaktovať, aby sme sa dohodli na doručení alebo osobnom odbere a na spôsobe platby. Takto vieme zaručiť bezpečné odovzdanie aj pri hodnotných a citlivých prístrojoch.",
     "deliveryTime": "Dodacia doba",
-    "deliveryTimeValue": "15-20 pracovných dní od potvrdenia objednávky",
+    "deliveryTimeValue": "15-25 pracovných dní od potvrdenia objednávky",
     "customConfig": "Individuálna konfigurácia a dôležité upozornenie",
     "customConfigNote": "Pri strojoch s individuálnou farbou, konfiguráciou alebo v obdobiach špičkového dopytu sa môže dodacia doba až zdvojnásobiť. Uvedená lehota je orientačná: kvôli medzinárodným logistickým faktorom môže dôjsť k omeškaniu, za ktoré nepreberáme zodpovednosť. Očakávaný termín vždy zaznamenávame písomne v zmluve.",
     "dhlPartnerTitle": "Dopravu zabezpečuje náš oficiálny logistický partner",

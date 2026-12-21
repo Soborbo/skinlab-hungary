@@ -80,7 +80,7 @@
     "warranty": "2 Jahre Garantie",
     "warrantyDesc": "Auf Kosmetikgeräte (Tattoo- und PMU-Geräte: 1 Jahr)",
     "shipping": "Zuverlässige Lieferung",
-    "shippingDesc": "Lagerartikel ab Lager, Geräte in 15–20 Werktagen",
+    "shippingDesc": "Lagerartikel ab Lager, Geräte in 15–25 Werktagen",
     "training": "FAR-Zertifikat",
     "trainingDesc": "Offizielle Bediener-Schulung",
     "service": "Eigener Service",
@@ -196,7 +196,7 @@
     "ownerTag": "Übergabe und Schulung",
     "ownerTagNamed": "Übergabe und Schulung – {ownerName}",
     "uspInStockSub": "Lieferung oder Abholung in Érd",
-    "uspPreorderTitle": "15–20 Werktage",
+    "uspPreorderTitle": "15–25 Werktage",
     "uspPreorderSub": "Planbare Lieferung",
     "uspBackorderSub": "Lieferung nach Absprache",
     "uspWarranty": "{years} Jahre Garantie",
@@ -363,7 +363,7 @@
     "vatId": "EU-USt-IdNr.",
     "howToReach": "Anfahrt",
     "howToReachDesc": "Bajcsy-Zsilinszky út 156., Érd (Parkváros) – wenige Minuten mit dem Auto von der Autobahnausfahrt Érd (M7).",
-    "openingHoursDetails": "Montag–Freitag: nach Vereinbarung",
+    "openingHoursDetails": "Montag–Samstag: nach Vereinbarung",
     "openingHoursNote": "Bitte vereinbaren Sie einen Termin per Telefon oder E-Mail!",
     "heroAlt": "Der Skinlab-Showroom in Érd: Besprechungstisch und Rosenwand mit beleuchtetem Logo",
     "founderAltSzimonetta": "Szimonetta Gaszler, Skinlab-Mitgründerin",
@@ -793,7 +793,7 @@
       "ownWorkshop": "Eigene Servicewerkstatt",
       "ownWorkshopDesc": "Reparaturen in Ungarn – kein monatelanges Warten auf ausländischen Service.",
       "fastRepair": "Schnelle Reparatur",
-      "fastRepairDesc": "Die meisten Probleme werden innerhalb von 3-5 Werktagen behoben."
+      "fastRepairDesc": "Die meisten Probleme werden innerhalb von 3–7 Werktagen behoben."
     },
     "steps": {
       "title": "Wie funktioniert der Service?",
@@ -852,12 +852,21 @@
     "subtitle": "Alles, was Sie über Skinlab-Geräte, Schulungen, Garantie und Versand wissen müssen.",
     "ctaTitle": "Antwort nicht gefunden?",
     "ctaSubtitle": "Unser Team hilft Ihnen gern bei jeder spezifischen Frage. Rufen Sie uns an oder schreiben Sie eine Nachricht.",
+    "searchLabel": "Fragen durchsuchen",
+    "searchPlaceholder": "Z. B. Lieferung, Garantie",
+    "noResults": "Keine Treffer für diese Suche. Versuche ein anderes Wort oder schreib uns.",
+    "jumpLabel": "Zur Kategorie springen",
+    "clearSearch": "Suche löschen",
+    "resultCount": "{count} Treffer",
     "category": {
       "orderShipping": "Bestellung und Versand",
       "warrantyService": "Garantie und Service",
       "training": "Schulungen und Kurse",
       "products": "Produkte und Technologie",
-      "general": "Allgemein"
+      "general": "Allgemein",
+      "payment": "Zahlung und Finanzierung",
+      "showroom": "Showroom",
+      "safety": "Sicherheit und Dokumentation"
     },
     "orderShipping": {
       "q1": "Wie lange dauert die Lieferung des bestellten Geräts?",
@@ -1127,7 +1136,7 @@
     "professionalTitle": "Versand professioneller Geräte",
     "professionalDesc": "Unsere Geräte werden größtenteils in professioneller Qualität auftragsbezogen gefertigt, daher unterscheiden sich die Lieferzeiten von Standard-Lagerware. Nach der Auftragsbestätigung begleiten wir den gesamten Produktions-, Qualitätskontroll- und Versandprozess und kommunizieren transparente Termine.",
     "deliveryTime": "Lieferzeit",
-    "deliveryTimeValue": "15-20 Werktage ab Auftragsbestätigung",
+    "deliveryTimeValue": "15-25 Werktage ab Auftragsbestätigung",
     "customConfig": "Sonderkonfiguration und wichtiger Hinweis",
     "customConfigNote": "Bei individueller Farbe, Konfiguration oder saisonaler Spitzenlast kann sich die Lieferzeit verdoppeln. Der angegebene Zeitraum ist eine Orientierung: Aufgrund internationaler Logistikfaktoren können Verzögerungen auftreten, für die wir keine Haftung übernehmen. Die voraussichtliche Frist wird in jedem Fall schriftlich im Vertrag festgehalten.",
     "dhlPartnerTitle": "Wir liefern über unseren offiziellen Logistikpartner",

@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { CONTACT, LOCATIONS } from '../../lib/constants';
 import { t, getLocaleFromUrl, getLocalizedUrl, type Locale } from '../../i18n/ui';
+import { getFaq } from '../../data/faq';
+import frost from '../../content/products/thefrostcoldplasma.json';
 
 // Get locale from URL
 const locale = getLocaleFromUrl(Astro.url) as Locale;
@@ -9,71 +11,36 @@ const locale = getLocaleFromUrl(Astro.url) as Locale;
 // Localized contact link
 const contactLink = getLocalizedUrl(locale, '/konzultacio');
 
-// FAQ categories and questions - using translation keys
-const faqCategories = [
-  {
-    categoryKey: 'faq.category.orderShipping',
-    questions: [
-      { questionKey: 'faq.orderShipping.q1', answerKey: 'faq.orderShipping.a1' },
-      { questionKey: 'faq.orderShipping.q2', answerKey: 'faq.orderShipping.a2' },
-      { questionKey: 'faq.orderShipping.q3', answerKey: 'faq.orderShipping.a3' },
-      { questionKey: 'faq.orderShipping.q4', answerKey: 'faq.orderShipping.a4' },
-    ],
-  },
-  {
-    categoryKey: 'faq.category.warrantyService',
-    questions: [
-      { questionKey: 'faq.warrantyService.q1', answerKey: 'faq.warrantyService.a1' },
-      { questionKey: 'faq.warrantyService.q2', answerKey: 'faq.warrantyService.a2' },
-      { questionKey: 'faq.warrantyService.q3', answerKey: 'faq.warrantyService.a3' },
-      { questionKey: 'faq.warrantyService.q4', answerKey: 'faq.warrantyService.a4' },
-    ],
-  },
-  {
-    categoryKey: 'faq.category.training',
-    questions: [
-      { questionKey: 'faq.training.q1', answerKey: 'faq.training.a1' },
-      { questionKey: 'faq.training.q2', answerKey: 'faq.training.a2' },
-      { questionKey: 'faq.training.q3', answerKey: 'faq.training.a3' },
-      { questionKey: 'faq.training.q4', answerKey: 'faq.training.a4' },
-    ],
-  },
-  {
-    categoryKey: 'faq.category.products',
-    questions: [
-      { questionKey: 'faq.products.q1', answerKey: 'faq.products.a1' },
-      { questionKey: 'faq.products.q2', answerKey: 'faq.products.a2' },
-      { questionKey: 'faq.products.q3', answerKey: 'faq.products.a3' },
-      { questionKey: 'faq.products.q4', answerKey: 'faq.products.a4' },
-    ],
-  },
-  {
-    categoryKey: 'faq.category.general',
-    questions: [
-      { questionKey: 'faq.general.q1', answerKey: 'faq.general.a1' },
-      { questionKey: 'faq.general.q2', answerKey: 'faq.general.a2' },
-      { questionKey: 'faq.general.q3', answerKey: 'faq.general.a3' },
-    ],
-  },
-];
+// A kérdések szerkezete és a bővítés szövegei: src/data/faq/ (lásd ott a megjegyzéseket).
+const frostPrice = `${new Intl.NumberFormat('hu-HU').format(frost.price)} Ft`;
 
-// Generate FAQPage schema
+// Jóváhagyásra váró kérdések csak fejlesztői előnézetben (astro dev) látszanak.
+const faqCategories = getFaq(
+  locale,
+  {
+    phone: CONTACT.phoneDisplay,
+    email: CONTACT.email,
+    showroom: LOCATIONS.showroom.fullAddress,
+    frostPrice,
+  },
+  import.meta.env.DEV
+);
+
+// FAQPage schema - ugyanabból a listából, a jóváhagyásra váró kérdések nélkül
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: faqCategories.flatMap((category) =>
-    category.questions.map((q) => ({
-      '@type': 'Question',
-      name: t(locale, q.questionKey),
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: t(locale, q.answerKey, {
-          phone: CONTACT.phoneDisplay,
-          email: CONTACT.email,
-          showroom: LOCATIONS.showroom.fullAddress
-        }),
-      },
-    }))
+    category.questions
+      .filter((q) => !q.pending)
+      .map((q) => ({
+        '@type': 'Question',
+        name: q.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: q.answer.join(' '),
+        },
+      }))
   ),
 };
 ---
@@ -85,8 +52,8 @@ const faqSchema = {
 >
   <div>
 
-    <!-- Hero -->
-    <section class="bg-gradient-to-b from-gray-50 to-white py-12 lg:py-16">
+    <!-- Hero + kereső -->
+    <section class="bg-gradient-to-b from-gray-50 to-white pt-12 pb-8 lg:pt-16 lg:pb-10">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto">
           <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
@@ -95,44 +62,92 @@ const faqSchema = {
           <p class="text-lg text-gray-600">
             {t(locale, 'faq.subtitle')}
           </p>
+
+          <form class="faq-search relative mt-8 max-w-xl mx-auto" role="search" data-faq-search>
+            <label for="faq-search-input" class="sr-only">{t(locale, 'faq.searchLabel')}</label>
+            <svg class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 10.5a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z" />
+            </svg>
+            <input
+              id="faq-search-input"
+              type="search"
+              autocomplete="off"
+              enterkeyhint="search"
+              placeholder={t(locale, 'faq.searchPlaceholder')}
+              class="w-full h-14 pl-12 pr-12 rounded-xl border border-gray-300 bg-white text-base text-gray-900 placeholder:text-gray-400 focus:outline-none focus:border-primary-600 focus:ring-2 focus:ring-primary-100 transition-colors"
+            />
+            <button
+              type="button"
+              hidden
+              data-faq-clear
+              aria-label={t(locale, 'faq.clearSearch')}
+              class="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-lg text-gray-500 hover:bg-gray-100 hover:text-gray-900 transition-colors"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            </button>
+          </form>
+          <p class="mt-3 min-h-6 text-sm text-gray-600" aria-live="polite" data-faq-status data-template={t(locale, 'faq.resultCount')}></p>
         </div>
       </div>
     </section>
+
+    <!-- Kategória-ugrás: a fejléc alá tapad, mobilon oldalra görgethető -->
+    <nav class="faq-jump sticky z-30 bg-white border-b border-gray-200" aria-label={t(locale, 'faq.jumpLabel')} data-faq-jump>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <ul class="faq-jump-list flex gap-2 overflow-x-auto py-3 lg:flex-wrap lg:justify-center lg:overflow-visible lg:max-w-[52rem] lg:mx-auto">
+          {faqCategories.map((category) => (
+            <li class="shrink-0" data-faq-jump-item={category.id}>
+              <a
+                href={`#${category.id}`}
+                class="faq-jump-link inline-flex items-center gap-2 h-10 px-3.5 rounded-lg bg-gray-50 text-sm font-medium text-gray-700 whitespace-nowrap hover:bg-gray-100 hover:text-gray-900 transition-colors"
+              >
+                {category.label}
+                <span class="faq-jump-count text-gray-500 font-normal tabular-nums" data-faq-count>{category.questions.length}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </nav>
 
     <!-- FAQ Sections -->
     <section class="py-12 lg:py-16 bg-white">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {faqCategories.map((category, categoryIndex) => (
-          <div class={categoryIndex > 0 ? 'mt-12' : ''}>
-            <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
-              <span class="w-10 h-10 bg-primary-100 rounded-xl flex items-center justify-center text-primary-600 font-bold text-lg">
-                {categoryIndex + 1}
-              </span>
-              {t(locale, category.categoryKey)}
+          <div id={category.id} class:list={['faq-category', categoryIndex > 0 && 'mt-12']} data-faq-category={category.id}>
+            <h2 class="text-2xl font-bold text-gray-900 mb-6">
+              {category.label}
             </h2>
 
             <div class="space-y-4">
               {category.questions.map((faq) => (
-                <details class="group bg-gray-50 rounded-xl">
+                <details id={`kerdes-${faq.id}`} class="faq-item group bg-gray-50 rounded-xl" data-faq-item>
                   <summary class="flex items-center justify-between cursor-pointer p-5 font-medium text-gray-900 hover:bg-gray-100 rounded-xl transition-colors">
-                    <span class="pr-4">{t(locale, faq.questionKey)}</span>
-                    <svg class="w-5 h-5 text-gray-500 shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <span class="pr-4">
+                      {faq.question}
+                      {faq.pending && (
+                        <span class="block mt-1 text-xs font-normal text-amber-700">Jóváhagyásra vár, az éles oldalon nem látszik</span>
+                      )}
+                    </span>
+                    <svg class="w-5 h-5 text-gray-500 shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                     </svg>
                   </summary>
-                  <div class="px-5 pb-5 text-gray-600 leading-relaxed">
-                    {t(locale, faq.answerKey, {
-                      phone: CONTACT.phoneDisplay,
-                      email: CONTACT.email,
-                      showroom: LOCATIONS.showroom.fullAddress
-                    })}
+                  <div class="px-5 pb-5 text-gray-600 leading-relaxed space-y-3">
+                    {faq.answer.map((paragraph) => <p>{paragraph}</p>)}
                   </div>
                 </details>
               ))}
             </div>
           </div>
         ))}
+
+        <p class="text-center text-gray-600 py-8" hidden data-faq-empty>
+          {t(locale, 'faq.noResults')}
+        </p>
 
       </div>
     </section>
@@ -171,3 +186,176 @@ const faqSchema = {
 
   </div>
 </BaseLayout>
+
+<style>
+  /* A tapadó kategóriasáv a fejléc alá ül; a fejléc magasságát a script méri ki. */
+  .faq-jump {
+    top: var(--faq-header-h, 56px);
+  }
+  .faq-jump-list {
+    scrollbar-width: none;
+  }
+  .faq-jump-list::-webkit-scrollbar {
+    display: none;
+  }
+  .faq-jump-link[aria-current='true'] {
+    background: var(--color-primary-50, #fff1f5);
+    color: var(--color-primary-700, #ce2252);
+  }
+  .faq-jump-link[aria-current='true'] .faq-jump-count {
+    color: inherit;
+  }
+  .faq-jump-link:active {
+    transform: scale(0.97);
+  }
+  .faq-category,
+  .faq-item {
+    scroll-margin-top: calc(var(--faq-header-h, 56px) + var(--faq-jump-h, 64px) + 16px);
+  }
+  .faq-search input::-webkit-search-cancel-button {
+    display: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .faq-jump-link:active {
+      transform: none;
+    }
+  }
+</style>
+
+<script>
+  // GYIK: kereső (ékezetfüggetlen), kategória-ugrás kiemelése, közvetlen link egy kérdésre.
+  const normalize = (text: string) =>
+    text
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+
+  function initFaq() {
+    const input = document.querySelector<HTMLInputElement>('#faq-search-input');
+    const form = document.querySelector<HTMLFormElement>('[data-faq-search]');
+    const clear = document.querySelector<HTMLButtonElement>('[data-faq-clear]');
+    const status = document.querySelector<HTMLElement>('[data-faq-status]');
+    const empty = document.querySelector<HTMLElement>('[data-faq-empty]');
+    const jump = document.querySelector<HTMLElement>('[data-faq-jump]');
+    const header = document.querySelector<HTMLElement>('header');
+    const categories = [...document.querySelectorAll<HTMLElement>('[data-faq-category]')];
+    if (!input || !form || !jump || categories.length === 0) return;
+
+    const index = categories.map((category) => ({
+      category,
+      jumpItem: jump.querySelector<HTMLElement>(`[data-faq-jump-item="${category.dataset.faqCategory}"]`),
+      items: [...category.querySelectorAll<HTMLDetailsElement>('[data-faq-item]')].map((el) => ({
+        el,
+        text: normalize(el.textContent ?? ''),
+      })),
+    }));
+
+    // --- fejléc- és sávmagasság a tapadáshoz és a horgony-eltoláshoz
+    const root = document.documentElement;
+    const measure = () => {
+      root.style.setProperty('--faq-header-h', `${header?.offsetHeight ?? 0}px`);
+      root.style.setProperty('--faq-jump-h', `${jump.offsetHeight}px`);
+    };
+    measure();
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(measure);
+      if (header) observer.observe(header);
+      observer.observe(jump);
+    }
+
+    // --- kereső
+    const applyFilter = () => {
+      const terms = normalize(input.value).split(/\s+/).filter(Boolean);
+      let total = 0;
+      for (const { category, jumpItem, items } of index) {
+        let visible = 0;
+        for (const item of items) {
+          const match = terms.every((term) => item.text.includes(term));
+          item.el.hidden = !match;
+          if (match) visible += 1;
+        }
+        category.hidden = visible === 0;
+        if (jumpItem) {
+          jumpItem.hidden = visible === 0;
+          const count = jumpItem.querySelector('[data-faq-count]');
+          if (count) count.textContent = String(visible);
+        }
+        total += visible;
+      }
+      const searching = terms.length > 0;
+      if (clear) clear.hidden = !searching;
+      if (empty) empty.hidden = total > 0;
+      if (status) {
+        status.textContent = searching && total > 0
+          ? (status.dataset.template ?? '{count}').replace('{count}', String(total))
+          : '';
+      }
+    };
+    input.addEventListener('input', applyFilter);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      input.blur();
+    });
+    clear?.addEventListener('click', () => {
+      input.value = '';
+      applyFilter();
+      input.focus();
+    });
+    applyFilter();
+
+    // --- az éppen olvasott kategória kiemelése a sávban
+    const links = new Map(
+      index.map(({ category, jumpItem }) => [category, jumpItem?.querySelector<HTMLAnchorElement>('a') ?? null])
+    );
+    let current: HTMLElement | null = null;
+    const setCurrent = (category: HTMLElement | null) => {
+      if (category === current) return;
+      current = category;
+      for (const [cat, link] of links) {
+        if (!link) continue;
+        if (cat === category) {
+          link.setAttribute('aria-current', 'true');
+          const list = link.closest('ul');
+          if (list && list.scrollWidth > list.clientWidth) {
+            const li = link.parentElement as HTMLElement;
+            list.scrollTo({ left: li.offsetLeft - list.offsetLeft - 16, behavior: 'smooth' });
+          }
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      }
+    };
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        const line = (header?.offsetHeight ?? 0) + jump.offsetHeight + 24;
+        let active: HTMLElement | null = null;
+        for (const { category } of index) {
+          if (category.hidden) continue;
+          if (category.getBoundingClientRect().top <= line) active = category;
+        }
+        setCurrent(active);
+      });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // --- közvetlen link egy kérdésre (#kerdes-...): kinyitjuk
+    const openFromHash = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (!id.startsWith('kerdes-')) return;
+      const target = document.getElementById(id);
+      if (target instanceof HTMLDetailsElement) {
+        target.open = true;
+        target.scrollIntoView({ block: 'start' });
+      }
+    };
+    window.addEventListener('hashchange', openFromHash);
+    openFromHash();
+  }
+
+  initFaq();
+</script>
